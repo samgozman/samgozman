@@ -28,20 +28,20 @@ useRecurredReveal(root)
           </ol>
         </nav>
         <h1
-          class="rc-display mt-5 max-w-[22ch] sm:mt-8 text-[2.2rem] leading-[1.06] font-bold text-balance min-[360px]:text-[2.5rem] sm:text-5xl lg:text-6xl"
+          class="rc-display mx-auto mt-5 max-w-[22ch] text-center md:mx-0 md:text-start sm:mt-8 text-[2.2rem] leading-[1.06] font-bold text-balance min-[360px]:text-[2.5rem] sm:text-5xl lg:text-6xl"
         >
           {{ features.hub.h1 }}
         </h1>
-        <p class="mt-5 max-w-[52ch] text-lg leading-relaxed text-pretty text-rc-muted">
+        <p
+          class="mx-auto mt-5 max-w-[52ch] text-center text-lg md:mx-0 md:text-start leading-relaxed text-pretty text-rc-muted"
+        >
           {{ features.hub.intro }}
         </p>
-        <div
-          class="mt-7 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4"
-        >
+        <div class="mt-7 flex flex-col items-center gap-2 md:flex-row md:flex-wrap md:gap-x-4">
           <div data-rc-cta="hero">
             <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
           </div>
-          <p class="text-sm leading-snug text-rc-muted sm:max-w-[14rem]">{{ copy.hero.note }}</p>
+          <p class="text-sm leading-snug text-rc-muted md:max-w-[14rem]">{{ copy.hero.note }}</p>
         </div>
       </div>
     </section>

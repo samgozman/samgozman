@@ -64,7 +64,7 @@ useRecurredReveal(root)
         <div
           class="mt-5 grid items-center gap-y-10 sm:mt-8 md:mt-10 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:gap-x-10"
         >
-          <div>
+          <div class="text-center md:text-start">
             <span
               class="hidden h-12 w-12 items-center justify-center rounded-2xl bg-rc-deep/25 text-rc-accent sm:inline-flex"
             >
@@ -76,17 +76,15 @@ useRecurredReveal(root)
               {{ page.h1 }}
             </h1>
             <p
-              class="mt-5 max-w-[46ch] text-base leading-relaxed text-pretty text-rc-muted sm:text-lg"
+              class="mx-auto mt-5 max-w-[46ch] text-base md:mx-0 leading-relaxed text-pretty text-rc-muted sm:text-lg"
             >
               {{ page.intro }}
             </p>
-            <div
-              class="mt-7 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4"
-            >
+            <div class="mt-7 flex flex-col items-center gap-2 md:flex-row md:flex-wrap md:gap-x-4">
               <div data-rc-cta="hero">
                 <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
               </div>
-              <p class="text-sm leading-snug text-rc-muted sm:max-w-[14rem]">
+              <p class="text-sm leading-snug text-rc-muted md:max-w-[14rem]">
                 {{ copy.hero.note }}
               </p>
             </div>

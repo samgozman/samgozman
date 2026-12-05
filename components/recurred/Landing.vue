@@ -77,7 +77,8 @@ useRecurredReveal(root)
       <div
         class="relative mx-auto grid max-w-6xl items-center gap-y-10 px-5 pt-4 pb-16 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:gap-x-8 md:pt-8 md:pb-24 xl:pt-14"
       >
-        <div>
+        <!-- Phones and tablets: one centred column above the centred phone; desktop: left, beside it. -->
+        <div class="text-center md:text-start">
           <p
             class="inline-flex items-center gap-2 rounded-full border border-rc-line bg-white/[0.04] px-3 py-1 text-[0.8rem] font-medium text-rc-muted"
           >
@@ -90,20 +91,20 @@ useRecurredReveal(root)
             <RecurredAccentText :text="copy.hero.title" />
           </h1>
           <p
-            class="mt-5 max-w-[36ch] text-base leading-relaxed text-pretty text-rc-muted min-[360px]:text-lg xl:text-xl"
+            class="mx-auto mt-5 max-w-[36ch] text-base leading-relaxed text-pretty text-rc-muted min-[360px]:text-lg md:mx-0 xl:text-xl"
           >
             {{ copy.hero.text }}
           </p>
           <!-- Free is said right at the button: cold visitors assume a tracker is another subscription. -->
-          <div
-            class="mt-7 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4"
-          >
+          <div class="mt-7 flex flex-col items-center gap-2 md:flex-row md:flex-wrap md:gap-x-4">
             <div data-rc-cta="hero">
               <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
             </div>
-            <p class="text-sm leading-snug text-rc-muted sm:max-w-[14rem]">{{ copy.hero.note }}</p>
+            <p class="text-sm leading-snug text-rc-muted md:max-w-[14rem]">{{ copy.hero.note }}</p>
           </div>
-          <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-rc-muted">
+          <ul
+            class="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-rc-muted md:justify-start"
+          >
             <li
               v-for="(chip, index) in copy.hero.chips"
               :key="chip"

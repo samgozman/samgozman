@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Gemaakt voor hoe jij betaalt.',
+    learnMore: 'Lees meer',
+    all: 'Bekijk alle functies',
     items: [
       {
         screen: 'add-subscription',
         title: 'Toevoegen in een paar tellen',
-        text: 'Kies uit honderden populaire diensten, of zoek elk bedrijf op om het echte logo te gebruiken.',
+        text: 'Kies uit meer dan 1.300 populaire diensten, of zoek elk bedrijf op om het echte logo te gebruiken.',
         alt: 'Toevoegscherm van Recurred met een raster van populaire diensten om uit te kiezen'
       },
       {
@@ -78,6 +80,20 @@ export default {
     ipadAlt: 'Recurred op iPad met het dashboard en de abonnementen naast elkaar',
     iphoneAlt: 'Recurred op iPhone'
   },
+  duo: {
+    eyebrow: 'Gemaakt voor iPhone Duo',
+    title: 'Dicht of open, het past gewoon.',
+    text: 'Dichtgevouwen gebruikt Recurred het hele buitenscherm. Vouw hem open en de twee kolommen komen precies bij het scharnier samen, met je maand naast wat er binnenkort aankomt.',
+    points: [
+      'Volle breedte op het dichtgevouwen scherm',
+      'Twee kolommen die splitsen bij de vouw',
+      'Elke stand, staand of liggend'
+    ],
+    videoLabel: 'Recurred op iPhone Duo, opengevouwen van het buitenscherm naar het binnenscherm',
+    foldedAlt: 'Recurred op een dichtgevouwen iPhone Duo, over het hele buitenscherm',
+    openAlt:
+      'Recurred op een opengevouwen iPhone Duo met de maand en aankomende betalingen in twee kolommen'
+  },
   privacy: {
     title: 'Je abonnementen blijven van jou.',
     text: 'Ze staan op je apparaat en in je eigen iCloud, en worden nooit naar ons gestuurd.',
@@ -110,7 +126,7 @@ export default {
       },
       {
         q: 'Op welke apparaten werkt het?',
-        a: 'iPhone met iOS 18 of nieuwer, iPad met iPadOS 18 of nieuwer en Mac met macOS 15 of nieuwer. Eén download uit de App Store werkt op alle drie, gesynchroniseerd via iCloud.'
+        a: 'iPhone met iOS 18 of nieuwer (ook iPhone Duo, dichtgevouwen of open), iPad met iPadOS 18 of nieuwer en Mac met macOS 15 of nieuwer. Eén download uit de App Store werkt op alle drie, gesynchroniseerd via iCloud.'
       },
       {
         q: 'Krijg ik een herinnering voordat een gratis proefperiode afloopt?',

@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: '贴合\u200B你的\u200B付款方式。',
+    learnMore: '了解更多',
+    all: '查看全部功能',
     items: [
       {
         screen: 'add-subscription',
         title: '几秒钟就能添加',
-        text: '从数百种热门服务中直接挑选，或搜索任意公司，用上它的真实标志。',
+        text: '从 1,300 多种热门服务中直接挑选，或搜索任意公司，用上它的真实标志。',
         alt: 'Recurred 的添加界面，列出可供挑选的热门服务'
       },
       {
@@ -77,6 +79,15 @@ export default {
     ipadAlt: 'iPad 上的 Recurred，概览与订阅列表并排显示',
     iphoneAlt: 'iPhone 上的 Recurred'
   },
+  duo: {
+    eyebrow: '专为 iPhone Duo 打造',
+    title: '折叠或展开，\u200B都恰到好处。',
+    text: '折叠时，Recurred 用满整个外屏。展开后，两栏正好在铰链处相接，本月概况就在即将付款的项目旁边。',
+    points: ['折叠时用满整个屏幕宽度', '两栏在折痕处分开', '竖屏横屏，每种形态都适配'],
+    videoLabel: 'iPhone Duo 上的 Recurred，从外屏展开到内屏',
+    foldedAlt: '折叠的 iPhone Duo 上的 Recurred，用满整个外屏',
+    openAlt: '展开的 iPhone Duo 上的 Recurred，本月概况和即将到来的扣款分两栏显示'
+  },
   privacy: {
     title: '你的订阅，\u200B只属于你。',
     text: '订阅数据存储在你的设备和你自己的 iCloud 中，从不发送给我们。',
@@ -104,7 +115,7 @@ export default {
       },
       {
         q: '支持哪些设备？',
-        a: '搭载 iOS 18 或更高版本的 iPhone、搭载 iPadOS 18 或更高版本的 iPad，以及搭载 macOS 15 或更高版本的 Mac。在 App Store 下载一次，三种设备都能使用，并通过 iCloud 保持同步。'
+        a: '搭载 iOS 18 或更高版本的 iPhone（包括 iPhone Duo，折叠或展开都能用）、搭载 iPadOS 18 或更高版本的 iPad，以及搭载 macOS 15 或更高版本的 Mac。在 App Store 下载一次，三种设备都能使用，并通过 iCloud 保持同步。'
       },
       {
         q: '免费试用结束前会提醒我吗？',

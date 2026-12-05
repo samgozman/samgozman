@@ -28,11 +28,13 @@ export default {
   },
   features: {
     title: 'Built for the way you pay.',
+    learnMore: 'Learn more',
+    all: 'See all features',
     items: [
       {
         screen: 'add-subscription',
         title: 'Add in seconds',
-        text: 'Pick from hundreds of popular services, or search for any company to use its real logo.',
+        text: 'Pick from more than 1,300 popular services, or search for any company to use its real logo.',
         alt: 'Recurred add screen with a grid of popular services to pick from'
       },
       {
@@ -80,6 +82,19 @@ export default {
     ipadAlt: 'Recurred on iPad with the dashboard and subscriptions side by side',
     iphoneAlt: 'Recurred on iPhone'
   },
+  duo: {
+    eyebrow: 'Made for iPhone Duo',
+    title: 'Folded or open, it just fits.',
+    text: 'Folded, Recurred uses the whole outer display. Unfold it and the two columns meet right at the hinge, with your month beside what is due next.',
+    points: [
+      'Full width on the folded display',
+      'Two columns that split at the fold',
+      'Every posture, portrait or landscape'
+    ],
+    videoLabel: 'Recurred on iPhone Duo, unfolding from the outer display to the inner one',
+    foldedAlt: 'Recurred on a folded iPhone Duo, using the whole outer display',
+    openAlt: 'Recurred on an open iPhone Duo with the month and upcoming charges in two columns'
+  },
   privacy: {
     title: 'Your subscriptions stay yours.',
     text: 'They live on your device and in your own iCloud, and they are never sent to us.',
@@ -112,7 +127,7 @@ export default {
       },
       {
         q: 'Which devices does it run on?',
-        a: 'iPhone with iOS 18 or later, iPad with iPadOS 18 or later, and Mac with macOS 15 or later. One download from the App Store covers all three, kept in step through iCloud.'
+        a: 'iPhone with iOS 18 or later (iPhone Duo included, folded or open), iPad with iPadOS 18 or later, and Mac with macOS 15 or later. One download from the App Store covers all three, kept in step through iCloud.'
       },
       {
         q: 'Will it remind me before a free trial ends?',

@@ -9,6 +9,8 @@ const props = defineProps<{
   label: string
   playLabel: string
   pauseLabel: string
+  /** The frame's shape: the tour is 4:5, the Duo's unfold square. */
+  square?: boolean
 }>()
 
 const video = ref<HTMLVideoElement>()
@@ -59,7 +61,8 @@ onBeforeUnmount(() => observer?.disconnect())
 
 <template>
   <div
-    class="relative aspect-[4/5] overflow-hidden rounded-[1.75rem] bg-[#0b0919] ring-1 ring-rc-line"
+    :class="square ? 'aspect-square' : 'aspect-[4/5]'"
+    class="relative overflow-hidden rounded-[1.75rem] bg-[#0b0919] ring-1 ring-rc-line"
   >
     <video
       ref="video"

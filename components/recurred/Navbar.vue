@@ -6,6 +6,7 @@ import {
   recurredPath,
   type RecurredLocale
 } from '~/utils/recurred/locales'
+import { recurredFeaturesPath } from '~/utils/recurred/features/meta'
 
 // Recurred-only navigation: links stay within the app's pages, the wider site is reachable from
 // the footer. On a phone it is just the brand and the language: someone arriving from an ad has
@@ -27,7 +28,7 @@ const home = computed(() => recurredPath(props.locale))
       </NuxtLink>
       <div class="flex items-center gap-1 text-sm font-medium text-rc-muted">
         <NuxtLink
-          :to="`${home}#features`"
+          :to="recurredFeaturesPath(home)"
           class="hidden rounded-full px-3 py-2 transition-colors hover:text-rc-text sm:block"
           >{{ nav.features }}</NuxtLink
         >

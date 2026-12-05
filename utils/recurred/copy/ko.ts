@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: '내 결제 방식에 꼭 맞게.',
+    learnMore: '자세히 알아보기',
+    all: '모든 기능 보기',
     items: [
       {
         screen: 'add-subscription',
         title: '몇 초 만에 추가',
-        text: '수백 개의 인기 서비스 중에서 고르거나, 원하는 회사를 검색해 실제 로고를 사용하세요.',
+        text: '1,300개가 넘는 인기 서비스 중에서 고르거나, 원하는 회사를 검색해 실제 로고를 사용하세요.',
         alt: '선택할 수 있는 인기 서비스가 격자로 표시된 Recurred 추가 화면'
       },
       {
@@ -77,6 +79,19 @@ export default {
     ipadAlt: '대시보드와 구독 목록이 나란히 표시된 iPad의 Recurred',
     iphoneAlt: 'iPhone의 Recurred'
   },
+  duo: {
+    eyebrow: 'iPhone Duo에 맞춰 설계',
+    title: '접어도 펼쳐도, 딱 맞게.',
+    text: '접으면 Recurred가 바깥 화면 전체를 씁니다. 펼치면 두 열이 정확히 힌지에서 만나, 이번 달 옆에 다음 결제가 놓입니다.',
+    points: [
+      '접은 화면에서는 전체 너비로',
+      '접는 선에서 나뉘는 두 열',
+      '세로든 가로든 모든 상태에서'
+    ],
+    videoLabel: '바깥 화면에서 안쪽 화면으로 펼쳐지는 iPhone Duo의 Recurred',
+    foldedAlt: '접은 iPhone Duo에서 바깥 화면 전체를 쓰는 Recurred',
+    openAlt: '펼친 iPhone Duo에서 이번 달과 다가오는 결제를 두 열로 보여 주는 Recurred'
+  },
   privacy: {
     title: '내 구독 정보는 내 손안에.',
     text: '구독 정보는 기기와 내 iCloud에 저장되며, 저희에게 절대 전송되지 않습니다.',
@@ -109,7 +124,7 @@ export default {
       },
       {
         q: '어떤 기기에서 사용할 수 있나요?',
-        a: 'iOS 18 이상의 iPhone, iPadOS 18 이상의 iPad, macOS 15 이상의 Mac에서 사용할 수 있습니다. App Store에서 한 번 다운로드하면 세 기기 모두에서 쓸 수 있고, iCloud로 동기화됩니다.'
+        a: 'iOS 18 이상의 iPhone(접거나 펼친 iPhone Duo 포함), iPadOS 18 이상의 iPad, macOS 15 이상의 Mac에서 사용할 수 있습니다. App Store에서 한 번 다운로드하면 세 기기 모두에서 쓸 수 있고, iCloud로 동기화됩니다.'
       },
       {
         q: '무료 체험이 끝나기 전에 알려 주나요?',

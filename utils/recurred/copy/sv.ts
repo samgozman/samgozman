@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Byggd för hur du betalar.',
+    learnMore: 'Läs mer',
+    all: 'Se alla funktioner',
     items: [
       {
         screen: 'add-subscription',
         title: 'Lägg till på sekunder',
-        text: 'Välj bland hundratals populära tjänster eller sök efter vilket företag som helst och få dess riktiga logotyp.',
+        text: 'Välj bland över 1 300 populära tjänster eller sök efter vilket företag som helst och få dess riktiga logotyp.',
         alt: 'Recurreds vy för att lägga till, med ett rutnät av populära tjänster att välja bland'
       },
       {
@@ -78,6 +80,19 @@ export default {
     ipadAlt: 'Recurred på iPad med översikten och prenumerationerna sida vid sida',
     iphoneAlt: 'Recurred på iPhone'
   },
+  duo: {
+    eyebrow: 'Gjord för iPhone Duo',
+    title: 'Ihopfälld eller öppen – den passar alltid.',
+    text: 'Ihopfälld använder Recurred hela ytterskärmen. Fäll upp den så möts de två kolumnerna precis vid gångjärnet, med din månad bredvid det som förfaller härnäst.',
+    points: [
+      'Full bredd på den ihopfällda skärmen',
+      'Två kolumner som delas vid vikningen',
+      'Alla lägen, stående eller liggande'
+    ],
+    videoLabel: 'Recurred på iPhone Duo, som fälls upp från ytterskärmen till innerskärmen',
+    foldedAlt: 'Recurred på en ihopfälld iPhone Duo, över hela ytterskärmen',
+    openAlt: 'Recurred på en öppen iPhone Duo med månaden och kommande betalningar i två kolumner'
+  },
   privacy: {
     title: 'Dina prenumerationer förblir dina.',
     text: 'De finns på din enhet och i ditt eget iCloud, och skickas aldrig till oss.',
@@ -110,7 +125,7 @@ export default {
       },
       {
         q: 'Vilka enheter fungerar Recurred på?',
-        a: 'iPhone med iOS 18 eller senare, iPad med iPadOS 18 eller senare och Mac med macOS 15 eller senare. En nedladdning från App Store räcker för alla tre, och iCloud håller dem i synk.'
+        a: 'iPhone med iOS 18 eller senare (även iPhone Duo, ihopfälld eller öppen), iPad med iPadOS 18 eller senare och Mac med macOS 15 eller senare. En nedladdning från App Store räcker för alla tre, och iCloud håller dem i synk.'
       },
       {
         q: 'Får jag en påminnelse innan en gratis provperiod tar slut?',

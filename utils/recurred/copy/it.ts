@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Pensata per come paghi tu.',
+    learnMore: 'Scopri di più',
+    all: 'Vedi tutte le funzioni',
     items: [
       {
         screen: 'add-subscription',
         title: 'Aggiungi in pochi secondi',
-        text: 'Scegli tra centinaia di servizi popolari, oppure cerca qualsiasi azienda per usarne il vero logo.',
+        text: 'Scegli tra oltre 1.300 servizi popolari, oppure cerca qualsiasi azienda per usarne il vero logo.',
         alt: 'Schermata di aggiunta di Recurred con una griglia di servizi popolari tra cui scegliere'
       },
       {
@@ -77,6 +79,20 @@ export default {
     ipadAlt: 'Recurred su iPad con la dashboard e gli abbonamenti affiancati',
     iphoneAlt: 'Recurred su iPhone'
   },
+  duo: {
+    eyebrow: 'Pensata per iPhone Duo',
+    title: 'Chiuso o aperto, si adatta sempre.',
+    text: 'Da chiuso, Recurred usa tutto lo schermo esterno. Aprilo e le due colonne si incontrano esattamente sulla cerniera, con il tuo mese accanto a ciò che scade a breve.',
+    points: [
+      'A tutta larghezza sullo schermo esterno',
+      'Due colonne divise sulla piega',
+      'Ogni posizione, in verticale o in orizzontale'
+    ],
+    videoLabel:
+      'Recurred su iPhone Duo, che si apre passando dallo schermo esterno a quello interno',
+    foldedAlt: 'Recurred su un iPhone Duo chiuso, che usa tutto lo schermo esterno',
+    openAlt: 'Recurred su un iPhone Duo aperto con il mese e i prossimi addebiti su due colonne'
+  },
   privacy: {
     title: 'I tuoi abbonamenti restano tuoi.',
     text: 'Sono salvati sul tuo dispositivo e nel tuo iCloud, e non ci vengono mai inviati.',
@@ -109,7 +125,7 @@ export default {
       },
       {
         q: 'Su quali dispositivi funziona?',
-        a: 'iPhone con iOS 18 o versioni successive, iPad con iPadOS 18 o versioni successive e Mac con macOS 15 o versioni successive. Un solo download da App Store vale per tutti e tre, sincronizzati tramite iCloud.'
+        a: 'iPhone con iOS 18 o versioni successive (iPhone Duo incluso, chiuso o aperto), iPad con iPadOS 18 o versioni successive e Mac con macOS 15 o versioni successive. Un solo download da App Store vale per tutti e tre, sincronizzati tramite iCloud.'
       },
       {
         q: 'Mi avvisa prima della fine di una prova gratuita?',

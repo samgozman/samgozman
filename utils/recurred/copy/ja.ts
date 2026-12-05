@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'あなたの\u200B支払い方に\u200B合わせて。',
+    learnMore: '詳しく見る',
+    all: 'すべての機能を見る',
     items: [
       {
         screen: 'add-subscription',
         title: '数秒で追加',
-        text: '数百の人気サービスから選ぶだけ。ほかの会社も、検索すれば実際のロゴで登録できます。',
+        text: '1,300以上の人気サービスから選ぶだけ。ほかの会社も、検索すれば実際のロゴで登録できます。',
         alt: '人気サービスが並ぶRecurredの追加画面'
       },
       {
@@ -77,6 +79,19 @@ export default {
     ipadAlt: 'ダッシュボードとサブスクを並べて表示したiPadのRecurred',
     iphoneAlt: 'iPhoneのRecurred'
   },
+  duo: {
+    eyebrow: 'iPhone Duoに合わせて設計',
+    title: '閉じても\u200B開いても、\u200Bぴったり\u200B収まる。',
+    text: '閉じれば、Recurredは外側のディスプレイ全体を使います。開けば2列がヒンジのところでちょうど分かれ、今月の状況と次の支払いが並びます。',
+    points: [
+      '閉じた画面いっぱいに表示',
+      '折り目で分かれる2列表示',
+      '縦向きでも横向きでも、どの形にも対応'
+    ],
+    videoLabel: 'iPhone DuoのRecurred：外側のディスプレイから内側のディスプレイへ開く様子',
+    foldedAlt: '閉じたiPhone DuoのRecurred：外側のディスプレイ全体を使用',
+    openAlt: '開いたiPhone DuoのRecurred：今月と今後の支払いを2列で表示'
+  },
   privacy: {
     title: 'サブスクの\u200Bデータは、\u200Bあなたの\u200Bもの。',
     text: 'データはデバイスとあなた自身のiCloudに保存され、開発者に送信されることはありません。',
@@ -109,7 +124,7 @@ export default {
       },
       {
         q: '対応デバイスは？',
-        a: 'iOS 18以降のiPhone、iPadOS 18以降のiPad、macOS 15以降のMacに対応しています。App Storeから一度ダウンロードすれば3つのデバイスすべてで使え、iCloudで同期されます。'
+        a: 'iOS 18以降のiPhone（閉じても開いても使えるiPhone Duoを含む）、iPadOS 18以降のiPad、macOS 15以降のMacに対応しています。App Storeから一度ダウンロードすれば3つのデバイスすべてで使え、iCloudで同期されます。'
       },
       {
         q: '無料トライアルが終わる前に通知されますか？',

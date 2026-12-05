@@ -1,6 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import tailwindcss from '@tailwindcss/vite'
-import { RECURRED_LOCALES, recurredPath } from './utils/recurred/locales'
+import { recurredSitemapEntries } from './utils/recurred/sitemap'
 
 // Captured once per `nuxt build`, so every redeploy advances the lastmod of
 // static pages (whose content only changes when the code is rebuilt).
@@ -37,32 +37,49 @@ export default defineNuxtConfig({
     }
   },
   ssr: true,
+  // Two sitemaps under /sitemap_index.xml: the site and blog, and the Recurred subsite (its
+  // landing, features hub and feature pages in 24 languages). Split so Search Console reports the
+  // app's ~260 localized pages apart from the blog, as a deliberate section of the domain.
   sitemap: {
-    exclude: [
-      '/admin/**',
-      '/subscription/confirm',
-      '/subscription/unsubscribe',
-      '/subscription/success'
-    ],
-    sources: ['/api/__sitemap__/urls'],
-    // Static pages: their lastmod tracks the build. /blog and blog posts are
-    // supplied by the source endpoint above so their lastmod can follow content.
-    urls: () => {
-      return [
-        { loc: '/', changefreq: 'weekly', priority: 1, lastmod: buildTime },
-        { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
-        { loc: '/subscription', changefreq: 'yearly', priority: 0.3, lastmod: buildTime },
-        { loc: '/apps/recurred', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
-        // The landing page in each of the app's other languages (pages/apps/recurred/[lang].vue).
-        ...RECURRED_LOCALES.filter((locale) => locale.slug !== 'en').map((locale) => ({
-          loc: recurredPath(locale),
-          changefreq: 'monthly' as const,
-          priority: 0.7,
-          lastmod: buildTime
-        })),
-        { loc: '/apps/recurred/support', changefreq: 'yearly', priority: 0.4, lastmod: buildTime },
-        { loc: '/apps/recurred/privacy', changefreq: 'yearly', priority: 0.4, lastmod: buildTime }
-      ]
+    sitemaps: {
+      pages: {
+        exclude: [
+          '/admin/**',
+          '/subscription/confirm',
+          '/subscription/unsubscribe',
+          '/subscription/success',
+          '/apps/recurred/**'
+        ],
+        sources: ['/api/__sitemap__/urls'],
+        // Static pages: their lastmod tracks the build. /blog and blog posts are
+        // supplied by the source endpoint above so their lastmod can follow content.
+        urls: () => [
+          { loc: '/', changefreq: 'weekly', priority: 1, lastmod: buildTime },
+          { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
+          { loc: '/subscription', changefreq: 'yearly', priority: 0.3, lastmod: buildTime }
+        ]
+      },
+      recurred: {
+        includeAppSources: false,
+        include: ['/apps/recurred', '/apps/recurred/**'],
+        // Every language with hreflang alternates and a content date instead of the build
+        // time (see utils/recurred/sitemap.ts).
+        urls: () => [
+          ...recurredSitemapEntries(),
+          {
+            loc: '/apps/recurred/support',
+            changefreq: 'yearly',
+            priority: 0.4,
+            lastmod: '2026-12-05'
+          },
+          {
+            loc: '/apps/recurred/privacy',
+            changefreq: 'yearly',
+            priority: 0.4,
+            lastmod: '2026-12-05'
+          }
+        ]
+      }
     }
   },
   routeRules: {
@@ -209,9 +226,9 @@ export default defineNuxtConfig({
           content: '#f97316',
           media: '(prefers-color-scheme: dark)'
         },
-        { name: 'og:locale', content: 'en_US' },
-        { key: 'og-site-name', name: 'og:site_name', content: 'Sam Gozman Blog' },
-        { name: 'og:logo', content: 'https://gozman.space/apple-touch-icon.png' }
+        { property: 'og:locale', content: 'en_US' },
+        { key: 'og-site-name', property: 'og:site_name', content: 'Sam Gozman Blog' },
+        { property: 'og:logo', content: 'https://gozman.space/apple-touch-icon.png' }
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },

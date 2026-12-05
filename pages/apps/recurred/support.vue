@@ -52,6 +52,21 @@ const faq = [
         >
         and you will get a reply from the developer.
       </p>
+      <!-- The app speaks 24 languages, support only one: say so before anyone writes. -->
+      <div
+        class="mt-6 flex gap-3 rounded-2xl border border-rc-accent/30 bg-rc-deep/15 p-4 text-rc-text"
+        role="note"
+      >
+        <Icon
+          name="i-tabler:language"
+          class="mt-0.5 shrink-0 text-xl text-rc-accent"
+          aria-hidden="true"
+        />
+        <p class="leading-relaxed">
+          <strong>Please write in English.</strong> Support replies are in English only, so a
+          message in English gets the quickest and most accurate answer.
+        </p>
+      </div>
 
       <h2 class="mt-14 text-2xl font-bold tracking-tight">Common questions</h2>
       <dl class="mt-6 space-y-8">

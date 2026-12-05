@@ -30,11 +30,13 @@ export default {
   },
   features: {
     title: 'Gândită pentru felul în care plătiți.',
+    learnMore: 'Aflați mai multe',
+    all: 'Vedeți toate funcțiile',
     items: [
       {
         screen: 'add-subscription',
         title: 'Adăugați în câteva secunde',
-        text: 'Alegeți dintre sute de servicii populare sau căutați orice companie ca să folosiți logoul ei real.',
+        text: 'Alegeți dintre peste 1.300 de servicii populare sau căutați orice companie ca să folosiți logoul ei real.',
         alt: 'Ecranul de adăugare din Recurred, cu o grilă de servicii populare'
       },
       {
@@ -83,6 +85,19 @@ export default {
     ipadAlt: 'Recurred pe iPad, cu panoul principal și abonamentele alăturate',
     iphoneAlt: 'Recurred pe iPhone'
   },
+  duo: {
+    eyebrow: 'Gândită pentru iPhone Duo',
+    title: 'Pliat sau deschis, se potrivește mereu.',
+    text: 'Când telefonul e pliat, Recurred folosește tot ecranul exterior. Deschideți-l, iar cele două coloane se întâlnesc exact la balama, cu luna dvs. lângă ce urmează.',
+    points: [
+      'Pe toată lățimea ecranului exterior',
+      'Două coloane despărțite la pliu',
+      'Orice poziție, vertical sau orizontal'
+    ],
+    videoLabel: 'Recurred pe iPhone Duo, deschizându-se de la ecranul exterior la cel interior',
+    foldedAlt: 'Recurred pe un iPhone Duo pliat, folosind tot ecranul exterior',
+    openAlt: 'Recurred pe un iPhone Duo deschis, cu luna și plățile care urmează pe două coloane'
+  },
   privacy: {
     title: 'Abonamentele dvs. rămân ale dvs.',
     text: 'Sunt păstrate pe dispozitiv și în propriul iCloud și nu ne sunt trimise niciodată.',
@@ -115,7 +130,7 @@ export default {
       },
       {
         q: 'Pe ce dispozitive funcționează?',
-        a: 'Pe iPhone cu iOS 18 sau o versiune ulterioară, pe iPad cu iPadOS 18 sau o versiune ulterioară și pe Mac cu macOS 15 sau o versiune ulterioară. O singură descărcare din App Store le acoperă pe toate trei, sincronizate prin iCloud.'
+        a: 'Pe iPhone cu iOS 18 sau o versiune ulterioară (inclusiv iPhone Duo, pliat sau deschis), pe iPad cu iPadOS 18 sau o versiune ulterioară și pe Mac cu macOS 15 sau o versiune ulterioară. O singură descărcare din App Store le acoperă pe toate trei, sincronizate prin iCloud.'
       },
       {
         q: 'Primesc un memento înainte să se încheie o perioadă de probă gratuită?',

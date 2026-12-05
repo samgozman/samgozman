@@ -9,7 +9,7 @@ useHead({
     // Smart App Banner: Safari on iOS shows a native banner linking to the app
     { name: 'apple-itunes-app', content: 'app-id=6783705092' },
     { name: 'apple-mobile-web-app-title', content: 'Recurred' },
-    { key: 'og-site-name', name: 'og:site_name', content: 'Recurred' },
+    { key: 'og-site-name', property: 'og:site_name', content: 'Recurred' },
     { key: 'theme-color', name: 'theme-color', content: '#07060F' },
     {
       key: 'theme-color-light',

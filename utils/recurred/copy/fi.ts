@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Tehty siihen, miten maksat.',
+    learnMore: 'Lue lisää',
+    all: 'Katso kaikki ominaisuudet',
     items: [
       {
         screen: 'add-subscription',
         title: 'Lisää sekunneissa',
-        text: 'Valitse satojen suosittujen palvelujen joukosta tai hae mitä tahansa yritystä, niin saat sen oikean logon.',
+        text: 'Valitse yli 1 300 suositun palvelun joukosta tai hae mitä tahansa yritystä, niin saat sen oikean logon.',
         alt: 'Recurredin lisäysnäkymä, jossa on ruudukko suosittuja palveluja'
       },
       {
@@ -77,6 +79,19 @@ export default {
     ipadAlt: 'Recurred iPadissa: yleisnäkymä ja tilaukset rinnakkain',
     iphoneAlt: 'Recurred iPhonessa'
   },
+  duo: {
+    eyebrow: 'Tehty iPhone Duolle',
+    title: 'Taitettuna tai auki – aina sopiva.',
+    text: 'Taitettuna Recurred käyttää koko ulkonäyttöä. Kun avaat sen, kaksi saraketta kohtaa tarkalleen saranan kohdalla, ja kuukautesi on seuraavaksi erääntyvien rinnalla.',
+    points: [
+      'Koko leveys taitetulla näytöllä',
+      'Kaksi saraketta, jotka jakautuvat taitteen kohdalta',
+      'Jokainen asento, pysty- tai vaakasuunnassa'
+    ],
+    videoLabel: 'Recurred iPhone Duossa, kun se avautuu ulkonäytöltä sisänäytölle',
+    foldedAlt: 'Recurred taitetussa iPhone Duossa koko ulkonäyttöä käyttäen',
+    openAlt: 'Recurred avatussa iPhone Duossa: kuukausi ja tulevat veloitukset kahdessa sarakkeessa'
+  },
   privacy: {
     title: 'Tilauksesi pysyvät sinun.',
     text: 'Ne säilyvät laitteellasi ja omassa iCloudissasi, eikä niitä koskaan lähetetä meille.',
@@ -109,7 +124,7 @@ export default {
       },
       {
         q: 'Millä laitteilla se toimii?',
-        a: 'iPhonessa, jossa on iOS 18 tai uudempi, iPadissa, jossa on iPadOS 18 tai uudempi, sekä Macissa, jossa on macOS 15 tai uudempi. Yksi lataus App Storesta kattaa kaikki kolme, ja ne synkronoituvat iCloudin kautta.'
+        a: 'iPhonessa, jossa on iOS 18 tai uudempi (myös iPhone Duossa, taitettuna tai auki), iPadissa, jossa on iPadOS 18 tai uudempi, sekä Macissa, jossa on macOS 15 tai uudempi. Yksi lataus App Storesta kattaa kaikki kolme, ja ne synkronoituvat iCloudin kautta.'
       },
       {
         q: 'Muistuttaako se ennen kuin ilmainen kokeilu päättyy?',

@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Pensada para tu forma de pagar.',
+    learnMore: 'Más información',
+    all: 'Ver todas las funciones',
     items: [
       {
         screen: 'add-subscription',
         title: 'Añade en segundos',
-        text: 'Elige entre cientos de servicios populares o busca cualquier empresa para usar su logo real.',
+        text: 'Elige entre más de 1300 servicios populares o busca cualquier empresa para usar su logo real.',
         alt: 'Pantalla de añadir de Recurred con una cuadrícula de servicios populares para elegir'
       },
       {
@@ -78,6 +80,19 @@ export default {
     ipadAlt: 'Recurred en iPad con el panel junto a la lista de suscripciones',
     iphoneAlt: 'Recurred en iPhone'
   },
+  duo: {
+    eyebrow: 'Hecha para iPhone Duo',
+    title: 'Plegado o abierto, siempre encaja.',
+    text: 'Plegado, Recurred usa toda la pantalla exterior. Despliégalo y las dos columnas se juntan justo en la bisagra, con tu mes junto a lo próximo que vence.',
+    points: [
+      'Todo el ancho en la pantalla plegada',
+      'Dos columnas divididas en el pliegue',
+      'Cualquier postura, en vertical u horizontal'
+    ],
+    videoLabel: 'Recurred en iPhone Duo, desplegándose de la pantalla exterior a la interior',
+    foldedAlt: 'Recurred en un iPhone Duo plegado, usando toda la pantalla exterior',
+    openAlt: 'Recurred en un iPhone Duo abierto con el mes y los próximos cargos en dos columnas'
+  },
   privacy: {
     title: 'Tus suscripciones, solo tuyas.',
     text: 'Se guardan en tu dispositivo y en tu propio iCloud, y nunca se nos envían.',
@@ -110,7 +125,7 @@ export default {
       },
       {
         q: '¿En qué dispositivos funciona?',
-        a: 'En iPhone con iOS 18 o posterior, en iPad con iPadOS 18 o posterior y en Mac con macOS 15 o posterior. Una sola descarga del App Store sirve para los tres, sincronizados por iCloud.'
+        a: 'En iPhone con iOS 18 o posterior (iPhone Duo incluido, plegado o abierto), en iPad con iPadOS 18 o posterior y en Mac con macOS 15 o posterior. Una sola descarga del App Store sirve para los tres, sincronizados por iCloud.'
       },
       {
         q: '¿Me avisa antes de que acabe una prueba gratis?',

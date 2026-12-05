@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Ušitý na míru tomu, jak platíte.',
+    learnMore: 'Zjistit víc',
+    all: 'Zobrazit všechny funkce',
     items: [
       {
         screen: 'add-subscription',
         title: 'Přidání za pár sekund',
-        text: 'Vyberte si ze stovek populárních služeb, nebo vyhledejte libovolnou firmu a použijte její skutečné logo.',
+        text: 'Vyberte si z více než 1 300 populárních služeb, nebo vyhledejte libovolnou firmu a použijte její skutečné logo.',
         alt: 'Obrazovka přidání v aplikaci Recurred s mřížkou populárních služeb'
       },
       {
@@ -78,6 +80,20 @@ export default {
     ipadAlt: 'Recurred na iPadu s přehledem a předplatnými vedle sebe',
     iphoneAlt: 'Recurred na iPhonu'
   },
+  duo: {
+    eyebrow: 'Navržený pro iPhone Duo',
+    title: 'Složený i otevřený, prostě sedí.',
+    text: 'Na složeném telefonu Recurred využije celý vnější displej. Po rozložení se dva sloupce potkají přesně v pantu a přehled měsíce bude hned vedle toho, co je na řadě.',
+    points: [
+      'Celá šířka složeného displeje',
+      'Dva sloupce rozdělené v ohybu',
+      'Každá poloha, na výšku i na šířku'
+    ],
+    videoLabel: 'Recurred na iPhonu Duo při rozložení z vnějšího displeje na vnitřní',
+    foldedAlt: 'Recurred na složeném iPhonu Duo přes celý vnější displej',
+    openAlt:
+      'Recurred na otevřeném iPhonu Duo s přehledem měsíce a nadcházejícími platbami ve dvou sloupcích'
+  },
   privacy: {
     title: 'Vaše předplatná zůstávají vaše.',
     text: 'Jsou uložená ve vašem zařízení a ve vašem vlastním iCloudu a nikdy se k nám neposílají.',
@@ -110,7 +126,7 @@ export default {
       },
       {
         q: 'Na kterých zařízeních funguje?',
-        a: 'Na iPhonu se systémem iOS 18 nebo novějším, na iPadu se systémem iPadOS 18 nebo novějším a na Macu se systémem macOS 15 nebo novějším. Jedno stažení z App Storu platí pro všechna tři zařízení a iCloud mezi nimi vše synchronizuje.'
+        a: 'Na iPhonu se systémem iOS 18 nebo novějším (včetně iPhonu Duo, složeného i otevřeného), na iPadu se systémem iPadOS 18 nebo novějším a na Macu se systémem macOS 15 nebo novějším. Jedno stažení z App Storu platí pro všechna tři zařízení a iCloud mezi nimi vše synchronizuje.'
       },
       {
         q: 'Připomene mi konec zkušebního období zdarma?',

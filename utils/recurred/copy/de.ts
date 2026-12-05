@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Gemacht für deinen Zahlungsalltag.',
+    learnMore: 'Mehr erfahren',
+    all: 'Alle Funktionen ansehen',
     items: [
       {
         screen: 'add-subscription',
         title: 'In Sekunden hinzugefügt',
-        text: 'Wähle aus Hunderten beliebter Dienste oder such nach jeder anderen Firma und nutze ihr echtes Logo.',
+        text: 'Wähle aus über 1.300 beliebten Diensten oder such nach jeder anderen Firma und nutze ihr echtes Logo.',
         alt: 'Der Bildschirm zum Hinzufügen in Recurred mit einem Raster beliebter Dienste zur Auswahl'
       },
       {
@@ -77,6 +79,20 @@ export default {
     ipadAlt: 'Recurred auf dem iPad mit Übersicht und Abos nebeneinander',
     iphoneAlt: 'Recurred auf dem iPhone'
   },
+  duo: {
+    eyebrow: 'Gemacht für das iPhone Duo',
+    title: 'Zu- oder aufgeklappt – es passt einfach.',
+    text: 'Zugeklappt nutzt Recurred das ganze Außendisplay. Klapp es auf, und die zwei Spalten treffen sich genau am Scharnier, mit deinem Monat neben dem, was als Nächstes fällig ist.',
+    points: [
+      'Volle Breite auf dem zugeklappten Display',
+      'Zwei Spalten, geteilt am Falz',
+      'Jede Haltung, hoch oder quer'
+    ],
+    videoLabel: 'Recurred auf dem iPhone Duo, aufgeklappt vom Außendisplay zum Innendisplay',
+    foldedAlt: 'Recurred auf einem zugeklappten iPhone Duo, das das ganze Außendisplay nutzt',
+    openAlt:
+      'Recurred auf einem aufgeklappten iPhone Duo mit dem Monat und anstehenden Zahlungen in zwei Spalten'
+  },
   privacy: {
     title: 'Deine Abos gehören dir.',
     text: 'Sie liegen auf deinem Gerät und in deiner eigenen iCloud und werden nie an uns gesendet.',
@@ -109,7 +125,7 @@ export default {
       },
       {
         q: 'Auf welchen Geräten läuft Recurred?',
-        a: 'Auf dem iPhone mit iOS 18, dem iPad mit iPadOS 18 und dem Mac mit macOS 15, jeweils oder neuer. Ein Download aus dem App Store deckt alle drei ab, synchron über iCloud.'
+        a: 'Auf dem iPhone mit iOS 18 (auch auf dem iPhone Duo, zu- oder aufgeklappt), dem iPad mit iPadOS 18 und dem Mac mit macOS 15, jeweils oder neuer. Ein Download aus dem App Store deckt alle drei ab, synchron über iCloud.'
       },
       {
         q: 'Erinnert mich Recurred, bevor eine kostenlose Testphase endet?',

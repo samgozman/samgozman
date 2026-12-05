@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Na miarę Twoich płatności.',
+    learnMore: 'Dowiedz się więcej',
+    all: 'Zobacz wszystkie funkcje',
     items: [
       {
         screen: 'add-subscription',
         title: 'Dodaj w kilka sekund',
-        text: 'Wybierz spośród setek popularnych usług albo wyszukaj dowolną firmę, by użyć jej prawdziwego logo.',
+        text: 'Wybierz spośród ponad 1300 popularnych usług albo wyszukaj dowolną firmę, by użyć jej prawdziwego logo.',
         alt: 'Ekran dodawania w Recurred z siatką popularnych usług do wyboru'
       },
       {
@@ -78,6 +80,20 @@ export default {
     ipadAlt: 'Recurred na iPadzie z podsumowaniem i listą subskrypcji obok siebie',
     iphoneAlt: 'Recurred na iPhonie'
   },
+  duo: {
+    eyebrow: 'Stworzony dla iPhone’a Duo',
+    title: 'Złożony czy otwarty, po prostu pasuje.',
+    text: 'Po złożeniu Recurred wykorzystuje cały ekran zewnętrzny. Po rozłożeniu dwie kolumny spotykają się dokładnie na zawiasie, a Twój miesiąc widać obok tego, co najbliżej do zapłaty.',
+    points: [
+      'Pełna szerokość na złożonym ekranie',
+      'Dwie kolumny podzielone na zgięciu',
+      'Każda pozycja, pionowo i poziomo'
+    ],
+    videoLabel: 'Recurred na iPhonie Duo, rozkładanym od ekranu zewnętrznego do wewnętrznego',
+    foldedAlt: 'Recurred na złożonym iPhonie Duo, na całym ekranie zewnętrznym',
+    openAlt:
+      'Recurred na otwartym iPhonie Duo z miesiącem i nadchodzącymi płatnościami w dwóch kolumnach'
+  },
   privacy: {
     title: 'Twoje subskrypcje zostają u Ciebie.',
     text: 'Są na Twoim urządzeniu i w Twoim iCloud. Nigdy nie trafiają do nas.',
@@ -110,7 +126,7 @@ export default {
       },
       {
         q: 'Na jakich urządzeniach działa Recurred?',
-        a: 'Na iPhonie z iOS 18 lub nowszym, iPadzie z iPadOS 18 lub nowszym oraz na Macu z macOS 15 lub nowszym. Jedno pobranie z App Store wystarczy na wszystkie trzy, a iCloud synchronizuje je ze sobą.'
+        a: 'Na iPhonie z iOS 18 lub nowszym (także na iPhonie Duo, złożonym i otwartym), iPadzie z iPadOS 18 lub nowszym oraz na Macu z macOS 15 lub nowszym. Jedno pobranie z App Store wystarczy na wszystkie trzy, a iCloud synchronizuje je ze sobą.'
       },
       {
         q: 'Czy przypomni mi o końcu okresu próbnego?',

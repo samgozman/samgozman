@@ -33,9 +33,20 @@ export type LandingCopy = {
   badgeAlt: string
   /** label names the video; play / pause name its button. */
   tour: { title: string; text: string; label: string; play: string; pause: string }
-  features: { title: string; items: Feature[] }
+  /** learnMore links each card to its feature page; all links the features hub. */
+  features: { title: string; items: Feature[]; learnMore: string; all: string }
   reminders: { title: string; text: string; upNextAlt: string; thisMonthAlt: string }
   devices: { title: string; text: string; macAlt: string; ipadAlt: string; iphoneAlt: string }
+  /** The iPhone Duo section: its unfold video, folded and open. */
+  duo: {
+    eyebrow: string
+    title: string
+    text: string
+    points: [string, string, string]
+    videoLabel: string
+    foldedAlt: string
+    openAlt: string
+  }
   privacy: { title: string; text: string; points: [string, string, string, string]; link: string }
   languages: { title: string; text: string }
   faq: { title: string; items: { q: string; a: string }[] }

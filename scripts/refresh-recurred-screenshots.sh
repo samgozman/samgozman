@@ -3,7 +3,7 @@
 #
 # In recurred-ios/marketing/screenshot-generator, first run
 #   make screenshots-locales                                  # the app's captures, every locale
-#   node scripts/render-videos.mjs website/stills website/tour  # Apple's 3D devices + the tour
+#   node scripts/render-videos.mjs website/stills website/tour website/duo  # 3D devices, tour, Duo
 # (render-videos' LOCALES env narrows the languages). This script then trims, resizes and encodes
 # them into public/img/recurred/l10n/<slug>/ and writes utils/recurred/asset-sizes.json, so every
 # <img> carries its real width and height (no layout shift).
@@ -59,6 +59,14 @@ for pair in "${locales[@]}"; do
   for widget in upnext-medium-01-three-payments-dark thismonth-medium-01-tracking-dark; do
     cwebp -quiet -q 85 -alpha_q 90 -m 6 -resize 728 0 "$captures/widgets/$widget.png" -o "$out/widget-${widget%%-*}.webp"
   done
+  # The iPhone Duo (render-videos' website/duo): open and folded stills, and its unfold loop.
+  cutout "$renders/duo-open.png" "$out/duo-open.webp" 1200
+  cutout "$renders/duo-folded.png" "$out/duo-folded.webp" 600
+  ffmpeg -loglevel error -y -i "$renders/duo-unfold.mp4" -c:v libx264 -preset slow -crf 27 -profile:v high \
+    -pix_fmt yuv420p -movflags +faststart -an "$out/duo-unfold.mp4"
+  ffmpeg -loglevel error -y -i "$renders/duo-unfold.mp4" -frames:v 1 "$out/duo-unfold-poster.png"
+  cwebp -quiet -q 80 "$out/duo-unfold-poster.png" -o "$out/duo-unfold-poster.webp"
+  rm "$out/duo-unfold-poster.png"
   # The tour: H.264 for every browser, small enough to autoplay on a phone; its first frame is the poster.
   ffmpeg -loglevel error -y -i "$renders/tour.mp4" -c:v libx264 -preset slow -crf 27 -profile:v high \
     -pix_fmt yuv420p -movflags +faststart -an "$out/tour.mp4"

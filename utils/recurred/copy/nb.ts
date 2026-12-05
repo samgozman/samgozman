@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Laget for måten du betaler på.',
+    learnMore: 'Les mer',
+    all: 'Se alle funksjonene',
     items: [
       {
         screen: 'add-subscription',
         title: 'Legg til på sekunder',
-        text: 'Velg blant hundrevis av populære tjenester, eller søk opp et hvilket som helst selskap og bruk den ekte logoen deres.',
+        text: 'Velg blant over 1300 populære tjenester, eller søk opp et hvilket som helst selskap og bruk den ekte logoen deres.',
         alt: 'Recurreds skjerm for å legge til, med et rutenett av populære tjenester å velge blant'
       },
       {
@@ -77,6 +79,19 @@ export default {
     ipadAlt: 'Recurred på iPad med oversikten og abonnementene side om side',
     iphoneAlt: 'Recurred på iPhone'
   },
+  duo: {
+    eyebrow: 'Laget for iPhone Duo',
+    title: 'Lukket eller åpen, den passer.',
+    text: 'Lukket bruker Recurred hele den ytre skjermen. Brett den ut, så møtes de to kolonnene rett ved hengselet, med måneden ved siden av det som forfaller snart.',
+    points: [
+      'Full bredde på den lukkede skjermen',
+      'To kolonner som deles ved bretten',
+      'Alle stillinger, stående eller liggende'
+    ],
+    videoLabel: 'Recurred på iPhone Duo som brettes ut fra den ytre skjermen til den indre',
+    foldedAlt: 'Recurred på en lukket iPhone Duo, som bruker hele den ytre skjermen',
+    openAlt: 'Recurred på en åpen iPhone Duo med måneden og kommende betalinger i to kolonner'
+  },
   privacy: {
     title: 'Abonnementene dine forblir dine.',
     text: 'De ligger på enheten din og i din egen iCloud, og de blir aldri sendt til oss.',
@@ -109,7 +124,7 @@ export default {
       },
       {
         q: 'Hvilke enheter fungerer den på?',
-        a: 'iPhone med iOS 18 eller nyere, iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én nedlasting fra App Store dekker alle tre, synkronisert via iCloud.'
+        a: 'iPhone med iOS 18 eller nyere (også iPhone Duo, lukket eller åpen), iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én nedlasting fra App Store dekker alle tre, synkronisert via iCloud.'
       },
       {
         q: 'Får jeg en påminnelse før en gratis prøveperiode slutter?',

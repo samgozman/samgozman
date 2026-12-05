@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Ödeme şeklinize göre tasarlandı.',
+    learnMore: 'Daha fazla bilgi',
+    all: 'Tüm özellikleri görün',
     items: [
       {
         screen: 'add-subscription',
         title: 'Saniyeler içinde ekleyin',
-        text: 'Yüzlerce popüler hizmet arasından seçin ya da gerçek logosunu kullanmak için herhangi bir şirketi arayın.',
+        text: "1.300'den fazla popüler hizmet arasından seçin ya da gerçek logosunu kullanmak için herhangi bir şirketi arayın.",
         alt: 'Seçilebilecek popüler hizmetlerin ızgarasını gösteren Recurred ekleme ekranı'
       },
       {
@@ -77,6 +79,19 @@ export default {
     ipadAlt: "iPad'de Recurred: pano ve abonelikler yan yana",
     iphoneAlt: "iPhone'da Recurred"
   },
+  duo: {
+    eyebrow: 'iPhone Duo için tasarlandı',
+    title: 'Katlı ya da açık, tam oturur.',
+    text: 'Katlıyken Recurred dış ekranın tamamını kullanır. Açtığınızda iki sütun tam menteşede birleşir; ayınız sıradaki ödemelerin hemen yanında durur.',
+    points: [
+      'Katlı ekranda tam genişlik',
+      'Katlama yerinde ayrılan iki sütun',
+      'Dikey ya da yatay, her duruşta'
+    ],
+    videoLabel: "iPhone Duo'da dış ekrandan iç ekrana açılan Recurred",
+    foldedAlt: "Katlı bir iPhone Duo'da dış ekranın tamamını kullanan Recurred",
+    openAlt: "Açık bir iPhone Duo'da Recurred: ay ve yaklaşan ödemeler iki sütunda"
+  },
   privacy: {
     title: 'Abonelikleriniz size ait kalır.',
     text: 'Aygıtınızda ve kendi iCloud hesabınızda saklanır, bize asla gönderilmez.',
@@ -109,7 +124,7 @@ export default {
       },
       {
         q: 'Hangi aygıtlarda çalışır?',
-        a: "iOS 18 veya daha yenisini kullanan iPhone'da, iPadOS 18 veya daha yenisini kullanan iPad'de ve macOS 15 veya daha yenisini kullanan Mac'te. App Store'dan bir kez indirmeniz üçü için de yeterli; hepsi iCloud ile eşzamanlı kalır."
+        a: "iOS 18 veya daha yenisini kullanan iPhone'da (katlı ya da açık iPhone Duo dahil), iPadOS 18 veya daha yenisini kullanan iPad'de ve macOS 15 veya daha yenisini kullanan Mac'te. App Store'dan bir kez indirmeniz üçü için de yeterli; hepsi iCloud ile eşzamanlı kalır."
       },
       {
         q: 'Ücretsiz deneme bitmeden hatırlatır mı?',

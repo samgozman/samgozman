@@ -25,11 +25,13 @@ export default {
   },
   features: {
     title: 'Feito para o jeito que você paga.',
+    learnMore: 'Saiba mais',
+    all: 'Ver todos os recursos',
     items: [
       {
         screen: 'add-subscription',
         title: 'Adicione em segundos',
-        text: 'Escolha entre centenas de serviços populares ou busque qualquer empresa para usar o logo de verdade.',
+        text: 'Escolha entre mais de 1.300 serviços populares ou busque qualquer empresa para usar o logo de verdade.',
         alt: 'Tela de adicionar do Recurred com uma grade de serviços populares para escolher'
       },
       {
@@ -78,6 +80,19 @@ export default {
     ipadAlt: 'Recurred no iPad com o painel e as assinaturas lado a lado',
     iphoneAlt: 'Recurred no iPhone'
   },
+  duo: {
+    eyebrow: 'Feito para o iPhone Duo',
+    title: 'Fechado ou aberto, sempre se encaixa.',
+    text: 'Fechado, o Recurred usa a tela externa inteira. Abra o aparelho e as duas colunas se encontram bem na dobradiça, com o seu mês ao lado do que vence a seguir.',
+    points: [
+      'Largura total na tela externa',
+      'Duas colunas divididas na dobra',
+      'Qualquer posição, na vertical ou na horizontal'
+    ],
+    videoLabel: 'Recurred no iPhone Duo, abrindo da tela externa para a interna',
+    foldedAlt: 'Recurred em um iPhone Duo fechado, usando a tela externa inteira',
+    openAlt: 'Recurred em um iPhone Duo aberto com o mês e as próximas cobranças em duas colunas'
+  },
   privacy: {
     title: 'Suas assinaturas continuam suas.',
     text: 'Elas ficam no seu aparelho e no seu próprio iCloud, e nunca são enviadas para nós.',
@@ -110,7 +125,7 @@ export default {
       },
       {
         q: 'Em quais aparelhos ele funciona?',
-        a: 'iPhone com iOS 18 ou posterior, iPad com iPadOS 18 ou posterior e Mac com macOS 15 ou posterior. Um só download na App Store vale para os três, em sincronia pelo iCloud.'
+        a: 'iPhone com iOS 18 ou posterior (inclusive o iPhone Duo, fechado ou aberto), iPad com iPadOS 18 ou posterior e Mac com macOS 15 ou posterior. Um só download na App Store vale para os três, em sincronia pelo iCloud.'
       },
       {
         q: 'Ele me avisa antes de um teste grátis acabar?',

@@ -30,11 +30,13 @@ export default {
   },
   features: {
     title: 'Pensé pour votre façon de payer.',
+    learnMore: 'En savoir plus',
+    all: 'Voir toutes les fonctionnalités',
     items: [
       {
         screen: 'add-subscription',
         title: 'Ajoutez en quelques secondes',
-        text: 'Choisissez parmi des centaines de services populaires, ou cherchez n’importe quelle entreprise pour afficher son vrai logo.',
+        text: 'Choisissez parmi plus de 1 300 services populaires, ou cherchez n’importe quelle entreprise pour afficher son vrai logo.',
         alt: 'Écran d’ajout de Recurred avec une grille de services populaires au choix'
       },
       {
@@ -83,6 +85,20 @@ export default {
     ipadAlt: 'Recurred sur iPad avec le tableau de bord et les abonnements côte à côte',
     iphoneAlt: 'Recurred sur iPhone'
   },
+  duo: {
+    eyebrow: 'Pensé pour iPhone Duo',
+    title: 'Plié ou déplié, tout s’adapte.',
+    text: 'Plié, Recurred occupe tout l’écran extérieur. Dépliez-le et les deux colonnes se rejoignent pile à la charnière, avec votre mois à côté de ce qui arrive bientôt.',
+    points: [
+      'Pleine largeur sur l’écran plié',
+      'Deux colonnes séparées au pli',
+      'Toutes les positions, en portrait comme en paysage'
+    ],
+    videoLabel: 'Recurred sur iPhone Duo, de l’écran extérieur à l’écran intérieur au dépliage',
+    foldedAlt: 'Recurred sur un iPhone Duo plié, sur tout l’écran extérieur',
+    openAlt:
+      'Recurred sur un iPhone Duo déplié avec le mois et les prochains paiements sur deux colonnes'
+  },
   privacy: {
     title: 'Vos abonnements restent à vous.',
     text: 'Ils sont stockés sur votre appareil et dans votre propre iCloud, et ne nous sont jamais envoyés.',
@@ -115,7 +131,7 @@ export default {
       },
       {
         q: 'Sur quels appareils fonctionne Recurred ?',
-        a: 'iPhone sous iOS 18 ou version ultérieure, iPad sous iPadOS 18 ou version ultérieure, et Mac sous macOS 15 ou version ultérieure. Un seul téléchargement sur l’App Store pour les trois, synchronisés par iCloud.'
+        a: 'iPhone sous iOS 18 ou version ultérieure (iPhone Duo compris, plié ou déplié), iPad sous iPadOS 18 ou version ultérieure, et Mac sous macOS 15 ou version ultérieure. Un seul téléchargement sur l’App Store pour les trois, synchronisés par iCloud.'
       },
       {
         q: 'Un rappel avant la fin d’un essai gratuit ?',

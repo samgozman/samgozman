@@ -2,6 +2,11 @@
 import sizes from '~/utils/recurred/asset-sizes.json'
 import type { LandingCopy } from '~/utils/recurred/copy/types'
 import { RECURRED_LOCALES, recurredPath, type RecurredLocale } from '~/utils/recurred/locales'
+import {
+  recurredFeaturePath,
+  recurredFeaturesPath,
+  type FeatureSlug
+} from '~/utils/recurred/features/meta'
 
 // The Recurred landing page in one language. Built for someone arriving from an ad on a phone:
 // the App Store button is on the first screen, a bar keeps it within reach after that, and every
@@ -9,6 +14,18 @@ import { RECURRED_LOCALES, recurredPath, type RecurredLocale } from '~/utils/rec
 // this language's own captures (recurred-ios: src/videos/website), so a /uk/ visitor sees the app
 // in Ukrainian.
 const props = defineProps<{ locale: RecurredLocale; copy: LandingCopy }>()
+
+// Each section links to the feature page that covers it in depth (utils/recurred/features).
+const home = computed(() => recurredPath(props.locale))
+const featurePath = (slug: FeatureSlug) => recurredFeaturePath(home.value, slug)
+const FEATURE_FOR_SCREEN: Record<string, FeatureSlug> = {
+  'add-subscription': 'no-bank-login',
+  'import-describe-result': 'no-bank-login',
+  'analytics-calendar': 'payment-calendar',
+  overdue: 'bill-reminders',
+  'analytics-trends': 'multi-currency',
+  'optimizer-summary': 'optimizer'
+}
 
 type Asset = keyof typeof sizes
 const asset = (name: Asset) => ({
@@ -45,24 +62,7 @@ const privacyIcons = [
 
 const root = ref<HTMLElement>()
 
-let observer: IntersectionObserver | undefined
-onMounted(() => {
-  const el = root.value
-  if (!el || !('IntersectionObserver' in window)) return
-  observer = new IntersectionObserver(
-    (entries) => {
-      for (const entry of entries) {
-        if (!entry.isIntersecting) continue
-        entry.target.classList.add('is-visible')
-        observer?.unobserve(entry.target)
-      }
-    },
-    { rootMargin: '0px 0px -8% 0px', threshold: 0.12 }
-  )
-  el.querySelectorAll('[data-reveal]').forEach((node) => observer!.observe(node))
-  el.classList.add('rc-reveal-ready')
-})
-onBeforeUnmount(() => observer?.disconnect())
+useRecurredReveal(root)
 </script>
 
 <template>
@@ -181,6 +181,14 @@ onBeforeUnmount(() => observer?.disconnect())
             >
               <h3 class="text-xl font-semibold tracking-tight md:text-2xl">{{ feature.title }}</h3>
               <p class="mt-2 text-pretty leading-relaxed text-rc-muted">{{ feature.text }}</p>
+              <NuxtLink
+                :to="featurePath(FEATURE_FOR_SCREEN[feature.screen]!)"
+                class="mt-3 inline-flex items-center gap-1 font-medium text-rc-accent hover:underline"
+              >
+                {{ copy.features.learnMore }}
+                <span class="sr-only">: {{ feature.title }}</span>
+                <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
+              </NuxtLink>
             </div>
             <!-- The phone's top two thirds, cropped by the card: enough to read, and it stays light. -->
             <div
@@ -200,6 +208,15 @@ onBeforeUnmount(() => observer?.disconnect())
             </div>
           </li>
         </ul>
+      </div>
+      <div class="mx-auto mt-6 max-w-6xl px-5">
+        <NuxtLink
+          :to="recurredFeaturesPath(home)"
+          class="inline-flex items-center gap-1.5 font-medium text-rc-accent hover:underline"
+        >
+          {{ copy.features.all }}
+          <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
+        </NuxtLink>
       </div>
     </section>
 
@@ -221,6 +238,13 @@ onBeforeUnmount(() => observer?.disconnect())
           <p class="mt-4 max-w-[44ch] text-pretty text-lg leading-relaxed text-rc-muted">
             {{ copy.reminders.text }}
           </p>
+          <NuxtLink
+            :to="featurePath('free-trial-reminders')"
+            class="mt-4 inline-flex items-center gap-1 font-medium text-rc-accent hover:underline"
+          >
+            {{ copy.features.learnMore }}
+            <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
+          </NuxtLink>
         </div>
         <div class="relative mx-auto flex w-full max-w-md flex-col gap-4">
           <img
@@ -251,6 +275,13 @@ onBeforeUnmount(() => observer?.disconnect())
         <p class="mt-4 text-pretty text-lg leading-relaxed text-rc-muted">
           {{ copy.devices.text }}
         </p>
+        <NuxtLink
+          :to="featurePath('mac-ipad')"
+          class="mt-4 inline-flex items-center gap-1 font-medium text-rc-accent hover:underline"
+        >
+          {{ copy.features.learnMore }}
+          <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
+        </NuxtLink>
       </div>
       <div data-reveal class="relative mx-auto mt-12 max-w-5xl md:mt-16 md:pb-24">
         <div
@@ -278,6 +309,53 @@ onBeforeUnmount(() => observer?.disconnect())
             loading="lazy"
             decoding="async"
             class="w-[24%] md:absolute md:end-[2%] md:bottom-0 md:w-[17%]"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- iPhone Duo: the unfold itself, in this language. -->
+    <section id="iphone-duo" class="mx-auto max-w-6xl scroll-mt-6 px-5 pb-20 md:pb-28">
+      <div class="grid items-center gap-10 md:grid-cols-2 md:gap-16">
+        <div data-reveal>
+          <p
+            class="inline-flex items-center gap-2 rounded-full border border-rc-line bg-white/[0.04] px-3 py-1 text-[0.8rem] font-medium text-rc-muted"
+          >
+            <Icon name="i-tabler:device-mobile" class="text-sm text-rc-accent" aria-hidden="true" />
+            {{ copy.duo.eyebrow }}
+          </p>
+          <h2 class="rc-display mt-5 text-4xl leading-[1.08] font-bold text-balance md:text-5xl">
+            {{ copy.duo.title }}
+          </h2>
+          <p class="mt-4 max-w-[44ch] text-lg leading-relaxed text-pretty text-rc-muted">
+            {{ copy.duo.text }}
+          </p>
+          <NuxtLink
+            :to="featurePath('iphone-duo')"
+            class="mt-4 inline-flex items-center gap-1 font-medium text-rc-accent hover:underline"
+          >
+            {{ copy.features.learnMore }}
+            <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
+          </NuxtLink>
+          <ul class="mt-7 space-y-3">
+            <li v-for="point in copy.duo.points" :key="point" class="flex items-center gap-3">
+              <span
+                class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rc-deep/25 text-rc-accent"
+              >
+                <Icon name="i-tabler:check" class="text-base" aria-hidden="true" />
+              </span>
+              {{ point }}
+            </li>
+          </ul>
+        </div>
+        <div data-reveal class="mx-auto w-full max-w-md">
+          <RecurredTourVideo
+            square
+            :src="`/img/recurred/l10n/${locale.assets}/duo-unfold.mp4`"
+            :poster="`/img/recurred/l10n/${locale.assets}/duo-unfold-poster.webp`"
+            :label="copy.duo.videoLabel"
+            :play-label="copy.tour.play"
+            :pause-label="copy.tour.pause"
           />
         </div>
       </div>

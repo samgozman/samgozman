@@ -12,13 +12,16 @@ export default {
     title: 'Cada renovación, *antes de que te cobren.*',
     text: 'Mira lo próximo que se renueva, recibe un aviso antes de que acabe una prueba gratis y descubre qué cancelar.',
     chips: ['Sin cuenta', 'Sin acceso bancario', 'Todo en español'],
+    note: 'Descarga gratis. Sin anuncios.',
     alt: 'Recurred en iPhone: lo próximo que se renueva y cada suscripción con su precio y fecha de renovación'
   },
   badgeAlt: 'Descárgalo en el App Store',
   tour: {
     title: 'Cada cargo, a la vista.',
     text: 'Lo próximo que se renueva, cada pago en su día, todo el año en un solo total y lo que podrías recortar.',
-    label: 'Un breve recorrido por Recurred en iPhone'
+    label: 'Un breve recorrido por Recurred en iPhone',
+    play: 'Reproducir el recorrido',
+    pause: 'Pausar el recorrido'
   },
   features: {
     title: 'Pensada para tu forma de pagar.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: '¿En qué dispositivos funciona?',
-        a: 'En iPhone y iPad con iOS 18 o posterior, y en Mac con macOS 15 o posterior. Una sola descarga del App Store sirve para los tres, sincronizados por iCloud.'
+        a: 'En iPhone con iOS 18 o posterior, en iPad con iPadOS 18 o posterior y en Mac con macOS 15 o posterior. Una sola descarga del App Store sirve para los tres, sincronizados por iCloud.'
       },
       {
         q: '¿Me avisa antes de que acabe una prueba gratis?',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: '¿Quién hace Recurred?',
-        a: 'Un desarrollador independiente. La creé para controlar mis propias suscripciones y después la pulí hasta que mereció la pena compartirla.'
+        a: 'Es un proyecto independiente de una sola persona. La creé para controlar mis propias suscripciones y después la pulí hasta que mereció la pena compartirla.'
       }
     ]
   },

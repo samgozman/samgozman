@@ -12,13 +12,16 @@ export default {
     title: 'O každém obnovení víte *dřív, než zaplatíte.*',
     text: 'Uvidíte, co se obnoví příště, dostanete připomínku před koncem zkušebního období a poznáte, co zrušit.',
     chips: ['Bez účtu', 'Bez napojení na banku', 'Celé v češtině'],
+    note: 'Zdarma ke stažení. Bez reklam.',
     alt: 'Recurred na iPhonu: co se obnoví příště a všechna předplatná s cenou a datem obnovení'
   },
   badgeAlt: 'Stáhnout v App Storu',
   tour: {
     title: 'Každá platba jako na dlani.',
     text: 'Co se obnoví příště, každá platba ve svůj den, celý rok v jednom součtu a co můžete zrušit.',
-    label: 'Krátká prohlídka aplikace Recurred na iPhonu'
+    label: 'Krátká prohlídka aplikace Recurred na iPhonu',
+    play: 'Přehrát prohlídku',
+    pause: 'Pozastavit prohlídku'
   },
   features: {
     title: 'Ušitý na míru tomu, jak platíte.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Na kterých zařízeních funguje?',
-        a: 'Na iPhonu a iPadu se systémem iOS 18 nebo novějším a na Macu se systémem macOS 15 nebo novějším. Jedno stažení z App Storu platí pro všechna tři zařízení a iCloud mezi nimi vše synchronizuje.'
+        a: 'Na iPhonu se systémem iOS 18 nebo novějším, na iPadu se systémem iPadOS 18 nebo novějším a na Macu se systémem macOS 15 nebo novějším. Jedno stažení z App Storu platí pro všechna tři zařízení a iCloud mezi nimi vše synchronizuje.'
       },
       {
         q: 'Připomene mi konec zkušebního období zdarma?',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Kdo za Recurred stojí?',
-        a: 'Jeden nezávislý vývojář. Vytvořil jsem ho, abych dostal pod kontrolu svá vlastní předplatná, a pak ho vyladil natolik, aby se dal sdílet.'
+        a: 'Jeden nezávislý vývojář. Recurred vznikl, aby mi pomohl dostat pod kontrolu vlastní předplatná, a postupně dozrál natolik, aby se dal sdílet.'
       }
     ]
   },

@@ -12,13 +12,16 @@ export default {
     title: '모든 갱신을 *결제되기 전에* 확인하세요.',
     text: '다음 갱신을 미리 보고, 무료 체험이 끝나기 전에 알림을 받고, 해지할 구독을 찾아보세요.',
     chips: ['계정 없음', '은행 로그인 없음', '한국어 완벽 지원'],
+    note: '무료 다운로드. 광고 없음.',
     alt: 'iPhone의 Recurred: 다음에 갱신될 항목과 가격, 갱신일이 표시된 모든 구독'
   },
   badgeAlt: 'App Store에서 다운로드하기',
   tour: {
     title: '모든 결제를 한눈에.',
     text: '다음 갱신, 날짜별 결제, 1년 치 합계, 그리고 줄일 수 있는 지출까지.',
-    label: 'iPhone의 Recurred 간단히 둘러보기'
+    label: 'iPhone의 Recurred 간단히 둘러보기',
+    play: '둘러보기 재생',
+    pause: '둘러보기 일시정지'
   },
   features: {
     title: '내 결제 방식에 꼭 맞게.',

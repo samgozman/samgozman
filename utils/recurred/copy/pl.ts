@@ -12,13 +12,16 @@ export default {
     title: 'Wiedz o każdym odnowieniu, *zanim zapłacisz.*',
     text: 'Zobacz najbliższe odnowienia, dostań przypomnienie przed końcem okresu próbnego i sprawdź, co anulować.',
     chips: ['Bez konta', 'Bez dostępu do banku', 'W pełni po polsku'],
+    note: 'Za darmo. Bez reklam.',
     alt: 'Recurred na iPhonie: najbliższe odnowienia i wszystkie subskrypcje z ceną i datą odnowienia'
   },
   badgeAlt: 'Pobierz z App Store',
   tour: {
     title: 'Każda płatność jak na dłoni.',
     text: 'Najbliższe odnowienia, każda płatność w swoim dniu, cały rok w jednej kwocie i to, z czego możesz zrezygnować.',
-    label: 'Krótka prezentacja Recurred na iPhonie'
+    label: 'Krótka prezentacja Recurred na iPhonie',
+    play: 'Odtwórz prezentację',
+    pause: 'Wstrzymaj prezentację'
   },
   features: {
     title: 'Na miarę Twoich płatności.',
@@ -32,7 +35,7 @@ export default {
       {
         screen: 'import-describe-result',
         title: 'Albo po prostu je opisz',
-        text: 'Napisz lub podyktuj listę zwykłymi słowami w obsługiwanym języku. Apple Intelligence uzupełni szczegóły na Twoim urządzeniu.',
+        text: 'Napisz lub podyktuj listę zwykłymi słowami w języku obsługiwanym przez Apple Intelligence. Recurred uzupełni szczegóły na Twoim urządzeniu.',
         alt: 'Subskrypcje uzupełnione przez Recurred na podstawie zdania, które je opisuje'
       },
       {
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Na jakich urządzeniach działa Recurred?',
-        a: 'Na iPhonie i iPadzie z iOS 18 lub nowszym oraz na Macu z macOS 15 lub nowszym. Jedno pobranie z App Store wystarczy na wszystkie trzy, a iCloud synchronizuje je ze sobą.'
+        a: 'Na iPhonie z iOS 18 lub nowszym, iPadzie z iPadOS 18 lub nowszym oraz na Macu z macOS 15 lub nowszym. Jedno pobranie z App Store wystarczy na wszystkie trzy, a iCloud synchronizuje je ze sobą.'
       },
       {
         q: 'Czy przypomni mi o końcu okresu próbnego?',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Kto tworzy Recurred?',
-        a: 'Jeden niezależny programista. Stworzyłem go, żeby zapanować nad własnymi subskrypcjami, a potem dopracowałem na tyle, by się nim podzielić.'
+        a: 'Jeden niezależny programista. Recurred powstał, by zapanować nad własnymi subskrypcjami, a potem został dopracowany na tyle, by się nim podzielić.'
       }
     ]
   },

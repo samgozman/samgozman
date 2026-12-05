@@ -12,13 +12,16 @@ export default {
     title: 'Saiba de cada renovação *antes da cobrança.*',
     text: 'Veja as próximas renovações, receba um lembrete antes do fim de um teste grátis e descubra o que cancelar.',
     chips: ['Sem cadastro', 'Sem login do banco', '100% em português'],
+    note: 'Grátis e sem anúncios.',
     alt: 'Recurred no iPhone: o que renova a seguir e cada assinatura com preço e data de renovação'
   },
   badgeAlt: 'Baixar na App Store',
   tour: {
     title: 'Cada cobrança às claras.',
     text: 'As próximas renovações, cada pagamento no seu dia, o ano inteiro em um só total e o que dá para cortar.',
-    label: 'Um tour rápido pelo Recurred no iPhone'
+    label: 'Um tour rápido pelo Recurred no iPhone',
+    play: 'Reproduzir o tour',
+    pause: 'Pausar o tour'
   },
   features: {
     title: 'Feito para o jeito que você paga.',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Quem faz o Recurred?',
-        a: 'Um desenvolvedor independente. Criei o app para colocar minhas próprias assinaturas sob controle e depois caprichei até ele ficar bom o bastante para compartilhar.'
+        a: 'Um projeto independente, feito por uma única pessoa. Criei o app para colocar minhas próprias assinaturas sob controle e depois caprichei até ele ficar bom o bastante para compartilhar.'
       }
     ]
   },

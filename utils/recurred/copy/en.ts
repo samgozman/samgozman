@@ -15,13 +15,16 @@ export default {
     title: 'Know every renewal *before it charges you.*',
     text: 'See what renews next, get reminded before free trials end, and spot what to cancel.',
     chips: ['No account', 'No bank login', '24 languages'],
+    note: 'Free download. No ads.',
     alt: 'Recurred on iPhone: what renews next, and every subscription with its price and renewal date'
   },
   badgeAlt: 'Download on the App Store',
   tour: {
     title: 'Every charge, in plain sight.',
     text: 'What renews next, every payment on its day, the whole year in one total, and what you could cut.',
-    label: 'A short tour of Recurred on iPhone'
+    label: 'A short tour of Recurred on iPhone',
+    play: 'Play the tour',
+    pause: 'Pause the tour'
   },
   features: {
     title: 'Built for the way you pay.',
@@ -80,7 +83,12 @@ export default {
   privacy: {
     title: 'Your subscriptions stay yours.',
     text: 'They live on your device and in your own iCloud, and they are never sent to us.',
-    points: ['No account to create', 'No bank login, ever', 'No ads and no tracking', 'Usage data only if you opt in'],
+    points: [
+      'No account to create',
+      'No bank login, ever',
+      'No ads and no tracking',
+      'Usage data only if you opt in'
+    ],
     link: 'Read the privacy policy'
   },
   languages: {
@@ -104,7 +112,7 @@ export default {
       },
       {
         q: 'Which devices does it run on?',
-        a: 'iPhone and iPad with iOS 18 or later, and Mac with macOS 15 or later. One download from the App Store covers all three, kept in step through iCloud.'
+        a: 'iPhone with iOS 18 or later, iPad with iPadOS 18 or later, and Mac with macOS 15 or later. One download from the App Store covers all three, kept in step through iCloud.'
       },
       {
         q: 'Will it remind me before a free trial ends?',

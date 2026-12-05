@@ -1,12 +1,20 @@
 <script setup lang="ts">
 // The 12 s product tour (recurred-ios: src/videos/website/Tour.tsx), muted and looping. Nothing
 // downloads until it nears the screen; it plays only while visible. With reduced motion (or Low
-// Power Mode, which blocks autoplay) the poster stands alone and a tap plays it.
-const props = defineProps<{ src: string; poster: string; label: string }>()
+// Power Mode, which blocks autoplay) the poster stands alone until a tap. A play/pause button is
+// always there (WCAG 2.2.2), and a pause the visitor chose survives scrolling away and back.
+const props = defineProps<{
+  src: string
+  poster: string
+  label: string
+  playLabel: string
+  pauseLabel: string
+}>()
 
 const video = ref<HTMLVideoElement>()
 const loaded = ref(false)
 const playing = ref(false)
+let userPaused = false
 let observer: IntersectionObserver | undefined
 
 const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
@@ -29,6 +37,7 @@ async function play() {
 function toggle() {
   const el = video.value
   if (!el) return
+  userPaused = !el.paused
   if (el.paused) play()
   else el.pause()
 }
@@ -37,9 +46,8 @@ onMounted(() => {
   observer = new IntersectionObserver(
     ([entry]) => {
       if (!entry) return
-      // With reduced motion nothing loads until a tap: the poster stands alone.
       if (entry.isIntersecting) {
-        if (!reduceMotion()) play()
+        if (!reduceMotion() && !userPaused) play()
       } else video.value?.pause()
     },
     { rootMargin: '200px 0px', threshold: 0.25 }
@@ -69,13 +77,17 @@ onBeforeUnmount(() => observer?.disconnect())
       @click="toggle"
     />
     <button
-      v-show="!playing"
       type="button"
-      class="absolute bottom-4 end-4 inline-flex h-12 w-12 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-md transition hover:bg-white/25"
-      :aria-label="label"
-      @click="play"
+      class="absolute end-4 bottom-4 inline-flex h-11 w-11 items-center justify-center rounded-full bg-white/15 text-white backdrop-blur-md transition hover:bg-white/25 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-rc-accent"
+      :class="playing ? 'opacity-60 hover:opacity-100 focus-visible:opacity-100' : ''"
+      :aria-label="playing ? pauseLabel : playLabel"
+      @click="toggle"
     >
-      <Icon name="i-tabler:player-play-filled" class="text-xl" aria-hidden="true" />
+      <Icon
+        :name="playing ? 'i-tabler:player-pause-filled' : 'i-tabler:player-play-filled'"
+        class="text-lg"
+        aria-hidden="true"
+      />
     </button>
   </div>
 </template>

@@ -12,13 +12,16 @@ export default {
     title: 'Aucun renouvellement *ne vous prend de court.*',
     text: 'Voyez les renouvellements à venir, recevez un rappel avant la fin d’un essai gratuit et repérez quoi résilier.',
     chips: ['Sans compte', 'Sans accès bancaire', 'Tout en français'],
+    note: 'Gratuit. Sans publicité.',
     alt: 'Recurred sur iPhone : ce qui se renouvelle bientôt, et chaque abonnement avec son prix et sa date de renouvellement'
   },
   badgeAlt: 'Télécharger dans l’App Store',
   tour: {
     title: 'Chaque paiement, bien en vue.',
     text: 'Ce qui se renouvelle bientôt, chaque paiement à sa date, toute l’année en un seul total et ce dont vous pourriez vous passer.',
-    label: 'Courte présentation de Recurred sur iPhone'
+    label: 'Courte présentation de Recurred sur iPhone',
+    play: 'Lancer la présentation',
+    pause: 'Mettre la présentation en pause'
   },
   features: {
     title: 'Pensé pour votre façon de payer.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Sur quels appareils fonctionne Recurred ?',
-        a: 'iPhone et iPad sous iOS 18 ou version ultérieure, et Mac sous macOS 15 ou version ultérieure. Un seul téléchargement sur l’App Store pour les trois, synchronisés par iCloud.'
+        a: 'iPhone sous iOS 18 ou version ultérieure, iPad sous iPadOS 18 ou version ultérieure, et Mac sous macOS 15 ou version ultérieure. Un seul téléchargement sur l’App Store pour les trois, synchronisés par iCloud.'
       },
       {
         q: 'Un rappel avant la fin d’un essai gratuit ?',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Qui développe Recurred ?',
-        a: 'Un développeur indépendant. Je l’ai créée pour reprendre le contrôle de mes propres abonnements, puis je l’ai peaufinée jusqu’à pouvoir la partager.'
+        a: 'Une seule personne, en toute indépendance. Je l’ai créée pour reprendre le contrôle de mes propres abonnements, puis je l’ai peaufinée jusqu’à pouvoir la partager.'
       }
     ]
   },

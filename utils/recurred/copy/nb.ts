@@ -12,13 +12,16 @@ export default {
     title: 'Se hver fornyelse *før pengene trekkes.*',
     text: 'Se hva som fornyes snart, få påminnelse før gratis prøveperioder slutter, og finn ut hva du bør si opp.',
     chips: ['Uten konto', 'Uten bankpålogging', 'Helt på norsk'],
+    note: 'Gratis. Uten reklame.',
     alt: 'Recurred på iPhone: hva som fornyes neste gang, og alle abonnementer med pris og fornyelsesdato'
   },
   badgeAlt: 'Last ned i App Store',
   tour: {
     title: 'Alle betalinger i full oversikt.',
     text: 'Hva som fornyes snart, hver betaling på sin dag, hele året i én sum, og hva du kan kutte.',
-    label: 'En kort omvisning i Recurred på iPhone'
+    label: 'En kort omvisning i Recurred på iPhone',
+    play: 'Spill av omvisningen',
+    pause: 'Sett omvisningen på pause'
   },
   features: {
     title: 'Laget for måten du betaler på.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Hvilke enheter fungerer den på?',
-        a: 'iPhone og iPad med iOS 18 eller nyere, og Mac med macOS 15 eller nyere. Én nedlasting fra App Store dekker alle tre, synkronisert via iCloud.'
+        a: 'iPhone med iOS 18 eller nyere, iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én nedlasting fra App Store dekker alle tre, synkronisert via iCloud.'
       },
       {
         q: 'Får jeg en påminnelse før en gratis prøveperiode slutter?',

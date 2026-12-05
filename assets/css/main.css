@@ -103,6 +103,15 @@ body[data-canvas='recurred'] ::selection {
 :is(:lang(ar), :lang(he), :lang(hi), :lang(ja), :lang(ko), :lang(zh)) .rc-display {
   letter-spacing: 0;
 }
+/* Korean (all of the page) breaks between words, not inside them. Japanese and Chinese headlines break only at the
+   zero-width spaces their copy places between phrases (and at full-width punctuation). */
+html:lang(ko) body[data-canvas='recurred'] {
+  word-break: keep-all;
+}
+:is(:lang(ja), :lang(zh)) .rc-display {
+  word-break: keep-all;
+  line-break: strict;
+}
 
 /* Scroll reveal (components/recurred/Landing.vue adds .rc-reveal-ready once it can observe).
    Without JS, or with reduced motion, everything is simply there. */

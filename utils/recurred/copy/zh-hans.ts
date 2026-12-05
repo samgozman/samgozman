@@ -9,19 +9,22 @@ export default {
   nav: { features: '功能', privacy: '隐私', support: '支持', language: '语言' },
   hero: {
     eyebrow: '适用于 iPhone、iPad 和 Mac 的订阅管理工具',
-    title: '每笔续订，*扣款前就知道。*',
+    title: '每笔续订，*扣款前\u200B就知道。*',
     text: '看清接下来续订什么，免费试用结束前收到提醒，找出该退订的项目。',
     chips: ['无需账户', '无需登录银行', '全面支持简体中文'],
+    note: '免费下载，没有广告。',
     alt: 'iPhone 上的 Recurred：接下来的续订，以及每个订阅的价格和续订日期'
   },
   badgeAlt: '在 App Store 下载',
   tour: {
-    title: '每笔扣款，一目了然。',
+    title: '每笔扣款，\u200B一目了然。',
     text: '接下来续订什么、每笔付款落在哪一天、全年总共花多少，以及哪些可以省掉。',
-    label: 'iPhone 版 Recurred 快速导览'
+    label: 'iPhone 版 Recurred 快速导览',
+    play: '播放导览',
+    pause: '暂停导览'
   },
   features: {
-    title: '贴合你的付款方式。',
+    title: '贴合\u200B你的\u200B付款方式。',
     items: [
       {
         screen: 'add-subscription',
@@ -62,30 +65,30 @@ export default {
     ]
   },
   reminders: {
-    title: '扣款之前，先提醒你。',
+    title: '扣款之前，\u200B先提醒你。',
     text: '每次续订前、免费试用转为付费前，都会收到提醒。小组件让应付款项一直显示在主屏幕上。',
     upNextAlt: '“即将付款”小组件，显示接下来的三笔扣款及价格',
     thisMonthAlt: '“本月”小组件，显示本月至今已付的金额'
   },
   devices: {
-    title: '一份清单，所有设备同步。',
+    title: '一份清单，\u200B所有设备\u200B同步。',
     text: 'iPhone、iPad 和 Mac 通过你自己的 iCloud 保持同步。在一台设备上添加订阅，其他设备上就已经有了。',
     macAlt: 'Recurred 原生 Mac App，显示本月概况、即将到来的扣款和所有订阅',
     ipadAlt: 'iPad 上的 Recurred，概览与订阅列表并排显示',
     iphoneAlt: 'iPhone 上的 Recurred'
   },
   privacy: {
-    title: '你的订阅，只属于你。',
+    title: '你的订阅，\u200B只属于你。',
     text: '订阅数据存储在你的设备和你自己的 iCloud 中，从不发送给我们。',
     points: ['无需创建账户', '永远无需登录银行', '无广告，无跟踪', '仅在你同意时共享使用数据'],
     link: '阅读隐私政策'
   },
   languages: {
-    title: '说你的语言。',
+    title: '说\u200B你的语言。',
     text: 'Recurred 已翻译成 24 种语言，并支持任何货币。'
   },
   faq: {
-    title: '常见问题。',
+    title: '常见\u200B问题。',
     items: [
       {
         q: 'Recurred 免费吗？',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: '支持哪些设备？',
-        a: '搭载 iOS 18 或更高版本的 iPhone 和 iPad，以及搭载 macOS 15 或更高版本的 Mac。在 App Store 下载一次，三种设备都能使用，并通过 iCloud 保持同步。'
+        a: '搭载 iOS 18 或更高版本的 iPhone、搭载 iPadOS 18 或更高版本的 iPad，以及搭载 macOS 15 或更高版本的 Mac。在 App Store 下载一次，三种设备都能使用，并通过 iCloud 保持同步。'
       },
       {
         q: '免费试用结束前会提醒我吗？',
@@ -130,7 +133,7 @@ export default {
     ]
   },
   cta: {
-    title: '让每个订阅都尽在掌握。',
+    title: '让\u200B每个订阅\u200B都尽在掌握。',
     text: '管理订阅，不需要再多一个订阅。',
     requirements: '在 App Store 免费下载。需要 iOS 18、iPadOS 18 或 macOS 15 及更高版本。'
   },

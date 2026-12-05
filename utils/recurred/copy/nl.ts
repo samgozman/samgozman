@@ -12,13 +12,16 @@ export default {
     title: 'Elke verlenging in beeld, *voordat je betaalt.*',
     text: 'Zie wat binnenkort wordt verlengd, krijg een seintje voordat je proefperiode afloopt en ontdek wat weg kan.',
     chips: ['Geen account', 'Geen bankkoppeling', 'In het Nederlands'],
+    note: 'Gratis. Geen advertenties.',
     alt: 'Recurred op iPhone: wat binnenkort wordt verlengd, en elk abonnement met prijs en verlengdatum'
   },
   badgeAlt: 'Download in de App Store',
   tour: {
     title: 'Elke betaling in één oogopslag.',
     text: 'Wat binnenkort wordt verlengd, elke betaling op de juiste dag, het hele jaar in één totaal en wat je kunt schrappen.',
-    label: 'Een korte rondleiding door Recurred op iPhone'
+    label: 'Een korte rondleiding door Recurred op iPhone',
+    play: 'Rondleiding afspelen',
+    pause: 'Rondleiding pauzeren'
   },
   features: {
     title: 'Gemaakt voor hoe jij betaalt.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Op welke apparaten werkt het?',
-        a: 'iPhone en iPad met iOS 18 of nieuwer, en Mac met macOS 15 of nieuwer. Eén download uit de App Store werkt op alle drie, gesynchroniseerd via iCloud.'
+        a: 'iPhone met iOS 18 of nieuwer, iPad met iPadOS 18 of nieuwer en Mac met macOS 15 of nieuwer. Eén download uit de App Store werkt op alle drie, gesynchroniseerd via iCloud.'
       },
       {
         q: 'Krijg ik een herinnering voordat een gratis proefperiode afloopt?',

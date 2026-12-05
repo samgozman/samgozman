@@ -9,19 +9,22 @@ export default {
   nav: { features: '功能', privacy: '隱私', support: '支援', language: '語言' },
   hero: {
     eyebrow: 'iPhone、iPad 與 Mac 的訂閱管理工具',
-    title: '每一筆續訂，*扣款前就知道。*',
+    title: '每一筆\u200B續訂，*扣款前\u200B就知道。*',
     text: '看清接下來要續訂什麼，在免費試用結束前收到提醒，找出該取消的訂閱。',
     chips: ['不需要帳號', '不必登入銀行', '完整繁體中文介面'],
+    note: '免費下載，沒有廣告。',
     alt: 'iPhone 上的 Recurred：接下來要續訂的項目，以及每個訂閱的價格和續訂日期'
   },
   badgeAlt: '在 App Store 下載',
   tour: {
-    title: '每筆付款，一目了然。',
+    title: '每筆\u200B付款，一目了然。',
     text: '接下來要續訂什麼、每筆付款在哪一天、全年總共花多少，以及哪些可以取消。',
-    label: 'iPhone 上的 Recurred 簡短導覽'
+    label: 'iPhone 上的 Recurred 簡短導覽',
+    play: '播放導覽',
+    pause: '暫停導覽'
   },
   features: {
-    title: '為你的付款習慣而設計。',
+    title: '為你的\u200B付款習慣\u200B而設計。',
     items: [
       {
         screen: 'add-subscription',
@@ -62,30 +65,30 @@ export default {
     ]
   },
   reminders: {
-    title: '扣款之前，先提醒你。',
+    title: '扣款\u200B之前，先\u200B提醒你。',
     text: '每次續訂前、免費試用轉為付費前，都會收到提醒。主畫面小工具則隨時顯示待付款的項目。',
     upNextAlt: '「即將付款」小工具，顯示接下來三筆付款和價格',
     thisMonthAlt: '「本月」小工具，顯示本月目前已付了多少'
   },
   devices: {
-    title: '每台裝置，同一份清單。',
+    title: '每台\u200B裝置，同一份\u200B清單。',
     text: 'iPhone、iPad 和 Mac 透過你自己的 iCloud 保持同步。在一台裝置上新增訂閱，其他裝置上就已經有了。',
     macAlt: 'Recurred 原生 Mac App，顯示本月概況、即將付款的項目和所有訂閱',
     ipadAlt: 'iPad 上的 Recurred，儀表板和訂閱並排顯示',
     iphoneAlt: 'iPhone 上的 Recurred'
   },
   privacy: {
-    title: '你的訂閱，只屬於你。',
+    title: '你的\u200B訂閱，只\u200B屬於你。',
     text: '你的訂閱存放在你的裝置和你自己的 iCloud 中，絕不會傳送給我們。',
     points: ['不需要建立帳號', '永遠不必登入銀行', '沒有廣告，也沒有追蹤', '使用資料經你同意才會分享'],
     link: '閱讀隱私權政策'
   },
   languages: {
-    title: '用你熟悉的語言。',
+    title: '用你\u200B熟悉的\u200B語言。',
     text: 'Recurred 已翻譯成 24 種語言，並支援任何貨幣。'
   },
   faq: {
-    title: '常見問題',
+    title: '常見\u200B問題',
     items: [
       {
         q: 'Recurred 是免費的嗎？',
@@ -130,7 +133,7 @@ export default {
     ]
   },
   cta: {
-    title: '你的訂閱，從此盡在掌握。',
+    title: '你的\u200B訂閱，從此\u200B盡在掌握。',
     text: '管理訂閱，不需要再多一個訂閱。',
     requirements: '在 App Store 免費下載。需要 iOS 18、iPadOS 18 或 macOS 15 或以上版本。'
   },

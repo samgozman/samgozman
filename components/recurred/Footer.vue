@@ -56,7 +56,7 @@ const englishOnly = computed(() => props.slug !== 'en')
       </div>
       <!-- Apple trademark credit lines, required by Apple's marketing guidelines
            when the App Store badge is used (once per website is enough). -->
-      <p class="w-full basis-full text-xs leading-relaxed text-white/40" lang="en" dir="ltr">
+      <p class="w-full basis-full text-xs leading-relaxed text-rc-muted" lang="en" dir="ltr">
         Apple, the Apple logo, App Store, iPhone, iPad, Mac, and iCloud are trademarks of Apple
         Inc., registered in the U.S. and other countries and regions. IOS is a trademark or
         registered trademark of Cisco in the U.S. and other countries and is used under license.

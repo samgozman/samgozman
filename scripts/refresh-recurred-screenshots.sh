@@ -41,6 +41,8 @@ for pair in "${locales[@]}"; do
   [[ -z "${ONLY:-}" || " $ONLY " == *" $slug "* ]] || continue
   renders="$SRC/website/$capture" captures="$SRC/locales/$capture"
   [[ -d "$renders" ]] || { echo "!!! $slug: no renders in $renders"; exit 1; }
+  [[ -f "$captures/mac/mac-home.png" ]] || { echo "!!! $slug: no Mac capture in $captures/mac"; exit 1; }
+  [[ -d "$captures/widgets" ]] || { echo "!!! $slug: no widget captures in $captures/widgets"; exit 1; }
   out="$DEST/$slug"
   mkdir -p "$out"
   for screen in "${phones[@]}"; do
@@ -50,8 +52,10 @@ for pair in "${locales[@]}"; do
   done
   cutout "$renders/ipad-home.png" "$out/ipad-home.webp" 1400
   # The Mac window carries its own chrome and a baked shadow on transparency: shown as is.
-  magick "$captures/mac/mac-home.png" -resize 1600x PNG32:"$out/mac-home.png" 2>/dev/null
-  cwebp -quiet -q 82 -alpha_q 90 -m 6 "$out/mac-home.png" -o "$out/mac-home.webp" && rm "$out/mac-home.png"
+  # (The Mac captures carry an iCCP chunk ImageMagick warns about; the image itself is fine.)
+  magick -quiet "$captures/mac/mac-home.png" -resize 1600x PNG32:"$out/mac-home.png"
+  cwebp -quiet -q 82 -alpha_q 90 -m 6 "$out/mac-home.png" -o "$out/mac-home.webp"
+  rm "$out/mac-home.png"
   for widget in upnext-medium-01-three-payments-dark thismonth-medium-01-tracking-dark; do
     cwebp -quiet -q 85 -alpha_q 90 -m 6 -resize 728 0 "$captures/widgets/$widget.png" -o "$out/widget-${widget%%-*}.webp"
   done
@@ -59,7 +63,8 @@ for pair in "${locales[@]}"; do
   ffmpeg -loglevel error -y -i "$renders/tour.mp4" -c:v libx264 -preset slow -crf 27 -profile:v high \
     -pix_fmt yuv420p -movflags +faststart -an "$out/tour.mp4"
   ffmpeg -loglevel error -y -i "$renders/tour.mp4" -frames:v 1 "$out/tour-poster.png"
-  cwebp -quiet -q 80 "$out/tour-poster.png" -o "$out/tour-poster.webp" && rm "$out/tour-poster.png"
+  cwebp -quiet -q 80 "$out/tour-poster.png" -o "$out/tour-poster.webp"
+  rm "$out/tour-poster.png"
   echo "$slug: $(du -sh "$out" | cut -f1)"
 done
 

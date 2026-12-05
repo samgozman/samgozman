@@ -46,9 +46,9 @@ const home = computed(() => recurredPath(props.locale))
         <NuxtLink
           :to="`${home}#languages`"
           class="ms-1 inline-flex items-center gap-1.5 rounded-full border border-rc-line px-3 py-1.5 transition-colors hover:border-white/20 hover:text-rc-text"
-          :aria-label="nav.language"
         >
           <Icon name="i-tabler:world" class="text-base" aria-hidden="true" />
+          <span class="sr-only">{{ nav.language }}: </span>
           <span>{{ locale.name }}</span>
         </NuxtLink>
       </div>

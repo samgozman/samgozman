@@ -12,13 +12,16 @@ export default {
     title: 'Jede Verlängerung im Blick, *bevor sie kostet.*',
     text: 'Sieh, was als Nächstes ansteht, lass dich erinnern, bevor Gratis-Testphasen enden, und erkenne, was weg kann.',
     chips: ['Kein Konto', 'Kein Bank-Login', 'Ganz auf Deutsch'],
+    note: 'Kostenlos. Keine Werbung.',
     alt: 'Recurred auf dem iPhone: was sich als Nächstes verlängert und jedes Abo mit Preis und Verlängerungsdatum'
   },
   badgeAlt: 'Laden im App Store',
   tour: {
     title: 'Jede Zahlung auf einen Blick.',
     text: 'Was sich als Nächstes verlängert, jede Zahlung an ihrem Tag, das ganze Jahr in einer Summe und was du streichen könntest.',
-    label: 'Eine kurze Tour durch Recurred auf dem iPhone'
+    label: 'Eine kurze Tour durch Recurred auf dem iPhone',
+    play: 'Tour abspielen',
+    pause: 'Tour pausieren'
   },
   features: {
     title: 'Gemacht für deinen Zahlungsalltag.',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Wer steckt hinter Recurred?',
-        a: 'Ein unabhängiger Entwickler. Ich habe Recurred gebaut, um meine eigenen Abos in den Griff zu bekommen, und es dann so weit gebracht, dass ich es mit anderen teilen kann.'
+        a: 'Recurred ist ein unabhängiges Ein-Personen-Projekt. Ich habe es gebaut, um meine eigenen Abos in den Griff zu bekommen, und es dann so weit gebracht, dass ich es mit anderen teilen kann.'
       }
     ]
   },

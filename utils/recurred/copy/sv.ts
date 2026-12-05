@@ -12,13 +12,16 @@ export default {
     title: 'Ha koll på varje förnyelse *innan pengarna dras.*',
     text: 'Se vad som förnyas härnäst, få en påminnelse innan gratis provperioder tar slut och hitta det du kan säga upp.',
     chips: ['Inget konto', 'Ingen bankkoppling', 'Helt på svenska'],
+    note: 'Gratis och utan reklam.',
     alt: 'Recurred på iPhone: vad som förnyas härnäst och alla prenumerationer med pris och förnyelsedatum'
   },
   badgeAlt: 'Hämta i App Store',
   tour: {
     title: 'Alla betalningar, svart på vitt.',
     text: 'Vad som förnyas härnäst, varje betalning på sin dag, hela året i en summa och det du kan dra ner på.',
-    label: 'En kort rundtur i Recurred på iPhone'
+    label: 'En kort rundtur i Recurred på iPhone',
+    play: 'Spela upp rundturen',
+    pause: 'Pausa rundturen'
   },
   features: {
     title: 'Byggd för hur du betalar.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Vilka enheter fungerar Recurred på?',
-        a: 'iPhone och iPad med iOS 18 eller senare, och Mac med macOS 15 eller senare. En nedladdning från App Store räcker för alla tre, och iCloud håller dem i synk.'
+        a: 'iPhone med iOS 18 eller senare, iPad med iPadOS 18 eller senare och Mac med macOS 15 eller senare. En nedladdning från App Store räcker för alla tre, och iCloud håller dem i synk.'
       },
       {
         q: 'Får jag en påminnelse innan en gratis provperiod tar slut?',

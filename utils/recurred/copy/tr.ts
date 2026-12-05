@@ -12,13 +12,16 @@ export default {
     title: 'Her yenilemeyi *paranız çekilmeden önce* bilin.',
     text: 'Sıradaki yenilemeleri görün, ücretsiz denemeler bitmeden hatırlatma alın, neyi iptal edeceğinizi bulun.',
     chips: ['Hesap yok', 'Banka girişi yok', 'Tamamen Türkçe'],
+    note: 'Ücretsiz ve reklamsız.',
     alt: "iPhone'da Recurred: sıradaki yenilemeler ve fiyatları ile yenileme tarihleriyle tüm abonelikler"
   },
   badgeAlt: "App Store'dan İndirin",
   tour: {
     title: 'Her ödeme gözünüzün önünde.',
     text: 'Sıradaki yenilemeler, kendi gününde her ödeme, tek toplamda tüm yıl ve nelerden vazgeçebileceğiniz.',
-    label: "iPhone'da Recurred ile kısa bir tur"
+    label: "iPhone'da Recurred ile kısa bir tur",
+    play: 'Turu oynat',
+    pause: 'Turu duraklat'
   },
   features: {
     title: 'Ödeme şeklinize göre tasarlandı.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Hangi aygıtlarda çalışır?',
-        a: "iOS 18 veya daha yenisini kullanan iPhone ve iPad'de, macOS 15 veya daha yenisini kullanan Mac'te. App Store'dan bir kez indirmeniz üçü için de yeterli; hepsi iCloud ile eşzamanlı kalır."
+        a: "iOS 18 veya daha yenisini kullanan iPhone'da, iPadOS 18 veya daha yenisini kullanan iPad'de ve macOS 15 veya daha yenisini kullanan Mac'te. App Store'dan bir kez indirmeniz üçü için de yeterli; hepsi iCloud ile eşzamanlı kalır."
       },
       {
         q: 'Ücretsiz deneme bitmeden hatırlatır mı?',

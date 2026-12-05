@@ -25,11 +25,14 @@ export type LandingCopy = {
     text: string
     /** Three short proof chips under the App Store button. */
     chips: [string, string, string]
+    /** One short line beside the App Store button saying it is free. */
+    note: string
     alt: string
   }
   /** The alt text of the localized App Store badge. */
   badgeAlt: string
-  tour: { title: string; text: string; label: string }
+  /** label names the video; play / pause name its button. */
+  tour: { title: string; text: string; label: string; play: string; pause: string }
   features: { title: string; items: Feature[] }
   reminders: { title: string; text: string; upNextAlt: string; thisMonthAlt: string }
   devices: { title: string; text: string; macAlt: string; ipadAlt: string; iphoneAlt: string }
@@ -39,5 +42,11 @@ export type LandingCopy = {
   cta: { title: string; text: string; requirements: string }
   /** The bar that stays at the bottom of a phone's screen once the hero button scrolls away. */
   sticky: { tagline: string; get: string }
-  footer: { tagline: string; app: string; elsewhere: string; privacyPolicy: string; englishOnly: string }
+  footer: {
+    tagline: string
+    app: string
+    elsewhere: string
+    privacyPolicy: string
+    englishOnly: string
+  }
 }

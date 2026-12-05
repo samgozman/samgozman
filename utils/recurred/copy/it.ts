@@ -12,13 +12,16 @@ export default {
     title: "Scopri ogni rinnovo *prima dell'addebito.*",
     text: 'Vedi i prossimi rinnovi, ricevi un promemoria prima della fine delle prove gratuite e capisci cosa disdire.',
     chips: ['Senza account', 'Senza login bancario', 'Tutto in italiano'],
+    note: 'Gratis, senza pubblicità.',
     alt: 'Recurred su iPhone: i prossimi rinnovi e ogni abbonamento con prezzo e data di rinnovo'
   },
   badgeAlt: 'Scarica su App Store',
   tour: {
     title: 'Ogni addebito, ben in vista.',
     text: "Cosa si rinnova a breve, ogni pagamento nel suo giorno, l'anno intero in un solo totale e cosa potresti tagliare.",
-    label: 'Un breve tour di Recurred su iPhone'
+    label: 'Un breve tour di Recurred su iPhone',
+    play: 'Avvia il tour',
+    pause: 'Metti in pausa il tour'
   },
   features: {
     title: 'Pensata per come paghi tu.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Su quali dispositivi funziona?',
-        a: 'iPhone e iPad con iOS 18 o versioni successive, e Mac con macOS 15 o versioni successive. Un solo download da App Store vale per tutti e tre, sincronizzati tramite iCloud.'
+        a: 'iPhone con iOS 18 o versioni successive, iPad con iPadOS 18 o versioni successive e Mac con macOS 15 o versioni successive. Un solo download da App Store vale per tutti e tre, sincronizzati tramite iCloud.'
       },
       {
         q: 'Mi avvisa prima della fine di una prova gratuita?',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Chi sviluppa Recurred?',
-        a: "Uno sviluppatore indipendente. L'ho creata per tenere sotto controllo i miei abbonamenti, poi l'ho rifinita abbastanza da volerla condividere."
+        a: "Un progetto indipendente di una sola persona. L'ho creata per tenere sotto controllo i miei abbonamenti, poi l'ho rifinita abbastanza da volerla condividere."
       }
     ]
   },

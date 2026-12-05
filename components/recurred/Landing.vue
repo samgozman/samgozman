@@ -92,8 +92,12 @@ onBeforeUnmount(() => observer?.disconnect())
           <p class="mt-5 max-w-[36ch] text-pretty text-lg leading-relaxed text-rc-muted md:text-xl">
             {{ copy.hero.text }}
           </p>
-          <div data-rc-cta="hero" class="mt-7">
-            <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
+          <!-- Free is said right at the button: cold visitors assume a tracker is another subscription. -->
+          <div class="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div data-rc-cta="hero">
+              <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
+            </div>
+            <p class="max-w-[14rem] text-sm leading-snug text-rc-muted">{{ copy.hero.note }}</p>
           </div>
           <ul class="mt-6 flex flex-wrap gap-2 text-sm text-rc-muted">
             <li
@@ -133,6 +137,8 @@ onBeforeUnmount(() => observer?.disconnect())
             :src="`/img/recurred/l10n/${locale.assets}/tour.mp4`"
             :poster="`/img/recurred/l10n/${locale.assets}/tour-poster.webp`"
             :label="copy.tour.label"
+            :play-label="copy.tour.play"
+            :pause-label="copy.tour.pause"
           />
         </div>
       </div>
@@ -149,7 +155,10 @@ onBeforeUnmount(() => observer?.disconnect())
         </h2>
       </div>
       <ul
-        class="rc-no-scrollbar mx-auto mt-9 flex max-w-6xl snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 md:grid md:grid-cols-6 md:gap-5 md:overflow-visible"
+        role="region"
+        tabindex="0"
+        :aria-label="copy.features.title"
+        class="rc-no-scrollbar mx-auto mt-9 flex rounded-[1.75rem] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rc-accent md:rounded-none max-w-6xl snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 md:grid md:grid-cols-6 md:gap-5 md:overflow-visible"
       >
         <li
           v-for="(feature, index) in copy.features.items"
@@ -270,7 +279,7 @@ onBeforeUnmount(() => observer?.disconnect())
     <section class="mx-auto max-w-6xl px-5 pb-20 md:pb-28">
       <div
         data-reveal
-        class="relative overflow-hidden rounded-[1.75rem] bg-[radial-gradient(120%_140%_at_10%_0%,#8B7CFF,#6455E0_55%,#3d2fb0)] px-6 py-12 text-white sm:px-10 md:px-14 md:py-16"
+        class="relative overflow-hidden rounded-[1.75rem] bg-[radial-gradient(120%_140%_at_10%_0%,#6455E0,#5243c9_55%,#3d2fb0)] px-6 py-12 text-white sm:px-10 md:px-14 md:py-16"
       >
         <img
           src="/img/recurred/glyph.svg"
@@ -283,14 +292,14 @@ onBeforeUnmount(() => observer?.disconnect())
         >
           {{ copy.privacy.title }}
         </h2>
-        <p class="mt-4 max-w-[48ch] text-pretty text-lg leading-relaxed text-white/85">
+        <p class="mt-4 max-w-[48ch] text-pretty text-lg leading-relaxed text-white">
           {{ copy.privacy.text }}
         </p>
         <ul class="mt-8 grid max-w-2xl gap-3 sm:grid-cols-2">
           <li
             v-for="(point, index) in copy.privacy.points"
             :key="point"
-            class="flex items-center gap-3 rounded-2xl bg-white/10 px-4 py-3 font-medium backdrop-blur-sm"
+            class="flex items-center gap-3 rounded-2xl bg-black/15 px-4 py-3 font-medium"
           >
             <Icon :name="privacyIcons[index]!" class="shrink-0 text-xl" aria-hidden="true" />
             {{ point }}
@@ -298,10 +307,14 @@ onBeforeUnmount(() => observer?.disconnect())
         </ul>
         <NuxtLink
           to="/apps/recurred/privacy"
-          class="mt-8 inline-flex items-center gap-1.5 font-medium underline decoration-white/40 underline-offset-4 hover:decoration-white"
+          class="mt-8 inline-block font-medium underline decoration-white/50 underline-offset-4 hover:decoration-white"
         >
-          {{ copy.privacy.link }}
-          <Icon name="i-tabler:arrow-up-right" class="rtl:-scale-x-100" aria-hidden="true" />
+          {{ copy.privacy.link
+          }}<Icon
+            name="i-tabler:arrow-up-right"
+            class="ms-1 inline align-[-0.125em] rtl:-scale-x-100"
+            aria-hidden="true"
+          />
         </NuxtLink>
       </div>
     </section>
@@ -327,7 +340,7 @@ onBeforeUnmount(() => observer?.disconnect())
             :dir="item.dir"
             :hreflang="item.lang"
             :aria-current="item.slug === locale.slug ? 'page' : undefined"
-            class="block truncate rounded-xl border px-4 py-2.5 text-center transition-colors"
+            class="flex min-h-11 items-center justify-center rounded-xl border px-3 py-2 text-center leading-tight text-balance transition-colors"
             :class="
               item.slug === locale.slug
                 ? 'border-rc-accent/60 bg-rc-deep/25 text-rc-text'
@@ -381,7 +394,7 @@ onBeforeUnmount(() => observer?.disconnect())
         <div data-rc-cta="closing" class="mt-8">
           <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="bottom" />
         </div>
-        <p class="mt-5 text-sm text-white/45">{{ copy.cta.requirements }}</p>
+        <p class="mt-5 text-sm text-rc-muted">{{ copy.cta.requirements }}</p>
       </div>
     </section>
 

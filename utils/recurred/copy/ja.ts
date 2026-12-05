@@ -9,19 +9,22 @@ export default {
   nav: { features: '機能', privacy: 'プライバシー', support: 'サポート', language: '言語' },
   hero: {
     eyebrow: 'iPhone・iPad・Mac対応のサブスク管理アプリ',
-    title: 'サブスクの更新が、*請求される前に*わかる。',
+    title: 'サブスクの\u200B更新が、\u200B*請求される\u200B前に*\u200Bわかる。',
     text: '次に更新されるサブスクがひと目でわかり、無料トライアルが終わる前には通知が届きます。解約すべきものも見えてきます。',
     chips: ['アカウント不要', '銀行連携不要', '完全日本語対応'],
+    note: '無料ダウンロード。広告なし。',
     alt: 'iPhoneのRecurred：次に更新されるサブスクと、すべてのサブスクの料金と更新日'
   },
   badgeAlt: 'App Storeからダウンロード',
   tour: {
-    title: 'すべての支払いを、ひと目で。',
+    title: 'すべての\u200B支払いを、\u200Bひと目で。',
     text: '次の更新、日ごとの支払い、1年間の合計、そして減らせる出費まで。',
-    label: 'iPhone版Recurredの短い紹介動画'
+    label: 'iPhone版Recurredの短い紹介動画',
+    play: '紹介動画を再生',
+    pause: '紹介動画を一時停止'
   },
   features: {
-    title: 'あなたの支払い方に合わせて。',
+    title: 'あなたの\u200B支払い方に\u200B合わせて。',
     items: [
       {
         screen: 'add-subscription',
@@ -62,30 +65,30 @@ export default {
     ]
   },
   reminders: {
-    title: '請求の前に、お知らせします。',
+    title: '請求の\u200B前に、\u200Bお知らせします。',
     text: '更新の前にも、無料トライアルが有料に切り替わる前にも通知が届きます。ウィジェットなら、支払予定をホーム画面で確認できます。',
     upNextAlt: '次の3件の支払いと金額を表示する「次の支払い」ウィジェット',
     thisMonthAlt: 'これまでに支払った金額を表示する「今月」ウィジェット'
   },
   devices: {
-    title: 'どのデバイスでも、同じリスト。',
+    title: 'どの\u200Bデバイスでも、\u200B同じ\u200Bリスト。',
     text: 'iPhone、iPad、Macを、あなた自身のiCloudで同期。ひとつのデバイスで追加したサブスクは、ほかのデバイスにもすでに表示されています。',
     macAlt: 'ネイティブMacアプリ版のRecurred：今月の支出、今後の支払い、すべてのサブスク',
     ipadAlt: 'ダッシュボードとサブスクを並べて表示したiPadのRecurred',
     iphoneAlt: 'iPhoneのRecurred'
   },
   privacy: {
-    title: 'サブスクのデータは、あなたのもの。',
+    title: 'サブスクの\u200Bデータは、\u200Bあなたの\u200Bもの。',
     text: 'データはデバイスとあなた自身のiCloudに保存され、開発者に送信されることはありません。',
     points: ['アカウント作成は不要', '銀行連携は一切不要', '広告もトラッキングもなし', '使用状況データは同意した場合のみ'],
     link: 'プライバシーポリシーを読む'
   },
   languages: {
-    title: 'あなたの言語で。',
+    title: 'あなたの\u200B言語で。',
     text: 'Recurredは24言語に対応し、どの通貨でも使えます。'
   },
   faq: {
-    title: 'よくある質問',
+    title: 'よくある\u200B質問',
     items: [
       {
         q: 'Recurredは無料ですか？',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: '対応デバイスは？',
-        a: 'iOS 18以降のiPhoneとiPad、macOS 15以降のMacに対応しています。App Storeから一度ダウンロードすれば3つのデバイスすべてで使え、iCloudで同期されます。'
+        a: 'iOS 18以降のiPhone、iPadOS 18以降のiPad、macOS 15以降のMacに対応しています。App Storeから一度ダウンロードすれば3つのデバイスすべてで使え、iCloudで同期されます。'
       },
       {
         q: '無料トライアルが終わる前に通知されますか？',
@@ -130,7 +133,7 @@ export default {
     ]
   },
   cta: {
-    title: 'サブスクを、しっかり管理しましょう。',
+    title: 'サブスクを、\u200Bしっかり\u200B管理しましょう。',
     text: 'サブスクを管理するのに、サブスク契約は必要ありません。',
     requirements: 'App Storeで無料。iOS 18、iPadOS 18、またはmacOS 15以降が必要です。'
   },

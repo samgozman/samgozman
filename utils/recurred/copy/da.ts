@@ -12,13 +12,16 @@ export default {
     title: 'Styr på hver fornyelse, *før pengene trækkes.*',
     text: 'Se, hvad der snart fornyes, få besked, før gratis prøveperioder slutter, og find det, du kan opsige.',
     chips: ['Ingen konto', 'Intet bank-login', 'Helt på dansk'],
+    note: 'Gratis og uden reklamer.',
     alt: 'Recurred på iPhone: det, der fornyes som det næste, og alle abonnementer med pris og fornyelsesdato'
   },
   badgeAlt: 'Hent i App Store',
   tour: {
     title: 'Alle betalinger i klart overblik.',
     text: 'Hvad der står for tur, hver betaling på sin dag, hele året samlet i ét beløb, og hvad du kan skære fra.',
-    label: 'En kort rundvisning i Recurred på iPhone'
+    label: 'En kort rundvisning i Recurred på iPhone',
+    play: 'Afspil rundvisningen',
+    pause: 'Sæt rundvisningen på pause'
   },
   features: {
     title: 'Bygget til den måde, du betaler på.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Hvilke enheder fungerer den på?',
-        a: 'iPhone og iPad med iOS 18 eller nyere og Mac med macOS 15 eller nyere. Én download fra App Store dækker alle tre, og de holdes synkroniseret via iCloud.'
+        a: 'iPhone med iOS 18 eller nyere, iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én download fra App Store dækker alle tre, og de holdes synkroniseret via iCloud.'
       },
       {
         q: 'Får jeg en påmindelse, før en gratis prøveperiode slutter?',

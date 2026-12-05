@@ -12,13 +12,16 @@ export default {
     title: 'Näe jokainen uusiutuminen *ennen veloitusta.*',
     text: 'Katso, mikä uusiutuu seuraavaksi, saa muistutus ennen kuin ilmainen kokeilu päättyy ja huomaa, mistä luopua.',
     chips: ['Ei tiliä', 'Ei pankkitunnuksia', 'Täysin suomeksi'],
+    note: 'Ilmainen, ei mainoksia.',
     alt: 'Recurred iPhonessa: seuraavaksi uusiutuvat ja kaikki tilaukset hintoineen ja uusiutumispäivineen'
   },
   badgeAlt: 'Lataa App Storesta',
   tour: {
     title: 'Jokainen veloitus näkyvillä.',
     text: 'Mikä uusiutuu seuraavaksi, jokainen maksu omana päivänään, koko vuosi yhtenä summana ja se, mistä voisit luopua.',
-    label: 'Lyhyt esittely Recurredista iPhonessa'
+    label: 'Lyhyt esittely Recurredista iPhonessa',
+    play: 'Toista esittely',
+    pause: 'Keskeytä esittely'
   },
   features: {
     title: 'Tehty siihen, miten maksat.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Millä laitteilla se toimii?',
-        a: 'iPhonessa ja iPadissa, joissa on iOS 18 tai uudempi, sekä Macissa, jossa on macOS 15 tai uudempi. Yksi lataus App Storesta kattaa kaikki kolme, ja ne synkronoituvat iCloudin kautta.'
+        a: 'iPhonessa, jossa on iOS 18 tai uudempi, iPadissa, jossa on iPadOS 18 tai uudempi, sekä Macissa, jossa on macOS 15 tai uudempi. Yksi lataus App Storesta kattaa kaikki kolme, ja ne synkronoituvat iCloudin kautta.'
       },
       {
         q: 'Muistuttaako se ennen kuin ilmainen kokeilu päättyy?',

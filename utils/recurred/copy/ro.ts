@@ -12,13 +12,16 @@ export default {
     title: 'Aflați de fiecare reînnoire *înainte de plată.*',
     text: 'Vedeți ce urmează, primiți un memento înainte să expire perioada de probă gratuită și aflați ce merită anulat.',
     chips: ['Fără cont', 'Fără acces bancar', 'Complet în română'],
+    note: 'Gratuită. Fără reclame.',
     alt: 'Recurred pe iPhone: ce se reînnoiește în curând și fiecare abonament cu prețul și data reînnoirii'
   },
   badgeAlt: 'Descărcați din App Store',
   tour: {
     title: 'Fiecare plată, la vedere.',
     text: 'Ce se reînnoiește în curând, fiecare plată în ziua ei, tot anul într-un singur total și la ce ați putea renunța.',
-    label: 'Un scurt tur al aplicației Recurred pe iPhone'
+    label: 'Un scurt tur al aplicației Recurred pe iPhone',
+    play: 'Porniți turul',
+    pause: 'Puneți turul pe pauză'
   },
   features: {
     title: 'Gândită pentru felul în care plătiți.',
@@ -101,7 +104,7 @@ export default {
       },
       {
         q: 'Pe ce dispozitive funcționează?',
-        a: 'Pe iPhone și iPad cu iOS 18 sau o versiune ulterioară și pe Mac cu macOS 15 sau o versiune ulterioară. O singură descărcare din App Store le acoperă pe toate trei, sincronizate prin iCloud.'
+        a: 'Pe iPhone cu iOS 18 sau o versiune ulterioară, pe iPad cu iPadOS 18 sau o versiune ulterioară și pe Mac cu macOS 15 sau o versiune ulterioară. O singură descărcare din App Store le acoperă pe toate trei, sincronizate prin iCloud.'
       },
       {
         q: 'Primesc un memento înainte să se încheie o perioadă de probă gratuită?',
@@ -125,7 +128,7 @@ export default {
       },
       {
         q: 'Cine dezvoltă Recurred?',
-        a: 'Un singur dezvoltator independent. Am creat-o ca să-mi țin propriile abonamente sub control, apoi am șlefuit-o până a fost destul de bună ca s-o împart cu alții.'
+        a: 'Un proiect independent al unei singure persoane. Am creat-o ca să-mi țin propriile abonamente sub control, apoi am șlefuit-o până a fost destul de bună ca s-o împart cu alții.'
       }
     ]
   },

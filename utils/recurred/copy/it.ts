@@ -47,7 +47,7 @@ export default {
       {
         screen: 'overdue',
         title: 'Le bollette che paghi a mano',
-        text: "Affitto, luce, una fattura. Recurred ti avvisa quando una scade senza essere pagata e registra quanto è costata davvero.",
+        text: 'Affitto, luce, una fattura. Recurred ti avvisa quando una scade senza essere pagata e registra quanto è costata davvero.',
         alt: 'Una bolletta in ritardo in attesa di essere segnata come pagata'
       },
       {
@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: 'I tuoi abbonamenti restano tuoi.',
     text: 'Sono salvati sul tuo dispositivo e nel tuo iCloud, e non ci vengono mai inviati.',
-    points: ['Nessun account da creare', 'Mai un login bancario', 'Né pubblicità né tracciamento', 'Dati di utilizzo solo se vuoi'],
+    points: [
+      'Nessun account da creare',
+      'Mai un login bancario',
+      'Né pubblicità né tracciamento',
+      'Dati di utilizzo solo se vuoi'
+    ],
     link: "Leggi l'informativa sulla privacy"
   },
   languages: {
@@ -100,7 +105,7 @@ export default {
       },
       {
         q: 'Dove vengono conservati i miei dati?',
-        a: 'Sul tuo dispositivo, e nel tuo iCloud se attivi la sincronizzazione. I tuoi abbonamenti non vengono mai inviati a noi. Se cerchi online il logo di un\'azienda, viene inviato solo il nome che digiti, e puoi disattivare questa ricerca.'
+        a: "Sul tuo dispositivo, e nel tuo iCloud se attivi la sincronizzazione. I tuoi abbonamenti non vengono mai inviati a noi. Se cerchi online il logo di un'azienda, viene inviato solo il nome che digiti, e puoi disattivare questa ricerca."
       },
       {
         q: 'Su quali dispositivi funziona?',
@@ -108,7 +113,7 @@ export default {
       },
       {
         q: 'Mi avvisa prima della fine di una prova gratuita?',
-        a: "Sì. Segna un abbonamento come prova e Recurred ti avvisa prima che diventi a pagamento, proprio come fa prima di ogni rinnovo."
+        a: 'Sì. Segna un abbonamento come prova e Recurred ti avvisa prima che diventi a pagamento, proprio come fa prima di ogni rinnovo.'
       },
       {
         q: 'Posso tenere traccia delle bollette che pago a mano?',
@@ -135,13 +140,15 @@ export default {
   cta: {
     title: 'Prendi il controllo dei tuoi abbonamenti.',
     text: "Nessun abbonamento necessario per tenere d'occhio i tuoi abbonamenti.",
-    requirements: 'Gratis su App Store. Richiede iOS 18, iPadOS 18 o macOS 15 o versioni successive.'
+    requirements:
+      'Gratis su App Store. Richiede iOS 18, iPadOS 18 o macOS 15 o versioni successive.'
   },
   sticky: { tagline: 'Gestione abbonamenti', get: 'Ottieni' },
   footer: {
     tagline: 'Gestione abbonamenti per iPhone, iPad e Mac',
     app: 'Recurred',
     elsewhere: 'Altrove',
+    follow: 'Seguici',
     privacyPolicy: 'Informativa sulla privacy',
     englishOnly: 'in inglese'
   }

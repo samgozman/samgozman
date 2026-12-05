@@ -253,3 +253,19 @@ export function recurredAppStoreUrl(locale: RecurredLocale) {
   const campaign = locale.slug === 'en' ? 'website' : `website-${locale.slug}`
   return `https://apps.apple.com/app/apple-store/id6783705092?pt=129042193&ct=${campaign}&mt=8`
 }
+
+// Recurred's own accounts (recurred-ios marketing/backlinks.md). Linked from every page's footer
+// and listed as the app's sameAs; they open without a referrer.
+export const RECURRED_SOCIAL = [
+  {
+    name: 'Instagram',
+    icon: 'i-tabler:brand-instagram',
+    href: 'https://www.instagram.com/recurred_app/'
+  },
+  {
+    name: 'Facebook',
+    icon: 'i-tabler:brand-facebook',
+    href: 'https://www.facebook.com/recurredapp/'
+  },
+  { name: 'YouTube', icon: 'i-tabler:brand-youtube', href: 'https://www.youtube.com/@recurredapp' }
+] as const

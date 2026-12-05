@@ -73,14 +73,20 @@ export default {
   devices: {
     title: 'En lista på alla dina enheter.',
     text: 'iPhone, iPad och Mac hålls i synk via ditt eget iCloud. Lägg till en prenumeration på en enhet så finns den redan på de andra.',
-    macAlt: 'Recurred som en äkta Mac-app med månaden, kommande betalningar och alla prenumerationer',
+    macAlt:
+      'Recurred som en äkta Mac-app med månaden, kommande betalningar och alla prenumerationer',
     ipadAlt: 'Recurred på iPad med översikten och prenumerationerna sida vid sida',
     iphoneAlt: 'Recurred på iPhone'
   },
   privacy: {
     title: 'Dina prenumerationer förblir dina.',
     text: 'De finns på din enhet och i ditt eget iCloud, och skickas aldrig till oss.',
-    points: ['Inget konto att skapa', 'Aldrig någon bankinloggning', 'Ingen reklam, ingen spårning', 'Frivillig användningsdata'],
+    points: [
+      'Inget konto att skapa',
+      'Aldrig någon bankinloggning',
+      'Ingen reklam, ingen spårning',
+      'Frivillig användningsdata'
+    ],
     link: 'Läs integritetspolicyn'
   },
   languages: {
@@ -142,6 +148,7 @@ export default {
     tagline: 'Prenumerationskoll för iPhone, iPad och Mac',
     app: 'Recurred',
     elsewhere: 'På andra håll',
+    follow: 'Följ oss',
     privacyPolicy: 'Integritetspolicy',
     englishOnly: 'på engelska'
   }

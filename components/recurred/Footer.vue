@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import en from '~/utils/recurred/copy/en'
 import type { LandingCopy } from '~/utils/recurred/copy/types'
+import { RECURRED_SOCIAL } from '~/utils/recurred/locales'
 
 // Support and Privacy are English only and pass nothing; another language marks them "(in English)".
 const props = withDefaults(
@@ -22,7 +23,7 @@ const englishOnly = computed(() => props.slug !== 'en')
           <p>{{ footer.tagline }}</p>
         </div>
       </div>
-      <div class="flex gap-14">
+      <div class="flex flex-wrap gap-x-14 gap-y-8">
         <nav class="flex flex-col gap-2.5">
           <p class="font-semibold text-rc-text">{{ footer.app }}</p>
           <NuxtLink class="hover:text-rc-text" to="/apps/recurred/support">
@@ -33,6 +34,24 @@ const englishOnly = computed(() => props.slug !== 'en')
             {{ footer.privacyPolicy }}
             <span v-if="englishOnly" class="text-xs opacity-70">({{ footer.englishOnly }})</span>
           </NuxtLink>
+        </nav>
+        <nav class="flex flex-col gap-2.5">
+          <p class="font-semibold text-rc-text">{{ footer.follow }}</p>
+          <!-- Recurred's own accounts: no referrer, so the social sites get no page URL. -->
+          <a
+            v-for="profile in RECURRED_SOCIAL"
+            :key="profile.name"
+            :href="profile.href"
+            target="_blank"
+            rel="noopener noreferrer"
+            referrerpolicy="no-referrer"
+            class="inline-flex items-center gap-2 hover:text-rc-text"
+            data-umami-event="social-click"
+            :data-umami-event-network="profile.name.toLowerCase()"
+          >
+            <Icon :name="profile.icon" class="text-lg" aria-hidden="true" />
+            {{ profile.name }}
+          </a>
         </nav>
         <nav class="flex flex-col gap-2.5">
           <p class="font-semibold text-rc-text">{{ footer.elsewhere }}</p>

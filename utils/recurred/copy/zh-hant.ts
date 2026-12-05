@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: '你的\u200B訂閱，只\u200B屬於你。',
     text: '你的訂閱存放在你的裝置和你自己的 iCloud 中，絕不會傳送給我們。',
-    points: ['不需要建立帳號', '永遠不必登入銀行', '沒有廣告，也沒有追蹤', '使用資料經你同意才會分享'],
+    points: [
+      '不需要建立帳號',
+      '永遠不必登入銀行',
+      '沒有廣告，也沒有追蹤',
+      '使用資料經你同意才會分享'
+    ],
     link: '閱讀隱私權政策'
   },
   languages: {
@@ -142,6 +147,7 @@ export default {
     tagline: 'iPhone、iPad 與 Mac 的訂閱管理工具',
     app: 'Recurred',
     elsewhere: '其他連結',
+    follow: '追蹤我們',
     privacyPolicy: '隱私權政策',
     englishOnly: '英文'
   }

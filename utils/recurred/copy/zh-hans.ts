@@ -142,6 +142,7 @@ export default {
     tagline: '适用于 iPhone、iPad 和 Mac 的订阅管理工具',
     app: 'Recurred',
     elsewhere: '其他链接',
+    follow: '关注我们',
     privacyPolicy: '隐私政策',
     englishOnly: '英文'
   }

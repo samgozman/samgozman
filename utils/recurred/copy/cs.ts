@@ -73,14 +73,20 @@ export default {
   devices: {
     title: 'Jeden seznam na všech zařízeních.',
     text: 'iPhone, iPad i Mac, synchronizované přes váš vlastní iCloud. Přidejte předplatné na jednom a na ostatních už ho máte.',
-    macAlt: 'Recurred jako nativní aplikace pro Mac s přehledem měsíce, nadcházejícími platbami a všemi předplatnými',
+    macAlt:
+      'Recurred jako nativní aplikace pro Mac s přehledem měsíce, nadcházejícími platbami a všemi předplatnými',
     ipadAlt: 'Recurred na iPadu s přehledem a předplatnými vedle sebe',
     iphoneAlt: 'Recurred na iPhonu'
   },
   privacy: {
     title: 'Vaše předplatná zůstávají vaše.',
     text: 'Jsou uložená ve vašem zařízení a ve vašem vlastním iCloudu a nikdy se k nám neposílají.',
-    points: ['Žádný účet k založení', 'Žádné napojení na banku', 'Bez reklam a bez sledování', 'Údaje o používání volitelně'],
+    points: [
+      'Žádný účet k založení',
+      'Žádné napojení na banku',
+      'Bez reklam a bez sledování',
+      'Údaje o používání volitelně'
+    ],
     link: 'Přečtěte si zásady ochrany soukromí'
   },
   languages: {
@@ -142,6 +148,7 @@ export default {
     tagline: 'Správce předplatných pro iPhone, iPad a Mac',
     app: 'Recurred',
     elsewhere: 'Jinde',
+    follow: 'Sledujte nás',
     privacyPolicy: 'Zásady ochrany soukromí',
     englishOnly: 'v angličtině'
   }

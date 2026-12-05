@@ -73,14 +73,20 @@ export default {
   devices: {
     title: 'Jedna lista na każdym urządzeniu.',
     text: 'iPhone, iPad i Mac zsynchronizowane przez Twoje własne konto iCloud. Dodaj subskrypcję na jednym urządzeniu, a już będzie na pozostałych.',
-    macAlt: 'Recurred jako natywna aplikacja na Maca z bieżącym miesiącem, nadchodzącymi płatnościami i wszystkimi subskrypcjami',
+    macAlt:
+      'Recurred jako natywna aplikacja na Maca z bieżącym miesiącem, nadchodzącymi płatnościami i wszystkimi subskrypcjami',
     ipadAlt: 'Recurred na iPadzie z podsumowaniem i listą subskrypcji obok siebie',
     iphoneAlt: 'Recurred na iPhonie'
   },
   privacy: {
     title: 'Twoje subskrypcje zostają u Ciebie.',
     text: 'Są na Twoim urządzeniu i w Twoim iCloud. Nigdy nie trafiają do nas.',
-    points: ['Bez zakładania konta', 'Bez logowania do banku', 'Bez reklam i śledzenia', 'Dane o użyciu tylko za zgodą'],
+    points: [
+      'Bez zakładania konta',
+      'Bez logowania do banku',
+      'Bez reklam i śledzenia',
+      'Dane o użyciu tylko za zgodą'
+    ],
     link: 'Przeczytaj politykę prywatności'
   },
   languages: {
@@ -135,13 +141,15 @@ export default {
   cta: {
     title: 'Zapanuj nad swoimi subskrypcjami.',
     text: 'Nie potrzebujesz subskrypcji, żeby pilnować subskrypcji.',
-    requirements: 'Bezpłatnie w App Store. Wymaga systemu iOS 18, iPadOS 18 lub macOS 15 albo nowszego.'
+    requirements:
+      'Bezpłatnie w App Store. Wymaga systemu iOS 18, iPadOS 18 lub macOS 15 albo nowszego.'
   },
   sticky: { tagline: 'Menedżer subskrypcji', get: 'Pobierz' },
   footer: {
     tagline: 'Menedżer subskrypcji na iPhone’a, iPada i Maca',
     app: 'Recurred',
     elsewhere: 'Gdzie indziej',
+    follow: 'Obserwuj nas',
     privacyPolicy: 'Polityka prywatności',
     englishOnly: 'po angielsku'
   }

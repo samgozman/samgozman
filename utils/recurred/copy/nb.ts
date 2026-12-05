@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: 'Abonnementene dine forblir dine.',
     text: 'De ligger på enheten din og i din egen iCloud, og de blir aldri sendt til oss.',
-    points: ['Ingen konto å opprette', 'Aldri bankpålogging', 'Ingen reklame, ingen sporing', 'Bruksdata bare om du sier ja'],
+    points: [
+      'Ingen konto å opprette',
+      'Aldri bankpålogging',
+      'Ingen reklame, ingen sporing',
+      'Bruksdata bare om du sier ja'
+    ],
     link: 'Les personvernerklæringen'
   },
   languages: {
@@ -142,6 +147,7 @@ export default {
     tagline: 'Abonnementsoversikt for iPhone, iPad og Mac',
     app: 'Recurred',
     elsewhere: 'Andre steder',
+    follow: 'Følg oss',
     privacyPolicy: 'Personvernerklæring',
     englishOnly: 'på engelsk'
   }

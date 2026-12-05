@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: 'Abonelikleriniz size ait kalır.',
     text: 'Aygıtınızda ve kendi iCloud hesabınızda saklanır, bize asla gönderilmez.',
-    points: ['Oluşturulacak hesap yok', 'Asla banka girişi yok', 'Reklam yok, izleme yok', 'Kullanım verisi izninizle'],
+    points: [
+      'Oluşturulacak hesap yok',
+      'Asla banka girişi yok',
+      'Reklam yok, izleme yok',
+      'Kullanım verisi izninizle'
+    ],
     link: 'Gizlilik politikasını okuyun'
   },
   languages: {
@@ -135,13 +140,15 @@ export default {
   cta: {
     title: 'Aboneliklerinizi kontrol altına alın.',
     text: 'Aboneliklerinizi takip etmek için abonelik gerekmez.',
-    requirements: "App Store'da ücretsiz. iOS 18, iPadOS 18, macOS 15 veya daha yenisini gerektirir."
+    requirements:
+      "App Store'da ücretsiz. iOS 18, iPadOS 18, macOS 15 veya daha yenisini gerektirir."
   },
   sticky: { tagline: 'Abonelik takibi', get: 'Al' },
   footer: {
     tagline: 'iPhone, iPad ve Mac için abonelik takibi',
     app: 'Recurred',
     elsewhere: 'Diğer bağlantılar',
+    follow: 'Bizi takip edin',
     privacyPolicy: 'Gizlilik Politikası',
     englishOnly: 'İngilizce'
   }

@@ -6,7 +6,12 @@ export default {
     description:
       'Anticipez chaque renouvellement. Rappels avant la fin des essais gratuits, calendrier des paiements et Optimizer. Sans compte ni accès bancaire.'
   },
-  nav: { features: 'Fonctionnalités', privacy: 'Confidentialité', support: 'Assistance', language: 'Langue' },
+  nav: {
+    features: 'Fonctionnalités',
+    privacy: 'Confidentialité',
+    support: 'Assistance',
+    language: 'Langue'
+  },
   hero: {
     eyebrow: 'Suivi d’abonnements pour iPhone, iPad et Mac',
     title: 'Aucun renouvellement *ne vous prend de court.*',
@@ -73,14 +78,20 @@ export default {
   devices: {
     title: 'Une seule liste sur tous vos appareils.',
     text: 'iPhone, iPad et Mac, synchronisés par votre propre iCloud. Ajoutez un abonnement sur l’un, il est déjà sur les autres.',
-    macAlt: 'Recurred en app Mac native avec le mois, les prochains paiements et tous les abonnements',
+    macAlt:
+      'Recurred en app Mac native avec le mois, les prochains paiements et tous les abonnements',
     ipadAlt: 'Recurred sur iPad avec le tableau de bord et les abonnements côte à côte',
     iphoneAlt: 'Recurred sur iPhone'
   },
   privacy: {
     title: 'Vos abonnements restent à vous.',
     text: 'Ils sont stockés sur votre appareil et dans votre propre iCloud, et ne nous sont jamais envoyés.',
-    points: ['Aucun compte à créer', 'Jamais d’accès bancaire', 'Ni publicité ni suivi', 'Données d’usage sur accord'],
+    points: [
+      'Aucun compte à créer',
+      'Jamais d’accès bancaire',
+      'Ni publicité ni suivi',
+      'Données d’usage sur accord'
+    ],
     link: 'Lire la politique de confidentialité'
   },
   languages: {
@@ -135,13 +146,15 @@ export default {
   cta: {
     title: 'Reprenez le contrôle de vos abonnements.',
     text: 'Aucun abonnement requis pour suivre vos abonnements.',
-    requirements: 'Gratuit sur l’App Store. Nécessite iOS 18, iPadOS 18 ou macOS 15, ou version ultérieure.'
+    requirements:
+      'Gratuit sur l’App Store. Nécessite iOS 18, iPadOS 18 ou macOS 15, ou version ultérieure.'
   },
   sticky: { tagline: 'Suivi d’abonnements', get: 'Obtenir' },
   footer: {
     tagline: 'Suivi d’abonnements pour iPhone, iPad et Mac',
     app: 'Recurred',
     elsewhere: 'Ailleurs sur le Web',
+    follow: 'Suivez-nous',
     privacyPolicy: 'Politique de confidentialité',
     englishOnly: 'en anglais'
   }

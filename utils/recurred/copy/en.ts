@@ -150,6 +150,7 @@ export default {
     tagline: 'Subscription tracker for iPhone, iPad & Mac',
     app: 'Recurred',
     elsewhere: 'Elsewhere',
+    follow: 'Follow',
     privacyPolicy: 'Privacy Policy',
     englishOnly: 'in English'
   }

@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: 'Tilauksesi pysyvät sinun.',
     text: 'Ne säilyvät laitteellasi ja omassa iCloudissasi, eikä niitä koskaan lähetetä meille.',
-    points: ['Tiliä ei tarvitse luoda', 'Ei koskaan pankkitunnuksia', 'Ei mainoksia eikä seurantaa', 'Käyttötilastot vain luvallasi'],
+    points: [
+      'Tiliä ei tarvitse luoda',
+      'Ei koskaan pankkitunnuksia',
+      'Ei mainoksia eikä seurantaa',
+      'Käyttötilastot vain luvallasi'
+    ],
     link: 'Lue tietosuojakäytäntö'
   },
   languages: {
@@ -142,6 +147,7 @@ export default {
     tagline: 'Tilausten seuranta iPhonelle, iPadille ja Macille',
     app: 'Recurred',
     elsewhere: 'Muualla',
+    follow: 'Seuraa meitä',
     privacyPolicy: 'Tietosuojakäytäntö',
     englishOnly: 'englanniksi'
   }

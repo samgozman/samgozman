@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: 'サブスクの\u200Bデータは、\u200Bあなたの\u200Bもの。',
     text: 'データはデバイスとあなた自身のiCloudに保存され、開発者に送信されることはありません。',
-    points: ['アカウント作成は不要', '銀行連携は一切不要', '広告もトラッキングもなし', '使用状況データは同意した場合のみ'],
+    points: [
+      'アカウント作成は不要',
+      '銀行連携は一切不要',
+      '広告もトラッキングもなし',
+      '使用状況データは同意した場合のみ'
+    ],
     link: 'プライバシーポリシーを読む'
   },
   languages: {
@@ -142,6 +147,7 @@ export default {
     tagline: 'iPhone・iPad・Mac対応のサブスク管理アプリ',
     app: 'Recurred',
     elsewhere: 'その他のリンク',
+    follow: 'フォローする',
     privacyPolicy: 'プライバシーポリシー',
     englishOnly: '英語'
   }

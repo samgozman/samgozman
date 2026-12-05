@@ -73,14 +73,20 @@ export default {
   devices: {
     title: 'Una lista en todos tus dispositivos.',
     text: 'iPhone, iPad y Mac, sincronizados con tu propio iCloud. Añade una suscripción en uno y ya está en los demás.',
-    macAlt: 'Recurred como app nativa de Mac con el mes, los próximos cargos y todas las suscripciones',
+    macAlt:
+      'Recurred como app nativa de Mac con el mes, los próximos cargos y todas las suscripciones',
     ipadAlt: 'Recurred en iPad con el panel junto a la lista de suscripciones',
     iphoneAlt: 'Recurred en iPhone'
   },
   privacy: {
     title: 'Tus suscripciones, solo tuyas.',
     text: 'Se guardan en tu dispositivo y en tu propio iCloud, y nunca se nos envían.',
-    points: ['Sin cuenta que crear', 'Sin acceso bancario, nunca', 'Sin anuncios ni rastreo', 'Datos de uso solo si aceptas'],
+    points: [
+      'Sin cuenta que crear',
+      'Sin acceso bancario, nunca',
+      'Sin anuncios ni rastreo',
+      'Datos de uso solo si aceptas'
+    ],
     link: 'Lee la política de privacidad'
   },
   languages: {
@@ -135,13 +141,15 @@ export default {
   cta: {
     title: 'Toma el control de tus suscripciones.',
     text: 'No hace falta una suscripción para controlar tus suscripciones.',
-    requirements: 'Gratis en el App Store. Requiere iOS 18, iPadOS 18 o macOS 15, o una versión posterior.'
+    requirements:
+      'Gratis en el App Store. Requiere iOS 18, iPadOS 18 o macOS 15, o una versión posterior.'
   },
   sticky: { tagline: 'Control de suscripciones', get: 'Obtener' },
   footer: {
     tagline: 'Control de suscripciones para iPhone, iPad y Mac',
     app: 'Recurred',
     elsewhere: 'En otros sitios',
+    follow: 'Síguenos',
     privacyPolicy: 'Política de privacidad',
     englishOnly: 'en inglés'
   }

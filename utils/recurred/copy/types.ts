@@ -46,6 +46,8 @@ export type LandingCopy = {
     tagline: string
     app: string
     elsewhere: string
+    /** Heading over Recurred's Instagram, Facebook and YouTube links. */
+    follow: string
     privacyPolicy: string
     englishOnly: string
   }

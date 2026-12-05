@@ -1,5 +1,10 @@
 import type { LandingCopy } from '~/utils/recurred/copy/types'
-import { RECURRED_LOCALES, recurredPath, type RecurredLocale } from '~/utils/recurred/locales'
+import {
+  RECURRED_LOCALES,
+  RECURRED_SOCIAL,
+  recurredPath,
+  type RecurredLocale
+} from '~/utils/recurred/locales'
 
 // Head, social and structured data for one language of the landing page. Every language links
 // every other (hreflang), English doubling as x-default, so search engines serve each region its
@@ -54,6 +59,7 @@ export function useRecurredLandingSeo(locale: RecurredLocale, copy: LandingCopy)
       // so a hardcoded value would only ever drift out of date.
       downloadUrl: 'https://apps.apple.com/app/id6783705092',
       inLanguage: RECURRED_LOCALES.map((item) => item.lang),
+      sameAs: RECURRED_SOCIAL.map((profile) => profile.href),
       featureList: copy.features.items.map((feature) => feature.title),
       offers: { '@type': 'Offer', price: 0, priceCurrency: 'USD' }
     }),

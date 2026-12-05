@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: 'Deine Abos gehören dir.',
     text: 'Sie liegen auf deinem Gerät und in deiner eigenen iCloud und werden nie an uns gesendet.',
-    points: ['Kein Konto nötig', 'Niemals ein Bank-Login', 'Keine Werbung, kein Tracking', 'Nutzungsdaten nur auf Wunsch'],
+    points: [
+      'Kein Konto nötig',
+      'Niemals ein Bank-Login',
+      'Keine Werbung, kein Tracking',
+      'Nutzungsdaten nur auf Wunsch'
+    ],
     link: 'Datenschutzerklärung lesen'
   },
   languages: {
@@ -142,6 +147,7 @@ export default {
     tagline: 'Abo-Manager für iPhone, iPad & Mac',
     app: 'Recurred',
     elsewhere: 'Weitere Links',
+    follow: 'Folge uns',
     privacyPolicy: 'Datenschutzerklärung',
     englishOnly: 'auf Englisch'
   }

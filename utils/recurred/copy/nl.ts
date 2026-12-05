@@ -73,14 +73,20 @@ export default {
   devices: {
     title: 'Eén lijst op al je apparaten.',
     text: 'iPhone, iPad en Mac, gesynchroniseerd via je eigen iCloud. Voeg op het ene apparaat een abonnement toe en het staat al op de andere.',
-    macAlt: 'Recurred als native Mac-app met het maandoverzicht, aankomende betalingen en al je abonnementen',
+    macAlt:
+      'Recurred als native Mac-app met het maandoverzicht, aankomende betalingen en al je abonnementen',
     ipadAlt: 'Recurred op iPad met het dashboard en de abonnementen naast elkaar',
     iphoneAlt: 'Recurred op iPhone'
   },
   privacy: {
     title: 'Je abonnementen blijven van jou.',
     text: 'Ze staan op je apparaat en in je eigen iCloud, en worden nooit naar ons gestuurd.',
-    points: ['Geen account nodig', 'Nooit een bankkoppeling', 'Geen reclame, geen tracking', 'Gebruiksdata: alleen opt-in'],
+    points: [
+      'Geen account nodig',
+      'Nooit een bankkoppeling',
+      'Geen reclame, geen tracking',
+      'Gebruiksdata: alleen opt-in'
+    ],
     link: 'Lees het privacybeleid'
   },
   languages: {
@@ -142,6 +148,7 @@ export default {
     tagline: 'Abonnementen bijhouden op iPhone, iPad & Mac',
     app: 'Recurred',
     elsewhere: 'Elders',
+    follow: 'Volg ons',
     privacyPolicy: 'Privacybeleid',
     englishOnly: 'in het Engels'
   }

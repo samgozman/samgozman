@@ -80,7 +80,12 @@ export default {
   privacy: {
     title: '내 구독 정보는 내 손안에.',
     text: '구독 정보는 기기와 내 iCloud에 저장되며, 저희에게 절대 전송되지 않습니다.',
-    points: ['계정을 만들 필요 없음', '언제나 은행 로그인 없이', '광고와 추적 없음', '사용 데이터는 동의한 경우에만'],
+    points: [
+      '계정을 만들 필요 없음',
+      '언제나 은행 로그인 없이',
+      '광고와 추적 없음',
+      '사용 데이터는 동의한 경우에만'
+    ],
     link: '개인정보 처리방침 읽기'
   },
   languages: {
@@ -142,6 +147,7 @@ export default {
     tagline: 'iPhone, iPad 및 Mac용 구독 관리 앱',
     app: 'Recurred',
     elsewhere: '개발자',
+    follow: '팔로우하기',
     privacyPolicy: '개인정보 처리방침',
     englishOnly: '영문'
   }

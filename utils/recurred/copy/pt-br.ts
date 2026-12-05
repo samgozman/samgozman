@@ -73,14 +73,20 @@ export default {
   devices: {
     title: 'Uma lista em todos os aparelhos.',
     text: 'iPhone, iPad e Mac em sincronia pelo seu próprio iCloud. Adicione uma assinatura em um e ela já aparece nos outros.',
-    macAlt: 'Recurred como app nativo de Mac com o mês, as próximas cobranças e todas as assinaturas',
+    macAlt:
+      'Recurred como app nativo de Mac com o mês, as próximas cobranças e todas as assinaturas',
     ipadAlt: 'Recurred no iPad com o painel e as assinaturas lado a lado',
     iphoneAlt: 'Recurred no iPhone'
   },
   privacy: {
     title: 'Suas assinaturas continuam suas.',
     text: 'Elas ficam no seu aparelho e no seu próprio iCloud, e nunca são enviadas para nós.',
-    points: ['Nenhum cadastro necessário', 'Nunca pede login do banco', 'Sem anúncios, sem rastreio', 'Dados de uso só se quiser'],
+    points: [
+      'Nenhum cadastro necessário',
+      'Nunca pede login do banco',
+      'Sem anúncios, sem rastreio',
+      'Dados de uso só se quiser'
+    ],
     link: 'Leia a política de privacidade'
   },
   languages: {
@@ -142,6 +148,7 @@ export default {
     tagline: 'Controle de assinaturas para iPhone, iPad e Mac',
     app: 'Recurred',
     elsewhere: 'Veja também',
+    follow: 'Siga-nos',
     privacyPolicy: 'Política de Privacidade',
     englishOnly: 'em inglês'
   }

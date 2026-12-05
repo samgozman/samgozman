@@ -6,7 +6,12 @@ export default {
     description:
       'Aflați de fiecare reînnoire înainte de plată. Mementouri înainte să expire o probă gratuită, calendar de plăți și Optimizer. Fără cont, fără logare la bancă.'
   },
-  nav: { features: 'Funcții', privacy: 'Confidențialitate', support: 'Asistență', language: 'Limbă' },
+  nav: {
+    features: 'Funcții',
+    privacy: 'Confidențialitate',
+    support: 'Asistență',
+    language: 'Limbă'
+  },
   hero: {
     eyebrow: 'Manager de abonamente pentru iPhone, iPad și Mac',
     title: 'Aflați de fiecare reînnoire *înainte de plată.*',
@@ -73,14 +78,20 @@ export default {
   devices: {
     title: 'O singură listă pe toate dispozitivele.',
     text: 'iPhone, iPad și Mac, sincronizate prin propriul iCloud. Adăugați un abonament pe unul și apare deja pe celelalte.',
-    macAlt: 'Recurred ca aplicație nativă pentru Mac, cu luna curentă, plățile care urmează și toate abonamentele',
+    macAlt:
+      'Recurred ca aplicație nativă pentru Mac, cu luna curentă, plățile care urmează și toate abonamentele',
     ipadAlt: 'Recurred pe iPad, cu panoul principal și abonamentele alăturate',
     iphoneAlt: 'Recurred pe iPhone'
   },
   privacy: {
     title: 'Abonamentele dvs. rămân ale dvs.',
     text: 'Sunt păstrate pe dispozitiv și în propriul iCloud și nu ne sunt trimise niciodată.',
-    points: ['Nu aveți nevoie de cont', 'Fără logare la bancă', 'Fără reclame, fără urmărire', 'Date de utilizare: opțional'],
+    points: [
+      'Nu aveți nevoie de cont',
+      'Fără logare la bancă',
+      'Fără reclame, fără urmărire',
+      'Date de utilizare: opțional'
+    ],
     link: 'Citiți politica de confidențialitate'
   },
   languages: {
@@ -135,13 +146,15 @@ export default {
   cta: {
     title: 'Țineți-vă abonamentele sub control.',
     text: 'Nu aveți nevoie de un abonament ca să vă urmăriți abonamentele.',
-    requirements: 'Gratuită în App Store. Necesită iOS 18, iPadOS 18 sau macOS 15 ori o versiune ulterioară.'
+    requirements:
+      'Gratuită în App Store. Necesită iOS 18, iPadOS 18 sau macOS 15 ori o versiune ulterioară.'
   },
   sticky: { tagline: 'Manager de abonamente', get: 'Obțineți' },
   footer: {
     tagline: 'Manager de abonamente pentru iPhone, iPad și Mac',
     app: 'Recurred',
     elsewhere: 'În altă parte',
+    follow: 'Urmăriți-ne',
     privacyPolicy: 'Politica de confidențialitate',
     englishOnly: 'în engleză'
   }

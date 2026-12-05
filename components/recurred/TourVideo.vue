@@ -14,7 +14,11 @@ const reduceMotion = () => window.matchMedia('(prefers-reduced-motion: reduce)')
 async function play() {
   const el = video.value
   if (!el) return
-  loaded.value = true
+  if (!loaded.value) {
+    // The src is bound to `loaded`: let Vue set it before asking the element to play.
+    loaded.value = true
+    await nextTick()
+  }
   try {
     await el.play()
   } catch {
@@ -33,8 +37,8 @@ onMounted(() => {
   observer = new IntersectionObserver(
     ([entry]) => {
       if (!entry) return
+      // With reduced motion nothing loads until a tap: the poster stands alone.
       if (entry.isIntersecting) {
-        loaded.value = true
         if (!reduceMotion()) play()
       } else video.value?.pause()
     },

@@ -35,7 +35,7 @@ export default {
       {
         screen: 'import-describe-result',
         title: 'Tai kuvaile ne omin sanoin',
-        text: 'Kirjoita tai sanele luettelosi tavallisin sanoin. Apple Intelligence täyttää tiedot laitteellasi.',
+        text: 'Kirjoita tai sanele luettelosi tavallisin sanoin kielellä, jota Apple Intelligence tukee. Se täyttää tiedot laitteellasi.',
         alt: 'Tilaukset, jotka Recurred täytti niitä kuvailevasta lauseesta'
       },
       {

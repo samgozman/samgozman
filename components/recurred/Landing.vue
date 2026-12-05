@@ -75,7 +75,7 @@ onBeforeUnmount(() => observer?.disconnect())
         aria-hidden="true"
       ></div>
       <div
-        class="relative mx-auto grid max-w-6xl items-center gap-y-10 px-5 pt-4 pb-16 md:grid-cols-[1.08fr_0.92fr] md:gap-x-6 md:pt-14 md:pb-24"
+        class="relative mx-auto grid max-w-6xl items-center gap-y-10 px-5 pt-4 pb-16 md:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] md:gap-x-8 md:pt-8 md:pb-24 xl:pt-14"
       >
         <div>
           <p
@@ -85,11 +85,13 @@ onBeforeUnmount(() => observer?.disconnect())
             {{ copy.hero.eyebrow }}
           </p>
           <h1
-            class="rc-display mt-5 text-balance text-[2.55rem] leading-[1.04] font-bold sm:text-6xl md:text-[4rem] lg:text-7xl"
+            class="rc-display mt-5 text-balance text-[2.2rem] leading-[1.04] font-bold min-[360px]:text-[2.55rem] sm:text-6xl md:text-5xl lg:text-6xl xl:text-7xl"
           >
             <RecurredAccentText :text="copy.hero.title" />
           </h1>
-          <p class="mt-5 max-w-[36ch] text-pretty text-lg leading-relaxed text-rc-muted md:text-xl">
+          <p
+            class="mt-5 max-w-[36ch] text-base leading-relaxed text-pretty text-rc-muted min-[360px]:text-lg xl:text-xl"
+          >
             {{ copy.hero.text }}
           </p>
           <!-- Free is said right at the button: cold visitors assume a tracker is another subscription. -->
@@ -110,12 +112,14 @@ onBeforeUnmount(() => observer?.disconnect())
             </li>
           </ul>
         </div>
-        <div class="relative mx-auto w-[82%] max-w-[23rem] md:w-full md:max-w-[26rem]">
+        <div
+          class="relative mx-auto w-[82%] max-w-[23rem] md:w-full md:max-w-[24rem] xl:max-w-[26rem]"
+        >
           <img
             v-bind="asset('iphone-home')"
             :alt="copy.hero.alt"
             fetchpriority="high"
-            class="rc-rise relative w-full drop-shadow-[0_40px_60px_rgb(0_0_0/0.55)]"
+            class="rc-rise relative w-full"
           />
         </div>
       </div>
@@ -154,45 +158,49 @@ onBeforeUnmount(() => observer?.disconnect())
           {{ copy.features.title }}
         </h2>
       </div>
-      <ul
+      <!-- The scroller is a focusable region (Safari won't focus a scroller with nothing focusable
+           in it); the list inside keeps its list semantics. -->
+      <div
         role="region"
         tabindex="0"
         :aria-label="copy.features.title"
-        class="rc-no-scrollbar mx-auto mt-9 flex rounded-[1.75rem] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rc-accent md:rounded-none max-w-6xl snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-5 px-5 pb-2 md:grid md:grid-cols-6 md:gap-5 md:overflow-visible"
+        class="rc-no-scrollbar mx-auto mt-9 max-w-6xl snap-x snap-mandatory scroll-px-5 overflow-x-auto rounded-[1.75rem] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rc-accent md:overflow-visible md:rounded-none"
       >
-        <li
-          v-for="(feature, index) in copy.features.items"
-          :key="feature.screen"
-          data-reveal
-          :style="{ '--reveal-index': index % 3 }"
-          :class="[featureLayout[index], featureTint[index]]"
-          class="relative flex w-[80%] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] border border-rc-line sm:w-[46%] md:w-auto"
-        >
-          <div
-            class="relative z-10 p-6 pb-0 md:p-8 md:pb-0"
-            :class="index === 0 || index === 5 ? 'md:basis-1/2 md:self-center md:pb-8' : ''"
+        <ul class="flex gap-4 px-5 pb-2 md:grid md:grid-cols-6 md:gap-5">
+          <li
+            v-for="(feature, index) in copy.features.items"
+            :key="feature.screen"
+            data-reveal
+            :style="{ '--reveal-index': index % 3 }"
+            :class="[featureLayout[index], featureTint[index]]"
+            class="relative flex w-[80%] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] border border-rc-line sm:w-[46%] md:w-auto"
           >
-            <h3 class="text-xl font-semibold tracking-tight md:text-2xl">{{ feature.title }}</h3>
-            <p class="mt-2 text-pretty leading-relaxed text-rc-muted">{{ feature.text }}</p>
-          </div>
-          <!-- The phone's top two thirds, cropped by the card: enough to read, and it stays light. -->
-          <div
-            class="relative mt-6 h-72 overflow-hidden md:h-80"
-            :class="
-              index === 0 || index === 5 ? 'md:mt-0 md:h-auto md:min-h-[22rem] md:basis-1/2' : ''
-            "
-          >
-            <img
-              v-bind="asset(`iphone-${feature.screen}` as Asset)"
-              :alt="feature.alt"
-              loading="lazy"
-              decoding="async"
-              class="absolute top-0 left-1/2 w-[74%] max-w-[17rem] -translate-x-1/2"
-              :class="index === 0 || index === 5 ? 'md:top-8' : ''"
-            />
-          </div>
-        </li>
-      </ul>
+            <div
+              class="relative z-10 p-6 pb-0 md:p-8 md:pb-0"
+              :class="index === 0 || index === 5 ? 'md:basis-1/2 md:self-center md:pb-8' : ''"
+            >
+              <h3 class="text-xl font-semibold tracking-tight md:text-2xl">{{ feature.title }}</h3>
+              <p class="mt-2 text-pretty leading-relaxed text-rc-muted">{{ feature.text }}</p>
+            </div>
+            <!-- The phone's top two thirds, cropped by the card: enough to read, and it stays light. -->
+            <div
+              class="relative mt-6 h-72 overflow-hidden md:h-80"
+              :class="
+                index === 0 || index === 5 ? 'md:mt-0 md:h-auto md:min-h-[22rem] md:basis-1/2' : ''
+              "
+            >
+              <img
+                v-bind="asset(`iphone-${feature.screen}` as Asset)"
+                :alt="feature.alt"
+                loading="lazy"
+                decoding="async"
+                class="absolute top-0 left-1/2 w-[74%] max-w-[17rem] -translate-x-1/2"
+                :class="index === 0 || index === 5 ? 'md:top-8' : ''"
+              />
+            </div>
+          </li>
+        </ul>
+      </div>
     </section>
 
     <!-- Reminders and widgets: the payoff of tracking, without opening the app. -->
@@ -220,14 +228,14 @@ onBeforeUnmount(() => observer?.disconnect())
             :alt="copy.reminders.upNextAlt"
             loading="lazy"
             decoding="async"
-            class="w-full drop-shadow-[0_24px_40px_rgb(0_0_0/0.5)] md:-rotate-2"
+            class="w-full md:-rotate-2"
           />
           <img
             v-bind="asset('widget-thismonth')"
             :alt="copy.reminders.thisMonthAlt"
             loading="lazy"
             decoding="async"
-            class="w-full drop-shadow-[0_24px_40px_rgb(0_0_0/0.5)] md:translate-x-6 md:rotate-1"
+            class="w-full md:translate-x-6 md:rotate-1"
           />
         </div>
       </div>

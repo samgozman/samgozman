@@ -98,6 +98,8 @@ body[data-canvas='recurred'] ::selection {
    Cyrillic. Scripts whose letters join or have no case keep their natural spacing. */
 .rc-display {
   letter-spacing: -0.035em;
+  /* Last resort for a word (or a keep-all phrase) wider than a narrow screen. */
+  overflow-wrap: anywhere;
   font-feature-settings: 'ss01';
 }
 :is(:lang(ar), :lang(he), :lang(hi), :lang(ja), :lang(ko), :lang(zh)) .rc-display {

@@ -26,7 +26,7 @@ defineOgImage('Recurred')
     <RecurredNavbar />
     <main class="flex-1">
       <article
-        class="prose prose-invert prose-lg mx-auto max-w-[70ch] px-5 pt-8 pb-20 md:pt-14 prose-headings:tracking-tight prose-a:text-rc-accent prose-p:text-rc-text/80 prose-li:text-rc-text/80"
+        class="prose prose-lg mx-auto max-w-[70ch] px-5 pt-8 pb-20 text-rc-text/80 md:pt-14 prose-headings:tracking-tight prose-headings:text-rc-text prose-p:text-rc-text/80 prose-a:text-rc-accent prose-strong:text-rc-text prose-li:text-rc-text/80 prose-li:marker:text-rc-muted"
       >
         <h1 class="rc-display text-4xl font-bold md:text-5xl">Privacy Policy for Recurred</h1>
         <p>

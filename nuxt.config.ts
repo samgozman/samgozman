@@ -12,7 +12,7 @@ export default defineNuxtConfig({
     url: 'https://gozman.space',
     name: 'Sam Gozman',
     description:
-      'Developer blog of Sam Gozman — Team Lead & Senior Backend Engineer (Go, Node.js, Rust) and open-source developer.',
+      'Developer blog of Sam Gozman — Engineering Manager & Tech Lead and senior backend engineer (Go, TypeScript, Rust), building fintech products and open-source tools.',
     defaultLocale: 'en',
     // Canonicalize the trailing-slash variant (/blog/ -> /blog) so Google
     // does not treat them as duplicate URLs. Also drives the auto rel=canonical.

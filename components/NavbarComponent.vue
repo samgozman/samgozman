@@ -9,13 +9,13 @@ const sectionClass = (prefix: string) => (isActive(prefix) ? 'nav-active' : unde
 const links = [
   { name: 'index', prefix: '/', label: 'About' },
   { name: 'blog', prefix: '/blog', label: 'Blog' },
-  { name: 'projects', prefix: '/projects', label: 'Projects' },
+  { name: 'projects', prefix: '/projects', label: 'Projects' }
 ]
 </script>
 
 <template>
   <!-- Mobile: two-tier header. Row 1 = signature + Subscribe, Row 2 = full-width
-       nav tabs. No hamburger — three links fit comfortably on every phone. -->
+       nav tabs. No hamburger — four links fit comfortably on every phone. -->
   <div class="sm:hidden px-2 pt-2">
     <div class="flex items-center justify-between px-2 py-1">
       <span class="text-xl select-none">
@@ -28,11 +28,12 @@ const links = [
         v-for="link in links"
         :key="link.name"
         :to="{ name: link.name }"
-        class="mobile-nav-link flex-1 py-3 text-center"
+        class="mobile-nav-link flex-auto px-1 py-3 text-center"
         :class="{ 'mobile-nav-active': isActive(link.prefix) }"
       >
         {{ link.label }}
       </NuxtLink>
+      <RecurredNavMark class="mobile-nav-link flex-auto px-1 py-3 text-center" />
     </nav>
   </div>
 
@@ -49,6 +50,9 @@ const links = [
           <NuxtLink :to="{ name: link.name }" :class="sectionClass(link.prefix)">{{
             link.label
           }}</NuxtLink>
+        </li>
+        <li>
+          <RecurredNavMark class="hover:bg-[#6455E0]/10" />
         </li>
       </ul>
     </div>

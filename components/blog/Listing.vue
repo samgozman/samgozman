@@ -113,17 +113,14 @@ const pageHref = (n: number) => (n <= 1 ? '/blog' : `/blog/page/${n}`)
   <ElementsArticleProse>
     <ProseH3 class="text-left">Welcome to Sam Gozman's Dev Blog!</ProseH3>
     <p>
-      Hello fellow developers and enthusiasts! I'm thrilled to welcome you to my blog, a space where
-      I share insights, experiences, and updates from the world of development. As a lead backend
-      engineer with a strong passion for open-source initiatives, I've dedicated myself to crafting
-      and refining my own
-      <NuxtLink class="link link-hover" :to="{ name: 'projects' }">projects</NuxtLink>. This blog
-      marks the second incarnation of my journey, where I continue to explore, create, and
-      contribute within the vibrant open-source community.
+      I write about the backend work I do every day: Go, PostgreSQL, Temporal, and the systems that
+      move money in fintech. Expect lessons from building and running products, and the
+      <NuxtLink class="link link-hover" :to="{ name: 'projects' }">open-source tools</NuxtLink> I
+      make along the way.
     </p>
     <p>
-      Whether you're a seasoned developer or just starting out on your coding journey, there's
-      something here for everyone. <strong>Welcome aboard!</strong>
+      Some posts are deep dives, some are short notes from the job. If one saves you an afternoon,
+      it did its job.
     </p>
   </ElementsArticleProse>
 </template>

@@ -4,16 +4,16 @@ const age = calculateAge(new Date('1997-06-01'))
 
 useSeoMeta({
   ogUrl: `${useRuntimeConfig().public.baseUrl}${useRoute().path}`,
-  title: 'Sam Gozman | Engineering Team Lead & Senior Backend Engineer',
-  ogTitle: 'Sam Gozman | Engineering Team Lead & Senior Backend Engineer',
-  twitterTitle: 'Sam Gozman | Engineering Team Lead & Senior Backend Engineer',
+  title: 'Sam Gozman | Engineering Manager & Tech Lead',
+  ogTitle: 'Sam Gozman | Engineering Manager & Tech Lead',
+  twitterTitle: 'Sam Gozman | Engineering Manager & Tech Lead',
   description:
-    'Sam Gozman is an Engineering Team Lead and Senior Backend Engineer working in Go, Node.js, and Rust, with a focus on fintech and open source.',
+    'Sam Gozman is an Engineering Manager and Tech Lead who builds fintech products in Go, and the teams behind them: savings, deposits and investing.',
   ogDescription:
-    'Sam Gozman is an Engineering Team Lead and Senior Backend Engineer working in Go, Node.js, and Rust, with a focus on fintech and open source.',
+    'Sam Gozman is an Engineering Manager and Tech Lead who builds fintech products in Go, and the teams behind them: savings, deposits and investing.',
   twitterDescription:
-    'Sam Gozman is an Engineering Team Lead and Senior Backend Engineer working in Go, Node.js, and Rust, with a focus on fintech and open source.',
-  twitterImageAlt: 'Sam Gozman | Engineering Team Lead & Senior Backend Engineer',
+    'Sam Gozman is an Engineering Manager and Tech Lead who builds fintech products in Go, and the teams behind them: savings, deposits and investing.',
+  twitterImageAlt: 'Sam Gozman | Engineering Manager & Tech Lead',
   ogType: 'profile',
   profileFirstName: 'Sam',
   profileLastName: 'Gozman',
@@ -95,27 +95,26 @@ defineOgImage('Default', {
           Hi, I am Sam Gozman! 👋
         </div>
         <ElementsHeaderMax
-          value="Engineering Team Lead & Senior Backend Engineer."
+          value="Engineering Manager & Tech Lead."
           size="hero"
           class="text-left"
         />
         <p>
-          Welcome to my dev
-          <NuxtLink class="link link-hover" :to="{ name: 'blog' }">blog</NuxtLink> 2.0! I'm a Senior
-          Backend Engineer and a Team Lead with expertise in Golang and NodeJS and a big fan of
-          open-source. I've been working as a developer over the course of the last
-          <strong>{{ experience }}+ years</strong>.
+          I'm a senior backend engineer who builds fintech products and the teams behind them. Right
+          now I lead engineering for the savings side of a digital bank with millions of users:
+          savings and foreign currency accounts, deposits and referrals. I work out what to build
+          with the business, design it, write a fair share of the code and run the team.
         </p>
         <p>
-          My programming journey began at the age of <strong>12</strong>, tinkering with mods for a
-          computer game and soon diving into web development by creating my first website. With
-          solid commercial experience since 2016. Now I'm {{ age }} years old and I specialize in
-          backend development, particularly drawn to fintech, stocks, savings, and investments
-          fields.
+          I started coding at <strong>12</strong>, making game mods and then my first website, and
+          have been doing it professionally since 2016, so <strong>{{ experience }}+ years</strong>
+          now. I'm {{ age }}, and fintech is still where I like to be: savings, stocks and investing.
         </p>
         <p>
-          My main stack includes Go, NodeJS, Rust, PostgreSQL, Redis, VueJS, Docker, Linux, and Git,
-          forming a versatile toolkit for efficient development.
+          These days it's mostly Go, plus TypeScript and some Rust, on top of PostgreSQL, Redis,
+          Temporal, AWS, Docker and Linux. Outside client work I build
+          <NuxtLink class="link link-hover" to="/apps/recurred">Recurred</NuxtLink> and maintain a few
+          open-source tools.
         </p>
         <div class="grow hidden md:flex justify-center items-center">
           <ul class="not-prose menu menu-horizontal rounded-box">

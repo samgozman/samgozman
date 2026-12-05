@@ -75,31 +75,77 @@ body::after {
 }
 
 /*
- * Violet canvas variant for the Recurred app pages (layouts/recurred.vue sets
- * data-canvas on <body>). Same structure as the orange canvas: soft light from
- * the top-left, deeper violet toward the bottom-right, drifting glows on top.
- * Hues come from the app's accent pair (#8B7CFF / #6455E0).
+ * Recurred app pages (layouts/recurred.vue sets data-canvas on <body>): one dark field edge to
+ * edge, the same #07060F the app's App Store art and the 3D device renders sit on. The html
+ * background matches too, so iOS's rubber-band overscroll never flashes the site's white.
  */
+html:has(body[data-canvas='recurred']),
 body[data-canvas='recurred'] {
-  /* Violet counterpart of the bg-orange-500 fallback the layout sets on <body> */
-  background-color: #6455e0;
+  background-color: #07060f;
+  color-scheme: dark;
 }
 
-body[data-canvas='recurred']::before {
-  background:
-    radial-gradient(120% 90% at 12% -5%, rgb(139 124 255 / 0.85), transparent 55%),
-    radial-gradient(140% 110% at 90% 105%, rgb(60 46 176 / 0.5), transparent 60%), #6455e0;
-}
-
+body[data-canvas='recurred']::before,
 body[data-canvas='recurred']::after {
-  background:
-    radial-gradient(38% 32% at 28% 24%, rgb(185 176 255 / 0.4), transparent 70%),
-    radial-gradient(42% 36% at 74% 78%, rgb(43 31 138 / 0.3), transparent 70%);
+  content: none;
 }
 
-/* Text selection in the Recurred violet on those pages */
 body[data-canvas='recurred'] ::selection {
-  background-color: rgb(100 85 224 / 0.25);
+  background-color: rgb(139 124 255 / 0.35);
+}
+
+/* Display type: the system face (SF Pro on Apple devices, the app's own), set tight in Latin and
+   Cyrillic. Scripts whose letters join or have no case keep their natural spacing. */
+.rc-display {
+  letter-spacing: -0.035em;
+  /* Last resort for a word (or a keep-all phrase) wider than a narrow screen. */
+  overflow-wrap: anywhere;
+  font-feature-settings: 'ss01';
+}
+:is(:lang(ar), :lang(he), :lang(hi), :lang(ja), :lang(ko), :lang(zh)) .rc-display {
+  letter-spacing: 0;
+}
+/* Korean (all of the page) breaks between words, not inside them. Japanese and Chinese headlines break only at the
+   zero-width spaces their copy places between phrases (and at full-width punctuation). */
+html:lang(ko) body[data-canvas='recurred'] {
+  word-break: keep-all;
+}
+:is(:lang(ja), :lang(zh)) .rc-display {
+  word-break: keep-all;
+  line-break: strict;
+}
+
+/* Scroll reveal (components/recurred/Landing.vue adds .rc-reveal-ready once it can observe).
+   Without JS, or with reduced motion, everything is simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  .rc-reveal-ready [data-reveal] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition:
+      opacity 0.7s cubic-bezier(0.16, 1, 0.3, 1),
+      transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+    transition-delay: calc(var(--reveal-index, 0) * 70ms);
+  }
+  .rc-reveal-ready [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+  /* The hero phone rises into place on load; transform only, so it still counts as painted. */
+  .rc-rise {
+    animation: rc-rise 1.1s cubic-bezier(0.16, 1, 0.3, 1) both;
+  }
+  @keyframes rc-rise {
+    from {
+      transform: translateY(48px) rotate(1.5deg);
+    }
+  }
+}
+
+.rc-no-scrollbar {
+  scrollbar-width: none;
+}
+.rc-no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
 
 /* Note: OKLCH Colors Workaround For Disqus Embed.js */

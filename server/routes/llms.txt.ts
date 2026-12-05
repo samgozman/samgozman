@@ -10,7 +10,7 @@ export default defineEventHandler(async (event) => {
 
   const md = `# Sam Gozman
 
-> Developer blog of Sam Gozman — Team Lead and Senior Backend Engineer specializing in Go, Node.js and Rust, and an open-source developer. Writing on backend engineering, system design, Go performance and developer tooling.
+> Developer blog of Sam Gozman — Engineering Manager & Tech Lead and senior backend engineer building fintech products in Go, with TypeScript and Rust, and an open-source developer. Writing on backend engineering, system design, Go performance and developer tooling.
 
 ## Pages
 - [About](${baseUrl}/): background, tech stack and experience

@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import tailwindcss from '@tailwindcss/vite'
+import { recurredSitemapEntries } from './utils/recurred/sitemap'
 
 // Captured once per `nuxt build`, so every redeploy advances the lastmod of
 // static pages (whose content only changes when the code is rebuilt).
@@ -11,7 +12,7 @@ export default defineNuxtConfig({
     url: 'https://gozman.space',
     name: 'Sam Gozman',
     description:
-      'Developer blog of Sam Gozman — Team Lead & Senior Backend Engineer (Go, Node.js, Rust) and open-source developer.',
+      'Developer blog of Sam Gozman — Engineering Manager & Tech Lead and senior backend engineer (Go, TypeScript, Rust), building fintech products and open-source tools.',
     defaultLocale: 'en',
     // Canonicalize the trailing-slash variant (/blog/ -> /blog) so Google
     // does not treat them as duplicate URLs. Also drives the auto rel=canonical.
@@ -36,25 +37,49 @@ export default defineNuxtConfig({
     }
   },
   ssr: true,
+  // Two sitemaps under /sitemap_index.xml: the site and blog, and the Recurred subsite (its
+  // landing, features hub and feature pages in 24 languages). Split so Search Console reports the
+  // app's ~260 localized pages apart from the blog, as a deliberate section of the domain.
   sitemap: {
-    exclude: [
-      '/admin/**',
-      '/subscription/confirm',
-      '/subscription/unsubscribe',
-      '/subscription/success'
-    ],
-    sources: ['/api/__sitemap__/urls'],
-    // Static pages: their lastmod tracks the build. /blog and blog posts are
-    // supplied by the source endpoint above so their lastmod can follow content.
-    urls: () => {
-      return [
-        { loc: '/', changefreq: 'weekly', priority: 1, lastmod: buildTime },
-        { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
-        { loc: '/subscription', changefreq: 'yearly', priority: 0.3, lastmod: buildTime },
-        { loc: '/apps/recurred', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
-        { loc: '/apps/recurred/support', changefreq: 'yearly', priority: 0.4, lastmod: buildTime },
-        { loc: '/apps/recurred/privacy', changefreq: 'yearly', priority: 0.4, lastmod: buildTime }
-      ]
+    sitemaps: {
+      pages: {
+        exclude: [
+          '/admin/**',
+          '/subscription/confirm',
+          '/subscription/unsubscribe',
+          '/subscription/success',
+          '/apps/recurred/**'
+        ],
+        sources: ['/api/__sitemap__/urls'],
+        // Static pages: their lastmod tracks the build. /blog and blog posts are
+        // supplied by the source endpoint above so their lastmod can follow content.
+        urls: () => [
+          { loc: '/', changefreq: 'weekly', priority: 1, lastmod: buildTime },
+          { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
+          { loc: '/subscription', changefreq: 'yearly', priority: 0.3, lastmod: buildTime }
+        ]
+      },
+      recurred: {
+        includeAppSources: false,
+        include: ['/apps/recurred', '/apps/recurred/**'],
+        // Every language with hreflang alternates and a content date instead of the build
+        // time (see utils/recurred/sitemap.ts).
+        urls: () => [
+          ...recurredSitemapEntries(),
+          {
+            loc: '/apps/recurred/support',
+            changefreq: 'yearly',
+            priority: 0.4,
+            lastmod: '2026-12-05'
+          },
+          {
+            loc: '/apps/recurred/privacy',
+            changefreq: 'yearly',
+            priority: 0.4,
+            lastmod: '2026-12-05'
+          }
+        ]
+      }
     }
   },
   routeRules: {
@@ -66,6 +91,8 @@ export default defineNuxtConfig({
     // Recurred app pages (App Store Connect links to /support and /privacy)
     '/apps/recurred': { isr: true },
     '/apps/recurred/**': { isr: true },
+    // English is the bare /apps/recurred; the language list never links /en.
+    '/apps/recurred/en': { redirect: { to: '/apps/recurred', statusCode: 301 } },
     '/subscription/success': { isr: true },
     // Disable SSR for subscription pages (just in case)
     '/subscription/confirm': { ssr: false },
@@ -199,9 +226,9 @@ export default defineNuxtConfig({
           content: '#f97316',
           media: '(prefers-color-scheme: dark)'
         },
-        { name: 'og:locale', content: 'en_US' },
-        { key: 'og-site-name', name: 'og:site_name', content: 'Sam Gozman Blog' },
-        { name: 'og:logo', content: 'https://gozman.space/apple-touch-icon.png' }
+        { property: 'og:locale', content: 'en_US' },
+        { key: 'og-site-name', property: 'og:site_name', content: 'Sam Gozman Blog' },
+        { property: 'og:logo', content: 'https://gozman.space/apple-touch-icon.png' }
       ],
       link: [
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },

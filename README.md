@@ -1,6 +1,6 @@
-**Senior Backend Engineer & Engineering Team Lead** at [@fairmoney](https://github.com/fairmoney), a digital bank. Leading a mixed team of Go backend, Android (Kotlin), and iOS (Swift) engineers.
+**Senior Backend Engineer · Engineering Manager & Tech Lead.** I build fintech products and the teams behind them. Currently leading engineering for Savings at [@fairmoney](https://github.com/fairmoney), a digital bank with millions of users, with a cross-platform team of Go, Android (Kotlin) and iOS (Swift) engineers.
 
-Full-time backend development since 2016, coding since the age of 12. Main languages: **Go**, **TypeScript**, **Rust**.
+Backend development full-time since 2016, coding since 12. Main languages: **Go**, **TypeScript**, **Rust**. Outside client work I build [Recurred](https://gozman.space/apps/recurred) and open-source Go tools.
 
 Tech writing at [gozman.space/blog](https://gozman.space/blog) · OSS projects at [gozman.space/projects](https://gozman.space/projects).
 

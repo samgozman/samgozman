@@ -1,8 +1,7 @@
 <script setup lang="ts">
-// Same white-card-on-canvas shell as the default layout, with the Recurred
-// violet canvas (see main.css) and Recurred-only navigation.
-const { isScrolled } = useScrolledCard()
-
+// The Recurred pages' own shell: one dark field edge to edge (see main.css). Each page renders
+// RecurredNavbar and RecurredFooter itself, in its own language. Unlike the rest of the site there is no white card: the 3D device renders, the tour and
+// the App Store art all sit on this same #07060F.
 useHead({
   bodyAttrs: { 'data-canvas': 'recurred' },
   // Keyed entries replace their site-wide counterparts from nuxt.config.
@@ -11,17 +10,17 @@ useHead({
     { name: 'apple-itunes-app', content: 'app-id=6783705092' },
     { name: 'apple-mobile-web-app-title', content: 'Recurred' },
     { key: 'og-site-name', name: 'og:site_name', content: 'Recurred' },
-    { key: 'theme-color', name: 'theme-color', content: '#6455E0' },
+    { key: 'theme-color', name: 'theme-color', content: '#07060F' },
     {
       key: 'theme-color-light',
       name: 'theme-color',
-      content: '#6455E0',
+      content: '#07060F',
       media: '(prefers-color-scheme: light)'
     },
     {
       key: 'theme-color-dark',
       name: 'theme-color',
-      content: '#8B7CFF',
+      content: '#07060F',
       media: '(prefers-color-scheme: dark)'
     }
   ],
@@ -41,19 +40,7 @@ useHead({
 </script>
 
 <template>
-  <div class="min-h-dvh flex flex-col">
-    <div
-      data-theme="recurred"
-      :class="isScrolled ? 'mx-0 px-3' : 'mx-3 px-0'"
-      class="bg-base-100 rounded-xl flex flex-col my-3 min-h-[calc(100dvh-1.5rem)] sm:m-3 sm:p-0 lg:m-5 lg:min-h-[calc(100dvh-2.5rem)] transition-all duration-500"
-    >
-      <header class="container mb-4 md:mb-0 lg:mb-6 xl:mb-12 mx-auto max-w-6xl">
-        <RecurredNavbar />
-      </header>
-      <main class="flex-1 px-2 md:px-4 container mx-auto max-w-6xl">
-        <slot />
-      </main>
-      <RecurredFooter />
-    </div>
+  <div class="min-h-dvh flex flex-col bg-rc-bg text-rc-text font-sans antialiased">
+    <slot />
   </div>
 </template>

@@ -1,0 +1,43 @@
+// Every visible string on the Recurred landing page, one file per language (en.ts is the source).
+// In `title` fields, *asterisks* mark the phrase drawn in the accent colour: keep them around the
+// equivalent phrase when translating, or drop them if no phrase fits.
+
+export type Feature = {
+  /** The 3D phone still it sits on: public/img/recurred/l10n/<slug>/iphone-<screen>.webp. */
+  screen:
+    | 'add-subscription'
+    | 'import-describe-result'
+    | 'analytics-calendar'
+    | 'overdue'
+    | 'analytics-trends'
+    | 'optimizer-summary'
+  title: string
+  text: string
+  alt: string
+}
+
+export type LandingCopy = {
+  meta: { title: string; description: string }
+  nav: { features: string; privacy: string; support: string; language: string }
+  hero: {
+    eyebrow: string
+    title: string
+    text: string
+    /** Three short proof chips under the App Store button. */
+    chips: [string, string, string]
+    alt: string
+  }
+  /** The alt text of the localized App Store badge. */
+  badgeAlt: string
+  tour: { title: string; text: string; label: string }
+  features: { title: string; items: Feature[] }
+  reminders: { title: string; text: string; upNextAlt: string; thisMonthAlt: string }
+  devices: { title: string; text: string; macAlt: string; ipadAlt: string; iphoneAlt: string }
+  privacy: { title: string; text: string; points: [string, string, string, string]; link: string }
+  languages: { title: string; text: string }
+  faq: { title: string; items: { q: string; a: string }[] }
+  cta: { title: string; text: string; requirements: string }
+  /** The bar that stays at the bottom of a phone's screen once the hero button scrolls away. */
+  sticky: { tagline: string; get: string }
+  footer: { tagline: string; app: string; elsewhere: string; privacyPolicy: string; englishOnly: string }
+}

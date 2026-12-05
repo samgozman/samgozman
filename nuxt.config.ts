@@ -1,5 +1,6 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
 import tailwindcss from '@tailwindcss/vite'
+import { RECURRED_LOCALES, recurredPath } from './utils/recurred/locales'
 
 // Captured once per `nuxt build`, so every redeploy advances the lastmod of
 // static pages (whose content only changes when the code is rebuilt).
@@ -52,6 +53,13 @@ export default defineNuxtConfig({
         { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
         { loc: '/subscription', changefreq: 'yearly', priority: 0.3, lastmod: buildTime },
         { loc: '/apps/recurred', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
+        // The landing page in each of the app's other languages (pages/apps/recurred/[lang].vue).
+        ...RECURRED_LOCALES.filter((locale) => locale.slug !== 'en').map((locale) => ({
+          loc: recurredPath(locale),
+          changefreq: 'monthly' as const,
+          priority: 0.7,
+          lastmod: buildTime
+        })),
         { loc: '/apps/recurred/support', changefreq: 'yearly', priority: 0.4, lastmod: buildTime },
         { loc: '/apps/recurred/privacy', changefreq: 'yearly', priority: 0.4, lastmod: buildTime }
       ]
@@ -66,6 +74,8 @@ export default defineNuxtConfig({
     // Recurred app pages (App Store Connect links to /support and /privacy)
     '/apps/recurred': { isr: true },
     '/apps/recurred/**': { isr: true },
+    // English is the bare /apps/recurred; the language list never links /en.
+    '/apps/recurred/en': { redirect: { to: '/apps/recurred', statusCode: 301 } },
     '/subscription/success': { isr: true },
     // Disable SSR for subscription pages (just in case)
     '/subscription/confirm': { ssr: false },

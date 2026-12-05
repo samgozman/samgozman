@@ -1,35 +1,81 @@
 #!/usr/bin/env bash
-# Regenerate the Recurred marketing screenshots from a fresh App Store batch.
+# Rebuild the Recurred landing page's media, for every language, from the recurred-ios renders.
 #
-# Site assets under public/img/recurred/{iphone,ipad}/ are named after their
-# source PNG basename, so a refresh is just: re-encode each file below.
-# Dimensions and quality match the originals (iPhone 750x1630, iPad 1800x1350,
-# webp q80). Pass the batch root as $1 or override SRC below.
+# In recurred-ios/marketing/screenshot-generator, first run
+#   make screenshots-locales                                  # the app's captures, every locale
+#   node scripts/render-videos.mjs website/stills website/tour  # Apple's 3D devices + the tour
+# (render-videos' LOCALES env narrows the languages). This script then trims, resizes and encodes
+# them into public/img/recurred/l10n/<slug>/ and writes utils/recurred/asset-sizes.json, so every
+# <img> carries its real width and height (no layout shift).
 #
-# Usage: scripts/refresh-recurred-screenshots.sh [batch-generated-dir]
+# Usage: scripts/refresh-recurred-screenshots.sh [path-to-recurred-ios/marketing/screenshots/generated]
+#        ONLY="en uk" scripts/refresh-recurred-screenshots.sh   # just these site languages
 set -euo pipefail
 
-SRC="${1:-$HOME/Projects/recurred-ios/appstore/screenshots/generated}"
-DEST="$(cd "$(dirname "$0")/.." && pwd)/public/img/recurred"
+SRC="${1:-$HOME/Projects/recurred-ios/marketing/screenshots/generated}"
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+DEST="$ROOT/public/img/recurred/l10n"
+SIZES="$ROOT/utils/recurred/asset-sizes.json"
 
-command -v cwebp >/dev/null || { echo "cwebp not found (brew install webp)"; exit 1; }
+for tool in magick cwebp ffmpeg; do
+  command -v "$tool" >/dev/null || { echo "$tool not found (brew install imagemagick webp ffmpeg)"; exit 1; }
+done
 
-# Files the site actually uses. Add a line here when the landing page adds one.
-# Mac shots already carry their own window chrome, so they need no bezel.
-iphone=(home add-subscription import-describe-input analytics-calendar subscription-detail analytics-trends optimizer-summary)
-ipad=(home analytics-calendar)
-mac=(home analytics)
+# Site slug -> the recurred-ios capture locale (see utils/recurred/locales.ts).
+locales=(
+  en:en-US ar:ar-SA cs:cs da:da de:de-DE es:es-ES fi:fi fr:fr-FR he:he hi:hi it:it ja:ja ko:ko
+  nb:no nl:nl-NL pl:pl pt-br:pt-BR ro:ro ru:ru sv:sv tr:tr uk:uk zh-hans:zh-Hans zh-hant:zh-Hant
+)
+# 3D phones the page shows (render-videos' website/stills). Add one here when the page adds one.
+phones=(home add-subscription import-describe-result analytics-calendar overdue analytics-trends optimizer-summary)
 
-for name in "${iphone[@]}"; do
-  cwebp -quiet -q 80 -resize 750 1630 "$SRC/iphone-17-pro-max/$name.png" -o "$DEST/iphone/$name.webp"
-  echo "iphone/$name.webp"
+# Encode a transparent PNG trimmed to its content, at a width (q80 colour, lossless-ish alpha).
+cutout() { # src dest width
+  magick "$1" -trim +repage -resize "$3x>" PNG32:"$2.png"
+  cwebp -quiet -q 82 -alpha_q 90 -m 6 "$2.png" -o "$2"
+  rm "$2.png"
+}
+
+for pair in "${locales[@]}"; do
+  slug="${pair%%:*}" capture="${pair#*:}"
+  [[ -z "${ONLY:-}" || " $ONLY " == *" $slug "* ]] || continue
+  renders="$SRC/website/$capture" captures="$SRC/locales/$capture"
+  [[ -d "$renders" ]] || { echo "!!! $slug: no renders in $renders"; exit 1; }
+  out="$DEST/$slug"
+  mkdir -p "$out"
+  for screen in "${phones[@]}"; do
+    # The hero phone is the page's LCP image, so it gets the most pixels.
+    width=600; [[ "$screen" == home ]] && width=760
+    cutout "$renders/iphone-$screen.png" "$out/iphone-$screen.webp" "$width"
+  done
+  cutout "$renders/ipad-home.png" "$out/ipad-home.webp" 1400
+  # The Mac window carries its own chrome and a baked shadow on transparency: shown as is.
+  magick "$captures/mac/mac-home.png" -resize 1600x PNG32:"$out/mac-home.png" 2>/dev/null
+  cwebp -quiet -q 82 -alpha_q 90 -m 6 "$out/mac-home.png" -o "$out/mac-home.webp" && rm "$out/mac-home.png"
+  for widget in upnext-medium-01-three-payments-dark thismonth-medium-01-tracking-dark; do
+    cwebp -quiet -q 85 -alpha_q 90 -m 6 -resize 728 0 "$captures/widgets/$widget.png" -o "$out/widget-${widget%%-*}.webp"
+  done
+  # The tour: H.264 for every browser, small enough to autoplay on a phone; its first frame is the poster.
+  ffmpeg -loglevel error -y -i "$renders/tour.mp4" -c:v libx264 -preset slow -crf 27 -profile:v high \
+    -pix_fmt yuv420p -movflags +faststart -an "$out/tour.mp4"
+  ffmpeg -loglevel error -y -i "$renders/tour.mp4" -frames:v 1 "$out/tour-poster.png"
+  cwebp -quiet -q 80 "$out/tour-poster.png" -o "$out/tour-poster.webp" && rm "$out/tour-poster.png"
+  echo "$slug: $(du -sh "$out" | cut -f1)"
 done
-for name in "${ipad[@]}"; do
-  cwebp -quiet -q 80 -resize 1800 1350 "$SRC/ipad-pro-13/$name.png" -o "$DEST/ipad/$name.webp"
-  echo "ipad/$name.webp"
-done
-for name in "${mac[@]}"; do
-  cwebp -quiet -q 80 -resize 1600 1043 "$SRC/mac-native/mac-$name.png" -o "$DEST/mac/$name.webp"
-  echo "mac/$name.webp"
-done
+
+# Every language's file of a kind shares its size (same pose, same canvas), so English stands in.
+{
+  echo "{"
+  first=1
+  for file in "$DEST"/en/*.webp; do
+    name="$(basename "$file" .webp)"
+    size="$(magick identify -format '%w, %h' "$file")"
+    [[ $first == 1 ]] || echo ","
+    printf '  "%s": [%s]' "$name" "$size"
+    first=0
+  done
+  echo
+  echo "}"
+} > "$SIZES"
+echo "Sizes -> ${SIZES#"$ROOT"/}"
 echo "Done."

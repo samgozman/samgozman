@@ -1,0 +1,14 @@
+{
+  "ipad-home": [1400, 1154],
+  "iphone-add-subscription": [600, 1250],
+  "iphone-analytics-calendar": [600, 1250],
+  "iphone-analytics-trends": [600, 1250],
+  "iphone-home": [745, 1568],
+  "iphone-import-describe-result": [600, 1250],
+  "iphone-optimizer-summary": [600, 1250],
+  "iphone-overdue": [600, 1250],
+  "mac-home": [1600, 1043],
+  "tour-poster": [720, 900],
+  "widget-thismonth": [728, 340],
+  "widget-upnext": [728, 340]
+}

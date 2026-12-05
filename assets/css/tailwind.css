@@ -115,6 +115,16 @@
   --shadow-lift: 0 12px 24px -10px rgb(249 115 22 / 0.18), 0 6px 12px -6px rgb(31 41 55 / 0.1);
   --shadow-lift-violet: 0 12px 24px -10px rgb(100 85 224 / 0.22),
     0 6px 12px -6px rgb(31 41 55 / 0.1);
+  /* Recurred's dark landing (layouts/recurred.vue): the field the app's own art and the 3D
+     device renders sit on, its raised surfaces, hairlines and text, and the app's accent pair. */
+  --color-rc-bg: #07060f;
+  --color-rc-surface: #100e1f;
+  --color-rc-raised: #17142d;
+  --color-rc-line: rgb(255 255 255 / 0.08);
+  --color-rc-text: #f4f3fa;
+  --color-rc-muted: rgb(232 230 248 / 0.66);
+  --color-rc-accent: #8b7cff;
+  --color-rc-deep: #6455e0;
 }
 
 /*

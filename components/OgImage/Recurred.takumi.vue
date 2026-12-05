@@ -23,7 +23,7 @@
       <div class="text-8xl font-black gap-x-0">Recurred</div>
     </div>
     <div class="w-full flex flex-col px-20 pt-16 text-5xl font-medium gap-x-0">
-      <span class="gap-x-0">Every subscription in one place.</span>
+      <span class="gap-x-0">Know every renewal before it charges you.</span>
     </div>
     <div class="w-full text-4xl font-bold px-20 absolute bottom-36 left-0 flex justify-between">
       <span class="gap-x-0">gozman.space/apps/recurred</span>

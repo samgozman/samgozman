@@ -2,7 +2,7 @@ import type { FeaturesCopy } from './types'
 
 // The source copy for the feature pages. Every claim is checked against the app's code (fact
 // sheet, Dec 2026): reminders are opt-in per subscription, from the same day up to 90 days before,
-// at one time of day set in Settings (11:00 unless changed); 1,329 built-in services; 160
+// at one time of day set in Settings (11:00 unless changed); 1,329 built-in services (say "more than 1,000", which stays true as the list changes); 160
 // currencies with rates refreshed once they are a day old; widgets are Up Next (small, medium) and
 // This Month (medium), no Lock Screen ones; the Optimizer's usage is logged by hand; nothing is paid
 // today, but never say "every feature free". No em dashes.
@@ -288,7 +288,7 @@ export default {
         },
         {
           title: 'Or pick and import',
-          text: 'Choose from 1,329 built-in services, search for any company to use its real logo, or import a CSV file.'
+          text: 'Choose from more than 1,000 built-in services, search for any company to use its real logo, or import a CSV file.'
         },
         {
           title: 'Keep it in sync, privately',
@@ -659,7 +659,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 or later',
-            'Works in Split View and Stage Manager windows',
             'Same list and settings through iCloud'
           ]
         },

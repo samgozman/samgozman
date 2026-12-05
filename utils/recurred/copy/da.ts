@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Tilføj på få sekunder',
-        text: 'Vælg blandt mere end 1.300 populære tjenester, eller søg efter enhver virksomhed, og brug dens rigtige logo.',
+        text: 'Vælg blandt mere end 1.000 populære tjenester, eller søg efter enhver virksomhed, og brug dens rigtige logo.',
         alt: 'Recurreds skærm til at tilføje abonnementer med et gitter af populære tjenester at vælge imellem'
       },
       {

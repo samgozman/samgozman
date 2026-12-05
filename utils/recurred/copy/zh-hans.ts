@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: '几秒钟就能添加',
-        text: '从 1,300 多种热门服务中直接挑选，或搜索任意公司，用上它的真实标志。',
+        text: '从 1000 多种热门服务中直接挑选，或搜索任意公司，用上它的真实标志。',
         alt: 'Recurred 的添加界面，列出可供挑选的热门服务'
       },
       {

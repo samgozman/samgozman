@@ -36,7 +36,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Adăugați în câteva secunde',
-        text: 'Alegeți dintre peste 1.300 de servicii populare sau căutați orice companie ca să folosiți logoul ei real.',
+        text: 'Alegeți dintre peste 1.000 de servicii populare sau căutați orice companie ca să folosiți logoul ei real.',
         alt: 'Ecranul de adăugare din Recurred, cu o grilă de servicii populare'
       },
       {

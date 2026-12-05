@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Of kies en importeer',
-          text: 'Kies uit 1.329 ingebouwde diensten, zoek elk bedrijf op om het echte logo te gebruiken, of importeer een CSV-bestand.'
+          text: 'Kies uit meer dan 1.000 ingebouwde diensten, zoek elk bedrijf op om het echte logo te gebruiken, of importeer een CSV-bestand.'
         },
         {
           title: 'Privé gesynchroniseerd',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 of nieuwer',
-            'Werkt in Split View en in vensters van Stage Manager',
             'Dezelfde lijst en instellingen via iCloud'
           ]
         },

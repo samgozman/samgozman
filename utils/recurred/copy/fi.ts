@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Lisää sekunneissa',
-        text: 'Valitse yli 1 300 suositun palvelun joukosta tai hae mitä tahansa yritystä, niin saat sen oikean logon.',
+        text: 'Valitse yli 1 000 suositun palvelun joukosta tai hae mitä tahansa yritystä, niin saat sen oikean logon.',
         alt: 'Recurredin lisäysnäkymä, jossa on ruudukko suosittuja palveluja'
       },
       {

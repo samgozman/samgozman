@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Ya da seçin ve içe aktarın',
-          text: '1.329 yerleşik hizmet arasından seçin, gerçek logosunu kullanmak için herhangi bir şirketi arayın ya da bir CSV dosyası içe aktarın.'
+          text: "1.000'den fazla yerleşik hizmet arasından seçin, gerçek logosunu kullanmak için herhangi bir şirketi arayın ya da bir CSV dosyası içe aktarın."
         },
         {
           title: 'Gizliliğinizi koruyarak eşzamanlayın',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 veya daha yenisi',
-            'Split View ve Sahne Müdürü pencerelerinde çalışır',
             'iCloud ile aynı liste ve ayarlar'
           ]
         },

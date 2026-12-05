@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Eller velg og importer',
-          text: 'Velg blant 1329 innebygde tjenester, søk opp et hvilket som helst selskap og bruk den ekte logoen, eller importer en CSV-fil.'
+          text: 'Velg blant over 1000 innebygde tjenester, søk opp et hvilket som helst selskap og bruk den ekte logoen, eller importer en CSV-fil.'
         },
         {
           title: 'Synkroniser privat',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 eller nyere',
-            'Fungerer i Split View og i Stage Manager-vinduer',
             'Samme liste og innstillinger via iCloud'
           ]
         },

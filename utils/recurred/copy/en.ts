@@ -34,7 +34,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Add in seconds',
-        text: 'Pick from more than 1,300 popular services, or search for any company to use its real logo.',
+        text: 'Pick from more than 1,000 popular services, or search for any company to use its real logo.',
         alt: 'Recurred add screen with a grid of popular services to pick from'
       },
       {

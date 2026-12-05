@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Oder auswählen und importieren',
-          text: 'Wähl aus 1.329 integrierten Diensten, such nach jeder Firma, um ihr echtes Logo zu nutzen, oder importiere eine CSV-Datei.'
+          text: 'Wähl aus über 1.000 integrierten Diensten, such nach jeder Firma, um ihr echtes Logo zu nutzen, oder importiere eine CSV-Datei.'
         },
         {
           title: 'Privat synchron halten',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 oder neuer',
-            'Funktioniert in Split View und in Fenstern von Stage Manager',
             'Dieselbe Liste und dieselben Einstellungen über iCloud'
           ]
         },

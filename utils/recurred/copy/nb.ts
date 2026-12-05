@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Legg til på sekunder',
-        text: 'Velg blant over 1300 populære tjenester, eller søk opp et hvilket som helst selskap og bruk den ekte logoen deres.',
+        text: 'Velg blant over 1000 populære tjenester, eller søk opp et hvilket som helst selskap og bruk den ekte logoen deres.',
         alt: 'Recurreds skjerm for å legge til, med et rutenett av populære tjenester å velge blant'
       },
       {

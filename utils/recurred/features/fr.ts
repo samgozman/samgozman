@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Ou choisissez et importez',
-          text: 'Choisissez parmi 1 329 services intégrés, cherchez n’importe quelle entreprise pour afficher son vrai logo, ou importez un fichier CSV.'
+          text: 'Choisissez parmi plus de 1 000 services intégrés, cherchez n’importe quelle entreprise pour afficher son vrai logo, ou importez un fichier CSV.'
         },
         {
           title: 'Synchronisez en toute confidentialité',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 ou version ultérieure',
-            'Fonctionne en Split View et dans les fenêtres de Stage Manager',
             'Même liste et mêmes réglages grâce à iCloud'
           ]
         },

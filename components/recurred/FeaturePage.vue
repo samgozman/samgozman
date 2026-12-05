@@ -76,18 +76,31 @@ useRecurredReveal(root)
               {{ page.h1 }}
             </h1>
             <p
-              class="mt-4 max-w-[46ch] text-base leading-relaxed text-pretty text-rc-muted sm:mt-5 sm:text-lg"
+              class="mt-5 max-w-[46ch] text-base leading-relaxed text-pretty text-rc-muted sm:text-lg"
             >
               {{ page.intro }}
             </p>
-            <div class="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2">
+            <div
+              class="mt-7 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4"
+            >
               <div data-rc-cta="hero">
                 <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
               </div>
-              <p class="max-w-[14rem] text-sm leading-snug text-rc-muted">{{ copy.hero.note }}</p>
+              <p class="text-sm leading-snug text-rc-muted sm:max-w-[14rem]">
+                {{ copy.hero.note }}
+              </p>
             </div>
           </div>
-          <div class="flex justify-center">
+          <!-- On a phone a tall iPhone hero is cropped and fades out, so "How it works" isn't pushed
+               a whole screen down; Mac, Duo and widget heroes are short and stay whole. -->
+          <div
+            class="flex justify-center"
+            :class="
+              meta.assets[0].startsWith('iphone-')
+                ? 'max-sm:h-[22rem] max-sm:items-start max-sm:overflow-hidden max-sm:[mask-image:linear-gradient(to_bottom,black_70%,transparent)]'
+                : ''
+            "
+          >
             <RecurredShot
               :locale="locale"
               :name="asset(0)!"
@@ -175,11 +188,11 @@ useRecurredReveal(root)
     <section class="mx-auto max-w-3xl px-5 pb-20 md:pb-28">
       <div
         data-reveal
-        class="flex gap-4 rounded-[1.75rem] border border-rc-line bg-rc-surface p-6 md:p-8"
+        class="flex flex-col gap-3 rounded-[1.75rem] border border-rc-line bg-rc-surface p-6 sm:flex-row sm:gap-4 md:p-8"
       >
         <Icon
           name="i-tabler:info-circle"
-          class="mt-1 shrink-0 text-2xl text-rc-accent"
+          class="shrink-0 text-2xl text-rc-accent sm:mt-1"
           aria-hidden="true"
         />
         <div>

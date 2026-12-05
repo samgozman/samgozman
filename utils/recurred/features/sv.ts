@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Eller välj och importera',
-          text: 'Välj bland 1 329 inbyggda tjänster, sök efter vilket företag som helst och få dess riktiga logotyp, eller importera en CSV-fil.'
+          text: 'Välj bland över 1 000 inbyggda tjänster, sök efter vilket företag som helst och få dess riktiga logotyp, eller importera en CSV-fil.'
         },
         {
           title: 'Håll allt i synk, privat',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 eller senare',
-            'Fungerar i Split View och i fönster i Scenhanteraren',
             'Samma lista och inställningar via iCloud'
           ]
         },

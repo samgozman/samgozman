@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Toevoegen in een paar tellen',
-        text: 'Kies uit meer dan 1.300 populaire diensten, of zoek elk bedrijf op om het echte logo te gebruiken.',
+        text: 'Kies uit meer dan 1.000 populaire diensten, of zoek elk bedrijf op om het echte logo te gebruiken.',
         alt: 'Toevoegscherm van Recurred met een raster van populaire diensten om uit te kiezen'
       },
       {

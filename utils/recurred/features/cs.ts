@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Nebo vyberte a importujte',
-          text: 'Vyberte si z 1 329 vestavěných služeb, vyhledejte libovolnou firmu a použijte její skutečné logo, nebo importujte soubor CSV.'
+          text: 'Vyberte si z více než 1 000 vestavěných služeb, vyhledejte libovolnou firmu a použijte její skutečné logo, nebo importujte soubor CSV.'
         },
         {
           title: 'Synchronizace v soukromí',
@@ -651,7 +651,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 nebo novější',
-            'Funguje v oknech Split View i Stage Manageru',
             'Stejný seznam i nastavení přes iCloud'
           ]
         },

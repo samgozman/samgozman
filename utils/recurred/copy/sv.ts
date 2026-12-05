@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Lägg till på sekunder',
-        text: 'Välj bland över 1 300 populära tjänster eller sök efter vilket företag som helst och få dess riktiga logotyp.',
+        text: 'Välj bland över 1 000 populära tjänster eller sök efter vilket företag som helst och få dess riktiga logotyp.',
         alt: 'Recurreds vy för att lägga till, med ett rutnät av populära tjänster att välja bland'
       },
       {

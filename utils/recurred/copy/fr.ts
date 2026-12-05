@@ -36,7 +36,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Ajoutez en quelques secondes',
-        text: 'Choisissez parmi plus de 1 300 services populaires, ou cherchez n’importe quelle entreprise pour afficher son vrai logo.',
+        text: 'Choisissez parmi plus de 1 000 services populaires, ou cherchez n’importe quelle entreprise pour afficher son vrai logo.',
         alt: 'Écran d’ajout de Recurred avec une grille de services populaires au choix'
       },
       {

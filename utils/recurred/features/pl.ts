@@ -264,7 +264,7 @@ export default {
     'no-bank-login': {
       metaTitle: 'Menedżer subskrypcji bez logowania do banku | Recurred',
       metaDescription:
-        'Śledź subskrypcje bez łączenia banku i bez konta. Dane zostają na urządzeniu i w Twoim iCloud. Dodasz je z listy ponad 1300 usług lub z pliku CSV.',
+        'Śledź subskrypcje bez łączenia banku i bez konta. Dane zostają na urządzeniu i w Twoim iCloud. Dodasz je z listy ponad 1000 usług lub z pliku CSV.',
       name: 'Bez logowania do banku',
       h1: 'Menedżer subskrypcji, który nigdy nie pyta o bank',
       intro:
@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Albo wybierz i zaimportuj',
-          text: 'Wybierz spośród 1329 wbudowanych usług, wyszukaj dowolną firmę, by użyć jej prawdziwego logo, albo zaimportuj plik CSV.'
+          text: 'Wybierz spośród ponad 1000 wbudowanych usług, wyszukaj dowolną firmę, by użyć jej prawdziwego logo, albo zaimportuj plik CSV.'
         },
         {
           title: 'Synchronizuj prywatnie',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 lub nowszy',
-            'Działa w oknach Split View i Stage Manager',
             'Ta sama lista i ustawienia dzięki iCloud'
           ]
         },

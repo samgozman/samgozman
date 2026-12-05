@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Tai valitse ja tuo',
-          text: 'Valitse 1 329 valmiin palvelun joukosta, hae mitä tahansa yritystä saadaksesi sen oikean logon tai tuo CSV-tiedosto.'
+          text: 'Valitse yli 1 000 valmiin palvelun joukosta, hae mitä tahansa yritystä saadaksesi sen oikean logon tai tuo CSV-tiedosto.'
         },
         {
           title: 'Synkronoi yksityisesti',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 tai uudempi',
-            'Toimii Split View- ja Stage Manager -ikkunoissa',
             'Sama lista ja asetukset iCloudin kautta'
           ]
         },

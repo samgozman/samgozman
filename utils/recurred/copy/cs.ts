@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Přidání za pár sekund',
-        text: 'Vyberte si z více než 1 300 populárních služeb, nebo vyhledejte libovolnou firmu a použijte její skutečné logo.',
+        text: 'Vyberte si z více než 1 000 populárních služeb, nebo vyhledejte libovolnou firmu a použijte její skutečné logo.',
         alt: 'Obrazovka přidání v aplikaci Recurred s mřížkou populárních služeb'
       },
       {

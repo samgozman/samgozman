@@ -23,7 +23,7 @@ const englishOnly = computed(() => props.slug !== 'en')
           <p>{{ footer.tagline }}</p>
         </div>
       </div>
-      <div class="flex flex-wrap gap-x-14 gap-y-8">
+      <div class="grid grid-cols-2 gap-x-6 gap-y-8 sm:flex sm:flex-wrap sm:gap-x-14">
         <nav class="flex flex-col gap-2.5">
           <p class="font-semibold text-rc-text">{{ footer.app }}</p>
           <NuxtLink class="hover:text-rc-text" to="/apps/recurred/support">
@@ -53,7 +53,7 @@ const englishOnly = computed(() => props.slug !== 'en')
             {{ profile.name }}
           </a>
         </nav>
-        <nav class="flex flex-col gap-2.5">
+        <nav class="col-span-2 flex flex-col gap-2.5">
           <p class="font-semibold text-rc-text">{{ footer.elsewhere }}</p>
           <NuxtLink class="hover:text-rc-text" to="/">gozman.space</NuxtLink>
           <NuxtLink class="hover:text-rc-text" to="/blog">Blog</NuxtLink>

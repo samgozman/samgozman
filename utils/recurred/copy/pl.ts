@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Dodaj w kilka sekund',
-        text: 'Wybierz spośród ponad 1300 popularnych usług albo wyszukaj dowolną firmę, by użyć jej prawdziwego logo.',
+        text: 'Wybierz spośród ponad 1000 popularnych usług albo wyszukaj dowolną firmę, by użyć jej prawdziwego logo.',
         alt: 'Ekran dodawania w Recurred z siatką popularnych usług do wyboru'
       },
       {

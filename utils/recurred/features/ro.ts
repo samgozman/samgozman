@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Sau alegeți și importați',
-          text: 'Alegeți dintre 1.329 de servicii predefinite, căutați orice companie ca să folosiți logoul ei real sau importați un fișier CSV.'
+          text: 'Alegeți dintre peste 1.000 de servicii predefinite, căutați orice companie ca să folosiți logoul ei real sau importați un fișier CSV.'
         },
         {
           title: 'Sincronizați, în privat',
@@ -651,7 +651,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 sau o versiune ulterioară',
-            'Funcționează în ferestre Split View și Stage Manager',
             'Aceeași listă și aceleași configurări prin iCloud'
           ]
         },

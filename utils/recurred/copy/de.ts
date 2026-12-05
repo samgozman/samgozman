@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'In Sekunden hinzugefügt',
-        text: 'Wähle aus über 1.300 beliebten Diensten oder such nach jeder anderen Firma und nutze ihr echtes Logo.',
+        text: 'Wähle aus über 1.000 beliebten Diensten oder such nach jeder anderen Firma und nutze ihr echtes Logo.',
         alt: 'Der Bildschirm zum Hinzufügen in Recurred mit einem Raster beliebter Dienste zur Auswahl'
       },
       {

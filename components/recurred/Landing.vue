@@ -95,17 +95,19 @@ useRecurredReveal(root)
             {{ copy.hero.text }}
           </p>
           <!-- Free is said right at the button: cold visitors assume a tracker is another subscription. -->
-          <div class="mt-7 flex flex-wrap items-center gap-x-4 gap-y-2">
+          <div
+            class="mt-7 flex flex-col items-start gap-2 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4"
+          >
             <div data-rc-cta="hero">
               <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
             </div>
-            <p class="max-w-[14rem] text-sm leading-snug text-rc-muted">{{ copy.hero.note }}</p>
+            <p class="text-sm leading-snug text-rc-muted sm:max-w-[14rem]">{{ copy.hero.note }}</p>
           </div>
-          <ul class="mt-6 flex flex-wrap gap-2 text-sm text-rc-muted">
+          <ul class="mt-5 flex flex-wrap gap-x-5 gap-y-2 text-sm text-rc-muted">
             <li
               v-for="(chip, index) in copy.hero.chips"
               :key="chip"
-              class="inline-flex items-center gap-1.5 rounded-full bg-white/[0.06] px-3 py-1.5"
+              class="inline-flex items-center gap-1.5"
             >
               <Icon :name="chipIcons[index]!" class="text-base text-rc-accent" aria-hidden="true" />
               {{ chip }}
@@ -164,7 +166,7 @@ useRecurredReveal(root)
         role="region"
         tabindex="0"
         :aria-label="copy.features.title"
-        class="rc-no-scrollbar mx-auto mt-9 max-w-6xl snap-x snap-mandatory scroll-px-5 overflow-x-auto rounded-[1.75rem] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rc-accent md:overflow-visible md:rounded-none"
+        class="rc-no-scrollbar mx-auto mt-8 max-w-6xl snap-x snap-mandatory scroll-px-5 overflow-x-auto rounded-[1.75rem] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rc-accent md:overflow-visible md:rounded-none"
       >
         <ul class="flex gap-4 px-5 pb-2 md:grid md:grid-cols-6 md:gap-5">
           <li
@@ -173,10 +175,10 @@ useRecurredReveal(root)
             data-reveal
             :style="{ '--reveal-index': index % 3 }"
             :class="[featureLayout[index], featureTint[index]]"
-            class="relative flex w-[80%] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] border border-rc-line sm:w-[46%] md:w-auto"
+            class="relative flex w-[84%] shrink-0 snap-start flex-col overflow-hidden rounded-[1.75rem] border border-rc-line sm:w-[46%] md:w-auto"
           >
             <div
-              class="relative z-10 p-6 pb-0 md:p-8 md:pb-0"
+              class="relative z-10 flex-1 p-6 pb-0 md:flex-none md:p-8 md:pb-0"
               :class="index === 0 || index === 5 ? 'md:basis-1/2 md:self-center md:pb-8' : ''"
             >
               <h3 class="text-xl font-semibold tracking-tight md:text-2xl">{{ feature.title }}</h3>
@@ -192,7 +194,7 @@ useRecurredReveal(root)
             </div>
             <!-- The phone's top two thirds, cropped by the card: enough to read, and it stays light. -->
             <div
-              class="relative mt-6 h-72 overflow-hidden md:h-80"
+              class="relative mt-6 h-72 shrink-0 overflow-hidden md:h-80"
               :class="
                 index === 0 || index === 5 ? 'md:mt-0 md:h-auto md:min-h-[22rem] md:basis-1/2' : ''
               "
@@ -228,11 +230,11 @@ useRecurredReveal(root)
       >
         <div>
           <span
-            class="inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-rc-deep/25 text-rc-accent"
+            class="hidden h-12 w-12 items-center justify-center rounded-2xl bg-rc-deep/25 text-rc-accent sm:inline-flex"
           >
             <Icon name="i-tabler:bell-ringing" class="text-2xl" aria-hidden="true" />
           </span>
-          <h2 class="rc-display mt-5 text-balance text-3xl leading-[1.1] font-bold md:text-4xl">
+          <h2 class="rc-display text-balance text-4xl leading-[1.1] font-bold sm:mt-5 md:text-4xl">
             {{ copy.reminders.title }}
           </h2>
           <p class="mt-4 max-w-[44ch] text-pretty text-lg leading-relaxed text-rc-muted">
@@ -268,7 +270,7 @@ useRecurredReveal(root)
     <!-- Every device: the Mac window with the iPad and iPhone in front of it. On a phone they
          stack in normal flow (no absolute positioning to squeeze them). -->
     <section class="mx-auto max-w-6xl px-5 pb-20 md:pb-28">
-      <div data-reveal class="mx-auto max-w-2xl text-center">
+      <div data-reveal class="max-w-2xl md:mx-auto md:text-center">
         <h2 class="rc-display text-balance text-4xl leading-[1.08] font-bold md:text-5xl">
           {{ copy.devices.title }}
         </h2>
@@ -283,7 +285,7 @@ useRecurredReveal(root)
           <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
         </NuxtLink>
       </div>
-      <div data-reveal class="relative mx-auto mt-12 max-w-5xl md:mt-16 md:pb-24">
+      <div data-reveal class="relative mx-auto mt-10 max-w-5xl md:mt-16 md:pb-24">
         <div
           class="pointer-events-none absolute inset-x-0 top-1/2 h-3/4 -translate-y-1/2 bg-[radial-gradient(closest-side,rgb(100_85_224/0.35),transparent)]"
           aria-hidden="true"
@@ -295,20 +297,20 @@ useRecurredReveal(root)
           decoding="async"
           class="relative mx-auto w-full md:w-[84%]"
         />
-        <div class="relative mt-4 flex items-end justify-center gap-[4%] md:contents">
+        <div class="relative mt-4 flex items-end justify-between md:contents">
           <img
             v-bind="asset('ipad-home')"
             :alt="copy.devices.ipadAlt"
             loading="lazy"
             decoding="async"
-            class="w-[66%] md:absolute md:start-0 md:bottom-0 md:w-[46%]"
+            class="w-[70%] md:absolute md:start-0 md:bottom-0 md:w-[46%]"
           />
           <img
             v-bind="asset('iphone-home')"
             :alt="copy.devices.iphoneAlt"
             loading="lazy"
             decoding="async"
-            class="w-[24%] md:absolute md:end-[2%] md:bottom-0 md:w-[17%]"
+            class="w-[26%] md:absolute md:end-[2%] md:bottom-0 md:w-[17%]"
           />
         </div>
       </div>
@@ -330,23 +332,23 @@ useRecurredReveal(root)
           <p class="mt-4 max-w-[44ch] text-lg leading-relaxed text-pretty text-rc-muted">
             {{ copy.duo.text }}
           </p>
-          <NuxtLink
-            :to="featurePath('iphone-duo')"
-            class="mt-4 inline-flex items-center gap-1 font-medium text-rc-accent hover:underline"
-          >
-            {{ copy.features.learnMore }}
-            <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
-          </NuxtLink>
-          <ul class="mt-7 space-y-3">
-            <li v-for="point in copy.duo.points" :key="point" class="flex items-center gap-3">
+          <ul class="mt-6 space-y-3">
+            <li v-for="point in copy.duo.points" :key="point" class="flex items-start gap-3">
               <span
-                class="inline-flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-rc-deep/25 text-rc-accent"
+                class="mt-0.5 inline-flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-rc-deep/25 text-rc-accent"
               >
-                <Icon name="i-tabler:check" class="text-base" aria-hidden="true" />
+                <Icon name="i-tabler:check" class="text-sm" aria-hidden="true" />
               </span>
               {{ point }}
             </li>
           </ul>
+          <NuxtLink
+            :to="featurePath('iphone-duo')"
+            class="mt-6 inline-flex items-center gap-1 font-medium text-rc-accent hover:underline"
+          >
+            {{ copy.features.learnMore }}
+            <Icon name="i-tabler:arrow-right" class="rtl:-scale-x-100" aria-hidden="true" />
+          </NuxtLink>
         </div>
         <div data-reveal class="mx-auto w-full max-w-md">
           <RecurredTourVideo
@@ -415,10 +417,7 @@ useRecurredReveal(root)
           {{ copy.languages.text }}
         </p>
       </div>
-      <ul
-        data-reveal
-        class="mt-9 grid grid-cols-2 gap-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6"
-      >
+      <ul data-reveal class="mt-8 grid grid-cols-3 gap-1.5 sm:gap-2 md:grid-cols-4 lg:grid-cols-6">
         <li v-for="item in RECURRED_LOCALES" :key="item.slug">
           <NuxtLink
             :to="recurredPath(item)"
@@ -426,7 +425,7 @@ useRecurredReveal(root)
             :dir="item.dir"
             :hreflang="item.lang"
             :aria-current="item.slug === locale.slug ? 'page' : undefined"
-            class="flex min-h-11 items-center justify-center rounded-xl border px-3 py-2 text-center leading-tight text-balance transition-colors"
+            class="flex min-h-11 items-center justify-center rounded-xl border px-2 py-2 text-center text-sm leading-tight text-balance transition-colors sm:px-3 sm:text-base"
             :class="
               item.slug === locale.slug
                 ? 'border-rc-accent/60 bg-rc-deep/25 text-rc-text'

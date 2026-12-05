@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Añade en segundos',
-        text: 'Elige entre más de 1300 servicios populares o busca cualquier empresa para usar su logo real.',
+        text: 'Elige entre más de 1000 servicios populares o busca cualquier empresa para usar su logo real.',
         alt: 'Pantalla de añadir de Recurred con una cuadrícula de servicios populares para elegir'
       },
       {

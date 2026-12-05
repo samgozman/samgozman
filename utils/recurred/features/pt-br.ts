@@ -282,7 +282,7 @@ export default {
         },
         {
           title: 'Ou escolha e importe',
-          text: 'Escolha entre 1.329 serviços já incluídos, busque qualquer empresa para usar o logo de verdade ou importe um arquivo CSV.'
+          text: 'Escolha entre mais de 1.000 serviços já incluídos, busque qualquer empresa para usar o logo de verdade ou importe um arquivo CSV.'
         },
         {
           title: 'Sincronize com privacidade',
@@ -653,7 +653,6 @@ export default {
           ],
           bullets: [
             'iPadOS 18 ou posterior',
-            'Funciona em janelas do Split View e do Organizador Visual',
             'A mesma lista e os mesmos ajustes pelo iCloud'
           ]
         },

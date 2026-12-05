@@ -31,7 +31,7 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Saniyeler içinde ekleyin',
-        text: "1.300'den fazla popüler hizmet arasından seçin ya da gerçek logosunu kullanmak için herhangi bir şirketi arayın.",
+        text: "1.000'den fazla popüler hizmet arasından seçin ya da gerçek logosunu kullanmak için herhangi bir şirketi arayın.",
         alt: 'Seçilebilecek popüler hizmetlerin ızgarasını gösteren Recurred ekleme ekranı'
       },
       {

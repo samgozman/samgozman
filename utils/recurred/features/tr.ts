@@ -4,26 +4,26 @@ export default {
   hub: {
     metaTitle: 'Recurred Özellikleri: iPhone için Abonelik ve Fatura Takibi',
     metaDescription:
-      'Ödeme takvimi, deneme hatırlatmaları, geciken fatura takibi, her para birimi, araç takımları, Optimizer. iPhone, iPad, Mac, iPhone Duo. Banka girişi yok.',
+      'Ödeme takvimi, deneme hatırlatmaları, gecikmiş faturalar, her para birimi, araç takımları ve Optimizer. iPhone, iPad, Mac ve iPhone Duo. Bankaya bağlanmaz.',
     h1: 'Recurred ile yapabileceğiniz her şey, tek tek',
     intro:
-      'Recurred aboneliklerinizi ve faturalarınızı gizli tek bir listede tutar, para hesabınızdan çıkmadan önce hatırlatır ve neyi iptal etmeye değdiğini gösterir. Nasıl çalıştığını görmek için bir özellik seçin.',
+      'Recurred abonelik ve faturalarınızı yalnızca size ait tek bir listede toplar, hesabınızdan para çıkmadan önce hatırlatır ve hangisini iptal etmeye değdiğini gösterir. Nasıl çalıştığını görmek için bir özellik seçin.',
     faq: [
       {
         q: 'Recurred ücretsiz mi?',
-        a: 'Evet. Recurred ücretsiz indirilir ve reklam içermez. Aboneliklerinizi takip etmek için abonelik gerekmez.'
+        a: 'Evet. Recurred ücretsiz indirilir, reklam içermez ve aboneliklerinizi takip etmek için abone olmanız gerekmez.'
       },
       {
-        q: 'Recurred için banka girişi gerekiyor mu?',
-        a: 'Hayır. Ödediklerinizi kendiniz eklersiniz: bir cümleyle, popüler hizmetler listesinden ya da bir CSV dosyasından. Banka bağlantısı da, oluşturulacak hesap da yok.'
+        q: 'Recurred banka bilgilerimi istiyor mu?',
+        a: 'Hayır. Ödediklerinizi kendiniz eklersiniz: tek bir cümleyle, popüler hizmetler listesinden ya da bir CSV dosyasından. Banka bağlantısı yok, hesap oluşturmanız da gerekmez.'
       },
       {
         q: 'Hangi aygıtlarda çalışır?',
-        a: "iOS 18 veya daha yenisini kullanan iPhone'da, katlı ya da açık iPhone Duo'da, iPadOS 18 veya daha yenisini kullanan iPad'de ve macOS 15 veya daha yenisini kullanan Mac'te. Tek indirme hepsi için yeterli; hepsi kendi iCloud hesabınızla eşzamanlı kalır."
+        a: 'iOS 18 veya üzeri yüklü iPhone’larda, katlı ya da açık iPhone Duo’da, iPadOS 18 veya üzeri yüklü iPad’lerde ve macOS 15 veya üzeri yüklü Mac’lerde. Tek bir indirme hepsine yeter; aygıtlarınız iCloud hesabınız üzerinden eşzamanlı kalır.'
       },
       {
         q: 'Recurred hangi dillerde kullanılabilir?',
-        a: 'Recurred 24 dile çevrildi ve 160 para birimiyle çalışır.'
+        a: 'Recurred 24 dile çevrildi ve 160 para birimini destekler.'
       }
     ]
   },
@@ -39,42 +39,42 @@ export default {
   },
   pages: {
     'free-trial-reminders': {
-      metaTitle: 'iPhone için Ücretsiz Deneme Hatırlatıcısı | Recurred',
+      metaTitle: 'Ücretsiz Deneme Hatırlatma Uygulaması (iPhone) | Recurred',
       metaDescription:
-        "Ücretsiz deneme ücretli plana dönmeden önce hatırlatma alın, ilk ödemeyi takviminizde görün. Hesap yok, banka girişi yok. App Store'da ücretsiz.",
+        'Ücretsiz deneme ücretli plana dönmeden hatırlatma alın, ilk ödemeyi takviminizde görün. Hesap ve banka bağlantısı gerekmez. App Store’da ücretsiz.',
       name: 'Deneme hatırlatmaları',
       h1: 'Ücretsiz deneme hatırlatıcısı: ilk ödemeden önce haberiniz olsun',
       intro:
-        'Ücretsiz denemeyi bitiş tarihiyle ekleyin; Recurred deneme ücretli plana dönmeden önce size hatırlatır. Devam edip etmeyeceğinize zamanında karar verirsiniz, ilk ödeme de her durumda takviminizde sizi bekler.',
-      card: 'Deneme ödemeye dönüşmeden önce, istediğiniz kadar erken bir hatırlatma.',
+        'Ücretsiz denemeyi bitiş tarihiyle ekleyin; ücretli plana dönmeden önce Recurred size hatırlatsın. Devam edip etmeyeceğinize zamanında karar verirsiniz; ilk ödeme de her durumda takviminizde görünür.',
+      card: 'Deneme ücretliye dönmeden, istediğiniz kadar önce bir hatırlatma.',
       alts: [
-        'Seçilebilecek popüler hizmetleri gösteren Recurred abonelik ekleme ekranı',
+        'Recurred abonelik ekleme ekranı ve seçilebilecek popüler hizmetler',
         'Her aboneliğin ödeme gününü gösteren ödeme takvimi',
         'Yaklaşan ödemeleri fiyatlarıyla listeleyen Sıradaki araç takımı'
       ],
       steps: [
         {
           title: 'Denemeyi ekleyin',
-          text: 'Hizmeti seçin ya da adını yazın; denemenin bittiği günü ve sonrasında ne kadar tutacağını girin.'
+          text: 'Hizmeti seçin ya da adını yazın; denemenin biteceği günü ve sonrasında ne kadar ödeyeceğinizi girin.'
         },
         {
           title: 'Ne zaman haber alacağınızı seçin',
-          text: 'Hatırlatmasını açın: aynı gün ya da 1, 2, 3, 7, 14, 30 veya 90 gün önce.'
+          text: 'Hatırlatmayı açın: aynı gün ya da 1, 2, 3, 7, 14, 30 veya 90 gün önce.'
         },
         {
           title: 'Zamanında karar verin',
-          text: 'Ödeme alınmadan önce hizmetin kendisinden iptal edin ya da devam edin; Recurred bundan sonra onu ücretli plan olarak takip eder.'
+          text: 'Para çekilmeden hizmetin kendisinden iptal edin ya da devam edin; devam ederseniz Recurred aboneliği bundan sonra ücretli plan olarak takip eder.'
         }
       ],
       sections: [
         {
-          title: 'Hatırlatma uygulaması neden takvim alarmından daha iyi',
+          title: 'Takvim alarmı neden yetmez',
           body: [
-            'Takvim ya da Anımsatıcılar uyarısı ancak siz kurmayı hatırlarsanız var olur ve fiyattan haberi yoktur. Bir web sitesinde, spor salonunda ya da başka bir mağazada başlattığınız denemeler iPhone ayarlarınızda hiç görünmez.',
-            'Recurred içinde deneme, ödediğiniz diğer her şeyin yanında durur: bitiş tarihi, sonrasındaki fiyatı ve seçtiğiniz saatte gelen hatırlatmasıyla.'
+            'Takvim ya da Anımsatıcılar’daki bir uyarı ancak kurmayı hatırlarsanız işe yarar ve fiyatı bilmez. Bir web sitesinde, spor salonunda ya da başka bir mağazada başlattığınız denemeler ise iPhone ayarlarınızda hiç görünmez.',
+            'Recurred ise denemeyi ödediğiniz diğer her şeyle aynı listede tutar: bitiş tarihi, sonrasında ödeyeceğiniz fiyat ve seçtiğiniz saatte gelen hatırlatmasıyla birlikte.'
           ],
           bullets: [
-            'Her denemeyi “Deneme yarın bitiyor” ya da “3 gün sonra” diye öne çıkarır',
+            'Her deneme “Deneme yarın bitiyor” ya da “3 gün sonra” gibi bir etiketle göze çarpar',
             'Denemeden sonraki ilk ödemeyi ödeme takviminde gösterir',
             'App Store denemelerinde de diğer tüm hizmetlerde de çalışır'
           ]
@@ -82,70 +82,70 @@ export default {
         {
           title: 'İlk ödeme zaten takviminizde',
           body: [
-            'Ücretli plana dönen bir denemenin ödemeleri bittiği gün başlar. Bu ödeme, ödeme takviminde ve ay toplamında görünür; böylece ödeme gelmeden onu görürsünüz.'
+            'Ücretli plana dönen denemenin ilk ödemesi, deneme bittiği gün çekilir. Bu tutar takvimde ve ay toplamında yer alır; böylece ödemeyi gelmeden görürsünüz.'
           ]
         },
         {
           title: 'Ana Ekranınızda da',
           body: [
-            'Sıradaki araç takımı, denemeden sonraki ilk ödeme dahil, yaklaşan ödemeleri uygulamayı açmadan gösterir.'
+            'Sıradaki araç takımı yaklaşan ödemeleri, denemeden sonraki ilk ödemeyle birlikte, uygulamayı açmanıza gerek kalmadan gösterir.'
           ]
         }
       ],
       limits:
-        'Recurred denemelerinizi sizin yerinize bulmaz ya da iptal etmez. Hesaplarınıza erişimi yoktur; bu yüzden her denemeyi kendiniz ekler ve hizmetin kendisinden iptal edersiniz.',
+        'Recurred denemelerinizi sizin yerinize ne bulur ne de iptal eder. Hesaplarınıza erişimi olmadığından her denemeyi kendiniz eklersiniz, iptali de hizmetin kendisinden yaparsınız.',
       faq: [
         {
           q: 'Ücretsiz denemeyi ne kadar önce iptal etmeliyim?',
-          a: 'App Store aboneliklerinin çoğu, deneme bitmeden en az 24 saat önce iptal etmezseniz yenilenir; diğer hizmetlerin kendi kuralları vardır. Bitiş tarihinden 1 ila 3 gün önceki bir hatırlatma her iki durumda da size zaman tanır.'
+          a: 'App Store aboneliklerinin çoğu, deneme bitmeden en az 24 saat önce iptal etmezseniz yenilenir; diğer hizmetlerin kendi kuralları vardır. Bitiş tarihinden 1 ila 3 gün önce gelen bir hatırlatma her iki durumda da size zaman tanır.'
         },
         {
           q: 'App Store denemelerimin ne zaman bittiğini nereden görürüm?',
-          a: "iPhone'da Ayarlar'ı açın, adınıza dokunun, ardından Abonelikler'e dokunun. Recurred ise bunları web sitelerinden ve diğer mağazalardan başlattığınız denemelerle bir arada tuttuğunuz yerdir."
+          a: 'iPhone’da Ayarlar’ı açın, adınıza, ardından Abonelikler’e dokunun. Bunları web sitelerinde ya da başka mağazalarda başlattığınız denemelerle tek yerde toplamak içinse Recurred var.'
         },
         {
           q: 'Recurred bana otomatik olarak hatırlatır mı?',
-          a: "Bir aboneliğin hatırlatmasını açtığınızda evet. Kaç gün önce olacağını siz seçersiniz; tüm hatırlatmalar için tek bir saati de Ayarlar'da belirlersiniz."
+          a: 'Aboneliğin hatırlatmasını açtıysanız evet. Kaç gün önce hatırlatılacağını siz seçersiniz; tüm hatırlatmaların geleceği saati de Ayarlar’dan bir kez belirlersiniz.'
         },
         {
-          q: 'Deneme bitince Recurred içinde ne olur?',
-          a: 'Bir planın parçası olarak eklenen deneme o ücretli plana dönüşür ve siz sonlandırana kadar listenizde yenilenmeye devam eder. Tek başına eklenen bir deneme ise sadece sona erer.'
+          q: 'Deneme bitince uygulamada ne olur?',
+          a: 'Bir planın parçası olarak eklenen deneme o ücretli plana dönüşür ve siz sonlandırana kadar listenizde yenilenmeye devam eder. Tek başına eklenen bir deneme ise süresi dolunca biter.'
         }
       ]
     },
     'payment-calendar': {
       metaTitle: 'Abonelik Ödeme Takvimi: iPhone ve Mac | Recurred',
       metaDescription:
-        'Her yenileme ve fatura tek takvimde, ay toplamı kendi para biriminizde. İleriye bakın, araç takımı ekleyin, iCloud ile eşzamanlayın. Banka girişi yok.',
+        'Yenilemeler ve faturalar tek takvimde, ay toplamı para biriminizde. Gelecek aylara bakın, araç takımı ekleyin, iCloud ile eşzamanlayın. Bankaya bağlanmaz.',
       name: 'Ödeme takvimi',
       h1: 'Tüm abonelik ve faturalarınız için ödeme takvimi',
       intro:
-        'Recurred her ödemeyi gerçekleştiği güne koyar; ayın toplamını, kalanları ve gecikmiş olanları kendi para biriminize çevirerek gösterir. Hangi ayların pahalı geçeceğini görmek için ileri kaydırın.',
+        'Recurred her ödemeyi çekileceği güne yerleştirir; ayın toplamını, yaklaşanları ve gecikenleri kendi para biriminize çevirerek gösterir. Hangi ayların yüklü geçeceğini görmek için ileri kaydırın.',
       card: 'Her ödeme kendi gününde, ayın toplamı ve gelecek aylarla birlikte.',
       alts: [
         'Her aboneliğin simgesinin ödeme gününde göründüğü ödeme takvimi',
         'Ayın ne kadarının ödendiğini gösteren Bu Ay araç takımı',
-        "Mac'te Recurred: ay ve tüm abonelikler tek pencerede"
+        'Mac’te Recurred: ay özeti ve tüm abonelikler tek pencerede'
       ],
       steps: [
         {
           title: 'Ödediklerinizi ekleyin',
-          text: 'Abonelikler, kira, elektrik ve su, sigorta: her biri fiyatı, fatura dönemi ve sonraki tarihiyle.'
+          text: 'Abonelikler, kira, elektrik ve su faturaları, sigorta: her birini fiyatı, fatura dönemi ve bir sonraki ödeme tarihiyle girin.'
         },
         {
           title: 'Takvimi açın',
-          text: 'Her gün, o gün ödenenlerin simgelerini gösterir; üst kısımda ayın toplamı, yaklaşan ve gecikmiş tutarlar yer alır.'
+          text: 'Her günün kutusunda o gün çekilecek ödemelerin simgeleri görünür; en üstte de ayın toplamı, yaklaşan ve gecikmiş tutarlar yer alır.'
         },
         {
           title: 'İleriye bakın',
-          text: 'Yıllık planların ve faturaların ne zaman üst üste geldiğini görmek için iki yıl sonrasına kadar istediğiniz aya kaydırın.'
+          text: 'Yıllık planların ve faturaların hangi aylarda üst üste bindiğini görmek için iki yıl sonrasına kadar istediğiniz aya geçin.'
         }
       ],
       sections: [
         {
           title: 'Pahalı ayları önceden görün',
           body: [
-            'Yıllık planlar, üçü aynı haftaya denk gelene kadar kolayca unutulur. Takvimde ise aylar öncesinden, gerçek günlerinde ve her aylık ödemenin yanında dururlar.'
+            'Yıllık planlar, üçü birden aynı haftaya denk gelene kadar akla gelmez. Takvimde ise aylar öncesinden, kendi günlerinde, aylık ödemelerin yanında görünürler.'
           ],
           bullets: [
             'Aylık, yıllık, haftalık ve özel fatura dönemleri',
@@ -156,59 +156,59 @@ export default {
         {
           title: 'Uygulamayı açmadan ayın özeti',
           body: [
-            'Bu Ay araç takımı, bu ay şimdiye kadar ne kadar ödendiğini ve gelecek ayın şimdiden ne kadar tuttuğunu takip eder.'
+            'Bu Ay araç takımı, bu ay şimdiye kadar ne kadar ödediğinizi ve gelecek ayın ne kadar tutacağını gösterir.'
           ]
         },
         {
           title: 'Her aygıtta aynı takvim',
           body: [
-            "iPad'de ve Mac'te takvim, listenizin ve toplamlarınızın yanında rahatça yer bulur. Her şey kendi iCloud hesabınızla eşzamanlı kalır."
+            'iPad’de ve Mac’te takvim, listenizin ve toplamlarınızın yanında rahatça yer bulur. Her şey kendi iCloud hesabınız üzerinden eşzamanlı kalır.'
           ]
         }
       ],
       limits:
-        'Recurred banka ya da kart ekstrelerinizi okumaz. Takvim eklediklerinizi gösterir; yani ancak listeniz kadar eksiksizdir.',
+        'Recurred banka ya da kart ekstrelerinizi okumaz. Takvim yalnızca eklediklerinizi gösterir; listede olmayan bir ödeme takvimde de olmaz.',
       faq: [
         {
           q: 'Tüm abonelik yenilemelerimi tek takvimde görebilir miyim?',
-          a: 'Evet. Her abonelik ve fatura ödendiği günde görünür; ay başlığı da toplamı, kalanları ve gecikmiş olanları hesaplar.'
+          a: 'Evet. Her abonelik ve fatura ödeme gününde görünür; ayın en üstünde de toplam, kalan ve gecikmiş tutarlar yer alır.'
         },
         {
-          q: 'Takvimde kira gibi faturalar da var mı?',
-          a: 'Evet. Bir faturayı elle ödenir olarak işaretleyin; takvimde her abonelik gibi görünür, günü ödenmeden geçerse de işaretlenir.'
+          q: 'Kira gibi faturalar da takvimde görünür mü?',
+          a: 'Evet. Faturayı elle ödenir olarak işaretlediğinizde takvimde diğer abonelikler gibi görünür; günü geçtiği hâlde ödenmemişse de işaretlenir.'
         },
         {
           q: 'Ne kadar ileriye bakabilirim?',
-          a: 'Her iki yönde iki yıla kadar, ay ay.'
+          a: 'İleriye ve geriye iki yıla kadar, ay ay.'
         },
         {
           q: 'iPhone ve Mac arasında eşzamanlanır mı?',
-          a: 'Evet, kendi gizli iCloud hesabınız üzerinden. Oluşturulacak hesap yok.'
+          a: 'Evet, kendi iCloud hesabınız üzerinden. Ayrı bir hesap açmanız gerekmez.'
         }
       ]
     },
     'bill-reminders': {
-      metaTitle: 'iPhone Fatura Hatırlatıcı ve Takip Uygulaması | Recurred',
+      metaTitle: 'Fatura Hatırlatma ve Takip Uygulaması (iPhone) | Recurred',
       metaDescription:
-        'Kira, elektrik ve diğer faturaları aboneliklerinizin yanında takip edin. Hatırlatma alın, gecikenleri görün, gerçek tutarı kaydedin. Banka girişi yok.',
+        'Kira, elektrik ve diğer faturaları aboneliklerinizin yanında takip edin. Hatırlatma alın, gecikenleri görün, gerçek tutarı kaydedin. Banka bağlantısı yok.',
       name: 'Fatura hatırlatmaları',
-      h1: 'Ödemediğinizi fark eden fatura hatırlatıcısı',
+      h1: 'Ödeyip ödemediğinizi bilen fatura hatırlatıcısı',
       intro:
-        'Bazı faturalar kendiliğinden ödenmez. Kirayı, elektriği ya da bir ödeme talebini elle ödenir olarak işaretleyin; Recurred son ödeme gününden önce hatırlatır, gün ödenmeden geçerse haber verir ve gerçekte ne ödediğinizi kaydeder.',
+        'Bazı faturalar kendiliğinden ödenmez. Kirayı, elektriği ya da başka bir faturayı elle ödenir olarak işaretleyin; Recurred son ödeme gününden önce hatırlatır, son gün geçip de ödenmemişse haber verir ve gerçekte ne kadar ödediğinizi kaydeder.',
       card: 'Kira ve faturalar aboneliklerinizin yanında, gecikenler işaretli.',
       alts: [
-        'Recurred içinde ödendi olarak işaretlenmeyi bekleyen gecikmiş faturalar',
+        'Recurred uygulamasında ödendi olarak işaretlenmeyi bekleyen gecikmiş faturalar',
         'Yaklaşan ödemeleri ve tüm abonelikleri gösteren Recurred Ana Sayfa ekranı',
         'Yaklaşan ödemeleri fiyatlarıyla listeleyen Sıradaki araç takımı'
       ],
       steps: [
         {
           title: 'Faturayı ekleyin',
-          text: 'Kira, Elektrik, Su ya da başka bir faturayı seçin veya kendiniz yazın; olağan tutarını ve son ödeme tarihini girin.'
+          text: 'Kira, Elektrik, Su ya da başka bir faturayı seçin veya adını kendiniz yazın; genelde ödediğiniz tutarı ve son ödeme tarihini girin.'
         },
         {
           title: 'Elle ödenir olarak işaretleyin',
-          text: 'Recurred bundan sonra ödemenin yapıldığını varsaymak yerine her ödemeyi onaylamanızı bekler.'
+          text: 'Böylece Recurred ödemenin yapıldığını varsaymaz, her seferinde sizin onaylamanızı bekler.'
         },
         {
           title: 'Ödediğinizi onaylayın',
@@ -217,19 +217,19 @@ export default {
       ],
       sections: [
         {
-          title: 'Gecikme bir tahmin değil, bir durum',
+          title: 'Gecikmiş fatura gözden kaçmaz',
           body: [
-            'Kaçırılan bir fatura sessizce kaybolmaz. Ödenmemiş her ödeme, siz ödendi olarak işaretleyene kadar gecikmişler listesinde kalır; Recurred de son ödeme gününün ertesi günü bir hatırlatma gönderir.'
+            'Ödemeyi kaçırdığınız fatura sessizce ortadan kalkmaz. Siz ödendi olarak işaretleyene kadar gecikmişler listesinde kalır; Recurred de son ödeme gününün ertesi günü size bir hatırlatma gönderir.'
           ]
         },
         {
           title: 'Her ay değişen faturalar',
           body: [
-            'Elektrik ve su faturası nadiren iki kez aynı gelir. Öderken gerçek tutarı kaydedin; toplamlarınız ve geçmişiniz bir tahmini değil, gerçekte harcadığınızı izler.'
+            'Elektrik ve su faturası neredeyse hiçbir ay aynı gelmez. Öderken gerçek tutarı kaydedin; toplamlarınız ve geçmişiniz tahmine değil, gerçekten ödediğinize dayansın.'
           ],
           bullets: [
             'Abonelikler ve faturalar için tek liste',
-            'Her faturanın son ödeme gününden önce, istediğiniz kadar erken bir hatırlatma',
+            'Her fatura için, son ödeme gününden istediğiniz kadar önce hatırlatma',
             'Tüm tutarlar kendi para biriminizde tek bir toplamda'
           ]
         },
@@ -241,7 +241,7 @@ export default {
         }
       ],
       limits:
-        'Recurred fatura ödemez; bankanıza ya da elektrik, su gibi abonelik hesaplarınıza bağlanmaz. Size hatırlatır ve kaydı tutar; faturayı her zaman ödediğiniz yerden ödersiniz.',
+        'Recurred fatura ödemez; bankanıza ya da elektrik ve su şirketlerindeki hesaplarınıza da bağlanmaz. Size hatırlatır ve kaydını tutar; faturayı her zamanki yerden ödersiniz.',
       faq: [
         {
           q: 'Elektrik gibi her ay değişen faturaları takip edebilir miyim?',
@@ -253,65 +253,65 @@ export default {
         },
         {
           q: 'Faturaları takip etmek için bankamı bağlamam gerekir mi?',
-          a: 'Hayır. Recurred bankanıza asla bağlanmaz. Her faturayı bir kez ekler, ödemeleri kendiniz onaylarsınız.'
+          a: 'Hayır. Recurred bankanıza hiçbir zaman bağlanmaz. Her faturayı bir kez eklersiniz, ödemeleri de kendiniz onaylarsınız.'
         },
         {
-          q: 'Kirayı da hatırlatabilir mi?',
-          a: 'Evet. Kirayı ödeme günüyle ekleyin, hatırlatmayı açın ve kaç gün önce gelmesini istediğinizi seçin.'
+          q: 'Kira ödemesini hatırlatır mı?',
+          a: 'Evet. Kirayı ödeme günüyle ekleyin, hatırlatmasını açın ve kaç gün önceden hatırlatılmak istediğinizi seçin.'
         }
       ]
     },
     'no-bank-login': {
-      metaTitle: 'Banka Girişi Olmadan Abonelik Takip Uygulaması | Recurred',
+      metaTitle: 'Banka Bağlantısı Gerektirmeyen Abonelik Takibi | Recurred',
       metaDescription:
-        'Banka bağlantısı ve hesap olmadan abonelik takibi. Verileriniz aygıtınızda ve iCloud hesabınızda kalır. Bir cümleyle, bir dokunuşla ya da CSV ile ekleyin.',
-      name: 'Banka girişi yok',
+        'Abonelikleri banka bağlantısı ve hesap olmadan takip edin. Verileriniz aygıtınızda ve iCloud’unuzda kalır. Bir cümleyle, dokunarak ya da CSV ile ekleyin.',
+      name: 'Banka bağlantısı yok',
       h1: 'Banka bilgilerinizi asla istemeyen abonelik takip uygulaması',
       intro:
-        'Recurred ile banka bağlantısı da hesap da gerekmez. Abonelikleriniz aygıtınızda ve kendi iCloud hesabınızda kalır, bize asla gönderilmez. Yine de eklemek bir akşamınızı değil, birkaç dakikanızı alır.',
+        'Recurred ile banka bağlantısı da hesap da gerekmez. Abonelikleriniz aygıtınızda ve kendi iCloud hesabınızda kalır, bize asla gönderilmez. Hepsini eklemek de bir akşamınızı değil, birkaç dakikanızı alır.',
       card: 'Banka bağlantısı yok, hesap yok; listeniz aygıtlarınızdan ve iCloud hesabınızdan çıkmaz.',
       alts: [
-        'Bir cümleyle anlatılan ve Recurred tarafından doldurulan abonelikler',
-        'Seçilebilecek popüler hizmetleri gösteren Recurred abonelik ekleme ekranı',
-        "iPad'de Recurred: pano ve abonelikler yan yana"
+        'Tek bir cümleden Recurred tarafından doldurulan abonelikler',
+        'Recurred abonelik ekleme ekranı ve seçilebilecek popüler hizmetler',
+        'iPad’de Recurred: pano ve abonelikler yan yana'
       ],
       steps: [
         {
           title: 'Ödediklerinizi anlatın',
-          text: "Sade sözcüklerle yazın ya da dikte edin: “Netflix aylık 229,99, spor salonu her ayın 1'inde 1.500” gibi. Ayrıntıları Apple Intelligence aygıtınızda doldurur."
+          text: 'Kendi cümlelerinizle yazın ya da sesle söyleyin: “Netflix aylık 15,49, spor salonu her ayın 1’inde 40” gibi. Ayrıntıları Apple Intelligence doğrudan aygıtınızda doldurur.'
         },
         {
-          title: 'Ya da seçin ve içe aktarın',
-          text: "1.000'den fazla yerleşik hizmet arasından seçin, gerçek logosunu kullanmak için herhangi bir şirketi arayın ya da bir CSV dosyası içe aktarın."
+          title: 'Ya da listeden seçin, içe aktarın',
+          text: 'Listedeki 1.000’i aşkın hizmetten birini seçin, istediğiniz şirketi aratıp gerçek logosuyla ekleyin ya da bir CSV dosyası içe aktarın.'
         },
         {
-          title: 'Gizliliğinizi koruyarak eşzamanlayın',
-          text: "iCloud Eşzamanlama'yı açın; listeniz kendi gizli iCloud hesabınız üzerinden diğer aygıtlarınızda da görünür."
+          title: 'Kendi iCloud hesabınızla eşzamanlayın',
+          text: 'iCloud Eşzamanlama’yı açın; listeniz yalnızca kendi iCloud hesabınız üzerinden diğer aygıtlarınıza gelir.'
         }
       ],
       sections: [
         {
           title: 'Banka bağlantısı size neye mal olur',
           body: [
-            'Bankaya bağlı takip uygulamaları abonelikleri işlemlerinizi okuyarak bulur; bu da üçüncü bir tarafa hesaplarınıza erişim vermek demektir. Recurred diğer yolu seçer: ne ödediğinizi bir kez siz söylersiniz ve hiçbir finansal bilgi elinizden çıkmaz.',
-            "Açık konuşalım, bunun bir bedeli var: Recurred unuttuğunuz bir aboneliği kendisi keşfedemez. iPhone'unuzda Ayarlar'a, ardından adınıza, sonra Abonelikler'e kısa bir göz atmak ve geçen ayın ekstresine bakmak çoğunu yakalar."
+            'Bankaya bağlanan takip uygulamaları abonelikleri hesap hareketlerinizi okuyarak bulur; bu da üçüncü bir tarafa hesaplarınıza erişim vermek demektir. Recurred ise başka bir yol izler: ne ödediğinizi bir kez siz söylersiniz, hiçbir finansal bilginiz elinizden çıkmaz.',
+            'Açık konuşalım, bunun bir bedeli var: Recurred unuttuğunuz bir aboneliği kendiliğinden bulamaz. Unuttuklarınızın çoğunu yakalamak için iPhone’da Ayarlar’da adınıza, ardından Abonelikler’e dokunup bakmanız ve geçen ayın ekstresine göz atmanız yeterli.'
           ]
         },
         {
           title: 'Verileriniz nerede duruyor',
           body: [
-            'Eklediğiniz her şey aygıtınızda saklanır. iCloud eşzamanlama açıksa iPhone, iPad ve Mac arasında kendi gizli iCloud hesabınız üzerinden taşınır. Recurred hesabı da, listenizi tutan bir Recurred sunucusu da yoktur.'
+            'Eklediğiniz her şey aygıtınızda saklanır. iCloud eşzamanlama açıksa iPhone, iPad ve Mac arasında yalnızca kendi iCloud hesabınız üzerinden aktarılır. Ne bir Recurred hesabı ne de listenizi tutan bir Recurred sunucusu var.'
           ],
           bullets: [
             'Reklam yok, izleme yok',
             'Anonim kullanım verisi yalnızca izin verirseniz',
-            "Logo için web'de arama yalnızca yazdığınız adı gönderir ve kapatılabilir"
+            'İnternette logo ararken yalnızca yazdığınız ad gönderilir; bu özellik kapatılabilir'
           ]
         },
         {
           title: 'Daha büyük ekranlar, aynı gizlilik',
           body: [
-            "iPad'de ve Mac'te listenizi ve toplamlarınızı aynı anda daha geniş görürsünüz; yerel depolama ve iCloud eşzamanlama aynıdır."
+            'iPad’de ve Mac’te listenizin ve toplamlarınızın daha fazlası aynı anda ekrana sığar; veriler yine aygıtta saklanır, iCloud eşzamanlama da aynı şekilde çalışır.'
           ]
         }
       ],
@@ -320,34 +320,34 @@ export default {
       faq: [
         {
           q: 'Banka erişimi gerektirmeyen bir abonelik takip uygulaması var mı?',
-          a: 'Evet. Recurred tamamen sizin eklediklerinizle çalışır; banka bağlantısı da hesap da yoktur.'
+          a: 'Evet. Recurred tamamen sizin eklediklerinizle çalışır; ne banka bağlantısı ne de hesap gerekir.'
         },
         {
           q: 'Recurred aboneliklerimi otomatik olarak bulur mu?',
-          a: 'Hayır. Banka erişimi olmadan bulamaz. Onları tek bir cümleyle anlatmak, yerleşik listeden seçmek ya da bir CSV içe aktarmak eklemeyi hızlandırır.'
+          a: 'Hayır, banka erişimi olmadan bunu yapamaz. Ama tek bir cümleyle anlatmak, hazır listeden seçmek ya da CSV içe aktarmak eklemeyi hızlandırır.'
         },
         {
           q: 'Verilerim nerede saklanıyor, eşzamanlama için hesap gerekir mi?',
-          a: 'Aygıtınızda; eşzamanlamayı açarsanız kendi gizli iCloud hesabınızda da. Hesap gerekmez ve abonelikleriniz bize asla gönderilmez.'
+          a: 'Aygıtınızda; eşzamanlamayı açarsanız kendi iCloud hesabınızda da. Hesap gerekmez ve abonelikleriniz bize asla gönderilmez.'
         },
         {
           q: 'Aboneliklerimi bir elektronik tablodan içe aktarabilir miyim?',
-          a: 'Evet. Ad, fiyat, para birimi, fatura dönemi, başlangıç tarihi ve kategori sütunları olan bir CSV içe aktarın. Recurred, herhangi bir listeyi bir yapay zekâ aracıyla bu dosyaya dönüştürmeniz için hazır bir istem de sunabilir.'
+          a: 'Evet. Ad, fiyat, para birimi, fatura dönemi, başlangıç tarihi ve kategori sütunları olan bir CSV içe aktarın. Elinizdeki listeyi bir yapay zekâ aracıyla bu biçime dönüştürmeniz için Recurred hazır bir istem de sunar.'
         }
       ]
     },
     optimizer: {
       metaTitle: 'İptal Edilecek Abonelikleri Bulun | Recurred Optimizer',
       metaDescription:
-        'Abonelikleri ne sıklıkla kullandığınızı bir hafta ya da birkaç ay kaydedin. Optimizer neyi iptal edeceğinizi, yıllık tasarrufu gösterir. Banka girişi yok.',
+        'Abonelikleri ne sıklıkla kullandığınızı bir hafta ya da birkaç ay kaydedin; Optimizer neyi iptal edeceğinizi ve yıllık tasarrufu gösterir. Bankaya bağlanmaz.',
       name: 'Optimizer',
-      h1: 'Hangi abonelikleri iptal edeceğinizi ve ne kadar tasarruf edeceğinizi bulun',
+      h1: 'Gereksiz abonelikleri bulun, ne kadar tasarruf edeceğinizi görün',
       intro:
-        'Herkes kullanmadığınız abonelikleri iptal etmenizi söyler ama hangileri olduğunu nasıl anlayacağınızı kimse söylemez. Optimizer belirli bir süre gerçek kullanımı kaydetmenizi ister, ardından aboneliklerinizi buna göre sıralar ve gerisini bırakırsanız yıllık tasarrufu gösterir.',
-      card: 'Bir süre gerçek kullanımı kaydedin, sonra neyi bırakacağınızı ve yıllık tasarrufu görün.',
+        'Herkes kullanmadığınız abonelikleri iptal etmenizi söyler ama hangileri olduğunu nasıl anlayacağınızı söyleyen yok. Optimizer ile bir süre gerçek kullanımınızı kaydedersiniz; abonelikler buna göre sıralanır, az kullandıklarınızı bırakınca yıllık tasarrufunuz görünür.',
+      card: 'Bir süre ne kadar kullandığınızı kaydedin, sonra neyi bırakacağınızı ve yıllık tasarrufu görün.',
       alts: [
         'İptal edilen aboneliklerden yıllık tasarrufu gösteren Optimizer özeti',
-        'Recurred içinde aylık harcama çubukları ve yıllık özet'
+        'Recurred uygulamasında aylık harcama çubukları ve yıllık özet'
       ],
       steps: [
         {
@@ -355,23 +355,23 @@ export default {
           text: 'Neyi gözden geçireceğinizi seçin ve 1 ya da 2 hafta, 1, 3 ya da 6 ay veya bir yıl boyunca takip edin.'
         },
         {
-          title: 'Kullandığınız günleri kaydedin',
-          text: "Bugün'e ya da takvimdeki günlere dokunun. İsterseniz kayıt için günlük veya haftalık bir hatırlatma da alabilirsiniz."
+          title: 'Kullandığınız günleri işaretleyin',
+          text: 'Bugün’e ya da takvimdeki günlere dokunun. Kaydetmeyi unutmamak için isterseniz günlük veya haftalık bir hatırlatma da alabilirsiniz.'
         },
         {
           title: 'Sonucu görün',
-          text: 'Her hizmet ne sıklıkla kullandığınıza göre değerlendirilir. Çok az kullanılanlar ya da hiç kullanılmayanlar elenecek olanlardır.'
+          text: 'Her hizmet ne sıklıkla kullandığınıza göre değerlendirilir. Neredeyse hiç ya da hiç kullanmadıklarınız iptal adaylarıdır.'
         },
         {
-          title: 'Bırakın ve raporu saklayın',
-          text: 'Yıllık tasarrufu görmek için iptal ettiklerinizi işaretleyin ve raporu daha sonra bakmak üzere saklayın.'
+          title: 'İptal edin, raporu saklayın',
+          text: 'Yıllık tasarrufu görmek için iptal ettiklerinizi işaretleyin; raporu da sonradan dönüp bakmak için saklayın.'
         }
       ],
       sections: [
         {
           title: 'Hatırladığınıza değil, yaptığınıza dayanır',
           body: [
-            'Bir ay sonra çoğu insan bir hizmeti olduğundan daha çok kullandığını sanır. Günleri o anda kaydettiğinizde elinizde karar verebileceğiniz bir kayıt olur; sıralamayı Optimizer yapar.'
+            'Bir ay sonra çoğu insan bir hizmeti olduğundan daha çok kullandığını sanır. Kullandığınız günleri o gün işaretlerseniz karar verirken elinizde sağlam bir kayıt olur; sıralamayı da Optimizer yapar.'
           ],
           bullets: [
             'Sık, ara sıra ya da nadiren kullanılanlar bir bakışta',
@@ -382,7 +382,7 @@ export default {
         {
           title: 'Farkı yıllık toplamınızda görün',
           body: [
-            "Bir aboneliği sonlandırdığınızda Analiz'deki aylık çubuklarınız ve yıllık toplamlarınız da onunla birlikte düşer; tasarruf yalnızca vaat edilmez, görünür."
+            'Bir aboneliği sonlandırdığınızda Analiz’deki aylık çubuklar ve yıllık toplamlar da onunla birlikte düşer; tasarruf kâğıt üzerinde kalmaz, gözle görülür.'
           ]
         }
       ],
@@ -391,28 +391,28 @@ export default {
       faq: [
         {
           q: 'Hangi abonelikleri kullanmadığımı nasıl anlarım?',
-          a: 'Onları Optimizer ile belirli bir süre takip edin ve kullandığınız her günü kaydedin. Süre sonunda hangilerine neredeyse hiç dokunmadığınızı gösterir.'
+          a: 'Optimizer ile belirli bir süre boyunca her aboneliği kullandığınız günleri kaydedin. Süre sonunda hangilerine neredeyse hiç dokunmadığınızı görürsünüz.'
         },
         {
           q: 'Recurred abonelikleri benim yerime iptal edebilir mi?',
-          a: 'Hayır. Neyi iptal edeceğinizi ve ne kadar tasarruf edeceğinizi gösterir; iptali hizmetin kendisinden yapar, ardından Recurred içinde sona erdi olarak işaretlersiniz.'
+          a: 'Hayır. Recurred neyi iptal edebileceğinizi ve ne kadar tasarruf edeceğinizi gösterir; iptali siz hizmetin kendisinden yaparsınız, ardından aboneliği uygulamada sona erdi olarak işaretlersiniz.'
         },
         {
           q: 'Karar vermeden önce ne kadar takip etmeliyim?',
-          a: 'Çoğu dijital yayın ve uygulama aboneliği için bir ay uygundur. Spor salonu ya da yıllık bir plan için üç ay daha adil bir tablo sunar.'
+          a: 'Dijital platformlar ve uygulama abonelikleri için genelde bir ay yeterli. Spor salonu ya da yıllık bir plan için üç ay daha doğru bir fikir verir.'
         },
         {
           q: 'Optimizer telefon kullanımımı otomatik olarak izler mi?',
-          a: 'Hayır. Recurred diğer uygulamalarda ne yaptığınızı asla izlemez. Her hizmeti kullandığınız günlere siz dokunursunuz.'
+          a: 'Hayır. Recurred diğer uygulamalarda ne yaptığınızı asla izlemez. Her hizmeti kullandığınız günleri siz işaretlersiniz.'
         }
       ]
     },
     'multi-currency': {
-      metaTitle: 'iPhone için Çoklu Para Birimli Abonelik Takibi | Recurred',
+      metaTitle: 'Farklı Para Birimleriyle Abonelik Takibi (iPhone) | Recurred',
       metaDescription:
-        'Her aboneliğe kendi para birimini verin, toplamı sizinkinde görün. 160 para birimi, güncel kurlar, 24 dil. Banka girişi yok, her ülkede çalışır.',
+        'Her abonelik kendi para biriminde, toplam sizinkinde. 160 para birimi, güncel döviz kurları, 24 dil. Banka bağlantısı gerekmez, her ülkede çalışır.',
       name: 'Her para birimi',
-      h1: 'Abonelikleri her para biriminde takip edin, tek toplamı görün',
+      h1: 'Farklı para birimlerinde abonelik takibi, tek toplamda',
       intro:
         'Bir hizmeti dolarla, diğerini euroyla, kirayı da kendi para biriminizle mi ödüyorsunuz? Recurred her aboneliği ödediğiniz para biriminde tutar ve hepsini sizinkinde toplar.',
       card: 'Her abonelik kendi para biriminde, tüm toplamlar sizinkinde.',
@@ -423,11 +423,11 @@ export default {
       steps: [
         {
           title: 'Temel para biriminizi belirleyin',
-          text: "Recurred aygıtınızın para birimiyle başlar. İstediğiniz zaman Ayarlar'dan değiştirebilirsiniz."
+          text: 'Recurred aygıtınızın para birimiyle başlar. İstediğiniz zaman Ayarlar’dan değiştirebilirsiniz.'
         },
         {
           title: 'Her aboneliği ödediğiniz para birimiyle ekleyin',
-          text: 'Fiyat ekstrenizle birebir eşleşsin diye 160 para birimi arasından seçin.'
+          text: 'Fiyat ekstrenizdekiyle birebir aynı olsun diye 160 para birimi arasından seçin.'
         },
         {
           title: 'Tek toplama bakın',
@@ -436,25 +436,25 @@ export default {
       ],
       sections: [
         {
-          title: 'Çevrimdışıyken bile güncel kurlar',
+          title: 'Kurlar güncel, internet yokken de hazır',
           body: [
-            'Recurred döviz kurlarını, bir günü doldurduklarında geliştiricisinin işlettiği bir hizmetten yeniler. Bağlantı yoksa elindeki son kurları kullanmaya devam eder ve kurlar eskirse size bildirir.'
+            'Recurred döviz kurlarını, bir günden eski olduklarında geliştiricisinin işlettiği bir servisten yeniler. Bağlantı yoksa son aldığı kurlarla devam eder; kurlar eskidiyse de size söyler.'
           ],
           bullets: [
-            'Her para biriminde ne ödediğinizin dökümü',
-            'Her ülkede aynı şekilde çalışır, banka gerekmez',
-            'Recurred 24 dilde kullanılabilir'
+            'Hangi para biriminde ne kadar ödediğinizin dökümü',
+            'Her ülkede aynı şekilde çalışır, banka bağlantısı gerekmez',
+            'Uygulamanın kendisi de 24 dilde'
           ]
         },
         {
-          title: 'Birden fazla ülkede yaşayanlar için',
+          title: 'Hayatı birden fazla ülkeye yayılanlar için',
           body: [
-            'Yurt dışında yaşayanlar, yurt dışında okuyan öğrenciler ve iki ülkede hizmetlere ödeme yapan herkes, her seferinde kafadan çevirmek yerine tek ve net bir rakam görür.'
+            'Yurt dışında yaşayanlar, başka bir ülkede okuyan öğrenciler ve iki ülkede birden hizmetlere ödeme yapan herkes, her seferinde kafadan kur çevirmek yerine tek ve net bir rakam görür.'
           ]
         }
       ],
       limits:
-        'Recurred yalnızca gösterim ve toplamlar için çevirir. Para transferi yapmaz ve bankanızın yurt dışı ödemelere eklediği ücretleri göstermez.',
+        'Recurred para birimlerini yalnızca gösterim ve toplamlar için çevirir. Para transferi yapmaz, bankanızın yurt dışı ödemelere eklediği ücretleri de göstermez.',
       faq: [
         {
           q: 'Toplam benim para birimime çevriliyor mu?',
@@ -462,44 +462,44 @@ export default {
         },
         {
           q: 'Döviz kurları nereden geliyor?',
-          a: 'Recurred geliştiricisinin işlettiği bir kur hizmetinden. Bir günü doldurduklarında yenilenirler ve yalnızca kurlar alınır: sizinle ilgili hiçbir şey gönderilmez.'
+          a: 'Recurred geliştiricisinin işlettiği bir kur servisinden. Kurlar bir günden eski olunca yenilenir ve yalnızca kurlar indirilir: sizinle ilgili hiçbir şey gönderilmez.'
         },
         {
           q: 'Kaç para birimi destekleniyor?',
-          a: 'Yüz altmış; ABD doları ve eurodan Ukrayna grivnası ve Hindistan rupisine kadar.'
+          a: '160 para birimi: ABD doları ve eurodan Ukrayna grivnasına ve Hindistan rupisine kadar.'
         },
         {
-          q: 'ABD dışında da çalışır mı?',
+          q: 'Türkiye’de de çalışır mı?',
           a: 'Evet. Banka bağlantısı gerektirmediği için her ülkede, 24 dilde aynı şekilde çalışır.'
         }
       ]
     },
     widgets: {
-      metaTitle: 'iPhone Abonelik Araç Takımları (Widget) | Recurred',
+      metaTitle: 'iPhone Abonelik Araç Takımları (Widget): Sıradaki ve Bu Ay',
       metaDescription:
-        'Sıradaki ödemeleri ve bu ayki harcamayı Ana Ekranınızda görün. Sıradaki ve Bu Ay araç takımları ne gösterir, hangi boyutlarda gelir, nasıl eklenir?',
+        'Yaklaşan ödemeler ve bu ayki harcamanız Ana Ekranınızda. Sıradaki ve Bu Ay araç takımlarının ne gösterdiğini, boyutlarını ve nasıl ekleneceğini öğrenin.',
       name: 'Araç takımları',
       h1: 'Ana Ekranınız için abonelik araç takımları',
       intro:
-        'Recurred araç takımları, uygulamayı açmadan neyin ödenmek üzere olduğunu ve ayın nasıl gittiğini gösterir. Sıradaki küçük ve orta, Bu Ay ise orta boyutta gelir.',
+        'Recurred araç takımları, uygulamayı açmanıza gerek kalmadan yaklaşan ödemeleri ve ayın gidişatını gösterir. Sıradaki küçük ve orta, Bu Ay ise orta boyutta gelir.',
       card: 'Sıradaki ödemeleriniz ve ayın harcaması, doğrudan Ana Ekranınızda.',
       alts: [
         'Yaklaşan üç ödemeyi fiyatlarıyla gösteren Sıradaki araç takımı',
-        'Şimdiye kadar ne kadar ödendiğini takip eden Bu Ay araç takımı',
+        'Şimdiye kadar ne kadar ödendiğini gösteren Bu Ay araç takımı',
         'Yaklaşan ödemeleri ve abonelikleri gösteren Recurred Ana Sayfa ekranı'
       ],
       steps: [
         {
-          title: "Ana Ekran'a dokunup basılı tutun",
-          text: "Uygulamalar titremeye başlayana kadar bekleyin, sonra Düzenle'ye, ardından Araç Takımı Ekle'ye dokunun."
+          title: 'Ana Ekran’a dokunup basılı tutun',
+          text: 'Uygulamalar titremeye başlayana kadar bekleyin, sonra Düzenle’ye, ardından Araç Takımı Ekle’ye dokunun.'
         },
         {
           title: 'Arama alanına Recurred yazın',
-          text: "Sıradaki ya da Bu Ay'ı seçin ve istediğiniz boyuta kaydırın."
+          text: 'Sıradaki ya da Bu Ay araç takımını seçin ve istediğiniz boyuta kaydırın.'
         },
         {
           title: 'Yerleştirin',
-          text: "Araç Takımı Ekle'ye dokunun ve istediğiniz yere sürükleyin. Kendini güncel tutar."
+          text: 'Araç Takımı Ekle’ye dokunun ve istediğiniz yere sürükleyin. Araç takımı kendiliğinden güncellenir.'
         }
       ],
       sections: [
@@ -512,21 +512,21 @@ export default {
         {
           title: 'Bu Ay: ay nasıl gidiyor',
           body: [
-            'Bu Ay, ayın harcamasının ne kadarının ödendiğini ve gelecek ayın şimdiden ne kadar tuttuğunu gösterir.'
+            'Bu Ay, bu ayki harcamanın ne kadarının ödendiğini ve gelecek ayın ne kadar tutacağını gösterir.'
           ],
           bullets: [
-            'Açık, koyu ve renklendirilmiş Ana Ekranlar',
+            'Açık, koyu ve renk tonlu Ana Ekranlar',
             'Tutarlar temel para biriminizde',
-            "iPad'de ve Mac masaüstünde de"
+            'iPad’de ve Mac masaüstünde de'
           ]
         }
       ],
       limits:
-        'Henüz Kilitli Ekran araç takımı yok; araç takımları da düzenlemek için değil, bakmak içindir: değişiklikler uygulamada yapılır.',
+        'Henüz Kilitli Ekran araç takımı yok. Araç takımları da düzenlemek için değil, göz atmak içindir: değişiklikleri uygulamada yaparsınız.',
       faq: [
         {
           q: 'Recurred araç takımları ne gösterir?',
-          a: 'Sıradaki, ödenmek üzere olan ödemeleri tutarlarıyla gösterir. Bu Ay araç takımı ise bu ay ne kadar ödendiğini ve gelecek ay için bir tahmini gösterir.'
+          a: 'Sıradaki, yaklaşan ödemeleri tutarlarıyla gösterir. Bu Ay ise bu ay ne kadar ödendiğini ve gelecek ay için bir tahmini gösterir.'
         },
         {
           q: 'Hangi boyutlar var?',
@@ -534,7 +534,7 @@ export default {
         },
         {
           q: 'Kilitli Ekran araç takımları var mı?',
-          a: "Henüz yok. İki araç takımı da iPhone'da ve iPad'de Ana Ekran, Mac'te masaüstü içindir."
+          a: 'Henüz yok. İki araç takımı da iPhone’da ve iPad’de Ana Ekran, Mac’te masaüstü içindir.'
         },
         {
           q: 'Araç takımları ücretsiz mi?',
@@ -545,15 +545,15 @@ export default {
     'iphone-duo': {
       metaTitle: 'iPhone Duo için Abonelik Takip Uygulaması | Recurred',
       metaDescription:
-        "Recurred, iPhone Duo için katlı ve açık hâlde ayrı düzenlerle tasarlandı: dış ekranın tamamı ve katlama yerinde ayrılan iki sütun. App Store'da ücretsiz.",
+        'Recurred, iPhone Duo için katlı ve açık hâlde ayrı düzenlerle tasarlandı: dış ekranın tamamı ve katlama yerinde ayrılan iki sütun. App Store’da ücretsiz.',
       name: 'iPhone Duo',
       h1: 'iPhone Duo için tasarlanmış abonelik takip uygulaması',
       intro:
-        "Çoğu uygulama iPhone Duo'da yalnızca genişler. Recurred her duruş için ayrı bir düzene sahiptir: katlıyken dış ekranın tamamı, açtığınızda ise tam menteşede birleşen iki sütun.",
+        'Çoğu uygulama iPhone Duo’da yalnızca ekrana göre esnetilir. Recurred ise her duruşa ayrı bir düzen sunar: katlıyken dış ekranın tamamını kullanır, açtığınızda tam menteşede birleşen iki sütuna geçer.',
       card: 'Katlı ve açık hâlde ayrı düzen, katlama yerinde ayrılan sütunlarla.',
       alts: [
-        "Açık bir iPhone Duo'da Recurred: ay ve yaklaşan ödemeler iki sütunda",
-        "Katlı bir iPhone Duo'da dış ekranın tamamını kullanan Recurred",
+        'Açık bir iPhone Duo’da Recurred: ay özeti ve yaklaşan ödemeler iki sütunda',
+        'Katlı bir iPhone Duo’da dış ekranın tamamını kullanan Recurred',
         'Her aboneliğin ödeme gününü gösteren ödeme takvimi'
       ],
       steps: [
@@ -574,7 +574,7 @@ export default {
         {
           title: 'Menteşede ayrılan iki sütun',
           body: [
-            'Açıkken Recurred ayınızı sıradaki ödemelerin, listenizi de ayrıntılarının yanına koyar. Katlama yerinin üzerine hiçbir şey denk gelmez; iki yarıyı da okumak rahattır.'
+            'Açıkken Recurred ay özetinizi sıradaki ödemelerin, listenizi de ayrıntılarının yanına koyar. Katlama yerinin üzerine hiçbir şey denk gelmez; iki yarıyı da okumak rahattır.'
           ]
         },
         {
@@ -586,7 +586,7 @@ export default {
         {
           title: 'Tüm aygıtlarınızda aynı liste',
           body: [
-            "iPhone Duo'da eklediğiniz her şey, kendi iCloud hesabınız üzerinden iPad'inizde ve Mac'inizde de yer alır."
+            'iPhone Duo’da eklediğiniz her şey, kendi iCloud hesabınız üzerinden iPad’inizde ve Mac’inizde de yer alır.'
           ]
         }
       ],
@@ -603,39 +603,39 @@ export default {
         },
         {
           q: 'Verilerim iPhone Duo ile diğer aygıtlarım arasında eşzamanlanır mı?',
-          a: 'Evet, kendi gizli iCloud hesabınız üzerinden; oluşturulacak hesap yok.'
+          a: 'Evet, kendi iCloud hesabınız üzerinden; hesap oluşturmanız gerekmez.'
         },
         {
-          q: "iPhone Duo'da ücretsiz mi?",
-          a: 'Evet. Diğer tüm iPhone, iPad ve Mac modellerindekiyle aynı ücretsiz indirmedir.'
+          q: 'iPhone Duo’da ücretsiz mi?',
+          a: 'Evet. Diğer iPhone, iPad ve Mac’lerde olduğu gibi ücretsiz indirilir.'
         }
       ]
     },
     'mac-ipad': {
       metaTitle: 'Mac, iPad ve iPhone için Abonelik Takibi | Recurred',
       metaDescription:
-        'Yerel bir Mac uygulaması; iPad, iPhone ve iPhone Duo ile kendi iCloud hesabınız üzerinden eşzamanlı. Tek ücretsiz indirme, hesap yok, banka bağlantısı yok.',
+        'Gerçek bir Mac uygulaması; iPad, iPhone ve iPhone Duo ile kendi iCloud hesabınız üzerinden eşzamanlı. Tek ücretsiz indirme, hesap ve banka bağlantısı yok.',
       name: 'Mac ve iPad',
-      h1: "Mac, iPad ve iPhone'unuz için tek abonelik takip uygulaması",
+      h1: 'Mac, iPad ve iPhone’unuz için tek abonelik takip uygulaması',
       intro:
-        "Recurred her aygıtta yerel bir uygulamadır; ekrana sığsın diye büyütülmüş bir telefon uygulaması değildir. iPhone'unuza eklediğiniz abonelik, kendi iCloud hesabınız üzerinden Mac'inizde ve iPad'inizde de hazırdır.",
-      card: "Mac, iPad, iPhone ve iPhone Duo'da yerel uygulama, iCloud ile eşzamanlı.",
+        'Recurred her aygıtta o aygıt için yazılmış bir uygulamadır, ekrana göre büyütülmüş bir telefon uygulaması değil. iPhone’unuza eklediğiniz abonelik, kendi iCloud hesabınız üzerinden Mac’inizde ve iPad’inizde de hazırdır.',
+      card: 'Mac, iPad, iPhone ve iPhone Duo’ya özel uygulama, iCloud ile eşzamanlı.',
       alts: [
-        'Yerel Mac uygulaması olarak Recurred: ay, yaklaşan ödemeler ve tüm abonelikler',
-        "iPad'de Recurred: pano ve abonelikler yan yana",
-        "Açık bir iPhone Duo'da iki sütunlu Recurred"
+        'Mac uygulaması olarak Recurred: ay özeti, yaklaşan ödemeler ve tüm abonelikler',
+        'iPad’de Recurred: pano ve abonelikler yan yana',
+        'Açık bir iPhone Duo’da iki sütunlu Recurred'
       ],
       steps: [
         {
           title: 'Bir kez indirin',
-          text: "Tek App Store sayfası iPhone, iPad ve Mac'i ücretsiz olarak kapsar."
+          text: 'App Store’dan bir kez ücretsiz indirmeniz iPhone, iPad ve Mac için yeterli.'
         },
         {
-          title: "iCloud Eşzamanlama'yı açın",
-          text: 'Her aygıtta, aynı Apple Hesabı ile oturum açmış olarak. Recurred hesabı gerekmez.'
+          title: 'iCloud Eşzamanlama’yı açın',
+          text: 'Her aygıtta aynı Apple Hesabı ile oturum açmış olmanız yeterli; Recurred hesabı gerekmez.'
         },
         {
-          title: 'Hangisi yakınsa onu kullanın',
+          title: 'Hangisi elinizin altındaysa onu kullanın',
           text: 'Bir aygıtta yaptığınız değişiklikler diğerlerinde de görünür.'
         }
       ],
@@ -643,23 +643,23 @@ export default {
         {
           title: 'Gerçek bir Mac uygulaması',
           body: [
-            'macOS 15 veya daha yenisinde Recurred, yeniden boyutlandırabileceğiniz bir pencerede yerel Mac uygulaması olarak çalışır; toplamlarınız, takviminiz ve listeniz ekrana yayılır. Masaüstü araç takımları da birlikte gelir.'
+            'macOS 15 veya üzerinde Recurred, boyutunu değiştirebileceğiniz bir pencerede gerçek bir Mac uygulaması olarak çalışır; toplamlarınız, takviminiz ve listeniz ekrana yayılır. Masaüstü araç takımları da birlikte gelir.'
           ]
         },
         {
-          title: "iPad'de daha fazlasına yer var",
+          title: 'iPad’de daha fazlasına yer var',
           body: [
-            "iPad'de pano, yaklaşan ödemeler ve abonelikler yan yana durur; bir aboneliğin ayrıntıları listenin yanında açılır."
+            'iPad’de pano, yaklaşan ödemeler ve abonelikler yan yana durur; bir aboneliğin ayrıntıları listenin yanında açılır.'
           ],
           bullets: [
-            'iPadOS 18 veya daha yenisi',
+            'iPadOS 18 veya üzeri',
             'iCloud ile aynı liste ve ayarlar'
           ]
         },
         {
-          title: "Ve iPhone Duo'da",
+          title: 'iPhone Duo’da da',
           body: [
-            "Katlı ya da açık, iPhone Duo'ya özel düzenler var; iki sütun katlama yerinde ayrılır."
+            'Katlıyken de açıkken de iPhone Duo’ya özel düzenler var; iki sütun katlama yerinde ayrılır.'
           ]
         }
       ],
@@ -668,19 +668,19 @@ export default {
       faq: [
         {
           q: 'Gerçek bir Mac uygulaması var mı?',
-          a: "Evet. Recurred, macOS 15 veya daha yenisi için yerel bir Mac uygulamasıdır; Mac'te çalışan bir iPad uygulaması değildir."
+          a: 'Evet. Recurred, macOS 15 veya üzeri için geliştirilmiş gerçek bir Mac uygulamasıdır; Mac’te çalışan bir iPad uygulaması değildir.'
         },
         {
           q: 'iCloud eşzamanlama iPhone, iPad ve Mac arasında çalışıyor mu?',
-          a: 'Evet. Her aygıtta aynı Apple Hesabı ile eşzamanlamayı açın; listeniz gizli iCloud hesabınız üzerinden eşzamanlı kalır.'
+          a: 'Evet. Her aygıtta aynı Apple Hesabı ile eşzamanlamayı açın; listeniz kendi iCloud hesabınız üzerinden eşzamanlı kalır.'
         },
         {
           q: 'Her aygıt için yeniden satın almam gerekir mi?',
-          a: "Hayır. iPhone, iPad ve Mac için App Store'dan tek bir ücretsiz indirmedir."
+          a: 'Hayır. iPhone, iPad ve Mac için App Store’dan tek bir ücretsiz indirme yeterli.'
         },
         {
           q: 'Android ya da Windows sürümü var mı?',
-          a: 'Hayır. Recurred, her birinde tamamen yerel olsun diye yalnızca Apple aygıtları için geliştirildi.'
+          a: 'Hayır. Recurred yalnızca Apple aygıtları için, her birine özel olarak geliştirildi.'
         }
       ]
     }

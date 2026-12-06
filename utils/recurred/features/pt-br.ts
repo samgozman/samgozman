@@ -2,28 +2,28 @@ import type { FeaturesCopy } from './types'
 
 export default {
   hub: {
-    metaTitle: 'Recursos do Recurred: controle de assinaturas e contas',
+    metaTitle: 'Controle de assinaturas e contas no iPhone | Recurred',
     metaDescription:
-      'Calendário de pagamentos, aviso de teste grátis, contas atrasadas, várias moedas, widgets e Optimizer. iPhone, iPad, Mac e iPhone Duo. Sem login do banco.',
-    h1: 'Tudo o que o Recurred faz, um recurso de cada vez',
+      'Calendário de pagamentos, lembrete de teste grátis, contas em atraso, várias moedas, widgets e Optimizer. iPhone, iPad, Mac e iPhone Duo. Sem acesso ao banco.',
+    h1: 'Tudo o que o Recurred faz, recurso por recurso',
     intro:
-      'O Recurred reúne suas assinaturas e contas em uma lista privada, avisa antes de o dinheiro sair e mostra o que vale a pena cancelar. Escolha um recurso para ver como funciona.',
+      'O Recurred reúne suas assinaturas e contas numa lista só sua, avisa antes de o dinheiro sair e mostra o que vale a pena cancelar. Escolha um recurso para ver como ele funciona.',
     faq: [
       {
         q: 'O Recurred é grátis?',
-        a: 'Sim. O download do Recurred é grátis, sem anúncios, e nenhuma assinatura é necessária para controlar suas assinaturas.'
+        a: 'Sim. O download é grátis, o app não tem anúncios e você não precisa assinar nada para controlar suas assinaturas.'
       },
       {
-        q: 'O Recurred pede o login do meu banco?',
-        a: 'Não. Você mesmo adiciona o que paga, em uma frase, a partir de uma lista de serviços populares ou de um arquivo CSV. Não há conexão com o banco nem cadastro.'
+        q: 'O Recurred pede a senha do banco?',
+        a: 'Não. Você mesmo adiciona o que paga: com uma frase, escolhendo numa lista de serviços populares ou a partir de um arquivo CSV. Não há conexão com o banco nem cadastro.'
       },
       {
-        q: 'Em quais aparelhos ele funciona?',
-        a: 'iPhone com iOS 18 ou posterior, iPhone Duo fechado ou aberto, iPad com iPadOS 18 ou posterior e Mac com macOS 15 ou posterior. Um só download vale para todos, em sincronia pelo seu iCloud.'
+        q: 'Em quais aparelhos o Recurred funciona?',
+        a: 'iPhone com iOS 18 ou posterior, iPhone Duo fechado ou aberto, iPad com iPadOS 18 ou posterior e Mac com macOS 15 ou posterior. Um só download vale para todos, sincronizados pelo seu iCloud.'
       },
       {
         q: 'Em quais idiomas o Recurred está disponível?',
-        a: 'O Recurred está traduzido para 24 idiomas e funciona com 160 moedas.'
+        a: 'O Recurred está em 24 idiomas e funciona com 160 moedas.'
       }
     ]
   },
@@ -31,7 +31,7 @@ export default {
     features: 'Recursos',
     howItWorks: 'Como funciona',
     limitsTitle: 'O que o Recurred não faz',
-    faqTitle: 'Perguntas e respostas.',
+    faqTitle: 'Dúvidas frequentes.',
     related: 'Recursos relacionados',
     allFeatures: 'Ver todos os recursos',
     learnMore: 'Saiba mais',
@@ -39,73 +39,73 @@ export default {
   },
   pages: {
     'free-trial-reminders': {
-      metaTitle: 'App de lembrete de teste grátis para iPhone | Recurred',
+      metaTitle: 'App para lembrar de cancelar teste grátis | Recurred',
       metaDescription:
-        'Receba um aviso antes de o teste grátis virar plano pago e veja a primeira cobrança no calendário. Sem cadastro, sem login do banco. Grátis na App Store.',
+        'Receba um aviso antes que o teste grátis vire plano pago e veja a primeira cobrança no calendário. Sem cadastro e sem acesso ao banco. Grátis na App Store.',
       name: 'Lembrete de teste grátis',
       h1: 'Lembrete de teste grátis antes da primeira cobrança',
       intro:
-        'Adicione um teste grátis com a data em que ele acaba, e o Recurred avisa antes que vire plano pago. Você decide a tempo se fica com ele, e a primeira cobrança já aparece no calendário de qualquer forma.',
-      card: 'Um lembrete antes de um teste virar cobrança, com a antecedência que você precisar.',
+        'Adicione o teste grátis com a data de término e o Recurred avisa antes de ele virar plano pago. Dá tempo de decidir se vale a pena continuar, e a primeira cobrança já fica no calendário de qualquer jeito.',
+      card: 'Um aviso antes que o teste vire cobrança, com a antecedência que você quiser.',
       alts: [
-        'Adicionando uma assinatura no Recurred, com serviços populares para escolher',
+        'Tela de adicionar assinatura do Recurred, com serviços populares para escolher',
         'Calendário de pagamentos mostrando em que dia cada assinatura é cobrada',
-        'Widget “A seguir” listando as próximas cobranças com seus preços'
+        'Widget “A seguir” com as próximas cobranças e seus preços'
       ],
       steps: [
         {
           title: 'Adicione o teste',
-          text: 'Escolha o serviço, ou digite o nome, e informe o dia em que o teste acaba e quanto vai custar depois.'
+          text: 'Escolha o serviço ou digite o nome, e informe quando o teste acaba e quanto vai custar depois.'
         },
         {
-          title: 'Escolha quando ser avisado',
+          title: 'Escolha quando receber o aviso',
           text: 'Ative o lembrete: no próprio dia ou 1, 2, 3, 7, 14, 30 ou 90 dias antes.'
         },
         {
           title: 'Decida a tempo',
-          text: 'Cancele no serviço antes da cobrança, ou fique com ele e deixe o Recurred acompanhá-lo como plano pago a partir daí.'
+          text: 'Cancele no próprio serviço antes da cobrança ou fique com a assinatura, que o Recurred passa a tratar como plano pago.'
         }
       ],
       sections: [
         {
-          title: 'Por que um app de lembretes é melhor que um alarme na agenda',
+          title: 'Por que um alarme na agenda não basta',
           body: [
-            'Um alerta no Calendário ou no app Lembretes só existe se você lembrar de criá-lo, e ele não sabe nada sobre o preço. Testes iniciados em um site, na academia ou em outra loja nem aparecem nos Ajustes do iPhone.',
-            'No Recurred, o teste fica ao lado de tudo o que você paga, com a data de término, o preço que vem depois e um lembrete no horário que você escolher.'
+            'Um alerta no Calendário ou no app Lembretes só existe se você lembrar de criar, e ele não sabe nada do preço. Testes que você começou num site, na academia ou em outra loja nem aparecem nos Ajustes do iPhone.',
+            'No Recurred, o teste fica junto com tudo o que você paga, com a data de término, o preço depois do teste e um lembrete no horário que você escolher.'
           ],
           bullets: [
-            'Mostra cada teste como “Teste acaba amanhã” ou “em 3 dias” para ele se destacar',
-            'Mostra no calendário de pagamentos a primeira cobrança depois do teste',
+            'Cada teste aparece como “Teste acaba amanhã” ou “em 3 dias”, bem à vista',
+            'A primeira cobrança depois do teste aparece no calendário de pagamentos',
             'Funciona com testes da App Store e de qualquer outro serviço'
           ]
         },
         {
           title: 'A primeira cobrança, já no calendário',
           body: [
-            'Um teste que vira plano pago começa a cobrar no dia em que acaba. Essa cobrança aparece no calendário de pagamentos e no total do mês, então você a vê chegar com antecedência.'
+            'Quando o teste vira plano pago, a cobrança começa no dia em que ele acaba. Essa primeira cobrança já aparece no calendário de pagamentos e no total do mês, bem antes de chegar.'
           ]
         },
         {
           title: 'Na Tela de Início também',
           body: [
-            'O widget “A seguir” mostra, sem abrir o app, as cobranças que estão para cair, inclusive a primeira depois de um teste.'
+            'Sem abrir o app, o widget “A seguir” mostra as cobranças que estão para cair, inclusive a primeira depois do teste.'
           ]
         }
       ],
       limits:
-        'O Recurred não encontra seus testes nem os cancela por você. Ele não tem acesso às suas contas, então você adiciona cada teste e cancela no próprio serviço.',
+        'O Recurred não encontra seus testes sozinho nem cancela nada por você. Ele não tem acesso ao seu banco nem aos serviços que você assina, então você mesmo adiciona cada teste e cancela onde assinou.',
       faq: [
         {
-          q: 'Com quanta antecedência devo cancelar um teste grátis?',
-          a: 'A maioria das assinaturas da App Store renova se você não cancelar pelo menos 24 horas antes do fim do teste, e outros serviços têm regras próprias. Um lembrete 1 a 3 dias antes da data de término dá margem nos dois casos.'
+          q: 'Quanto tempo antes devo cancelar o teste grátis?',
+          a: 'A maioria das assinaturas da App Store renova se você não cancelar pelo menos 24 horas antes do fim do teste, e outros serviços têm regras próprias. Um lembrete de 1 a 3 dias antes do fim dá folga nos dois casos.'
         },
         {
-          q: 'Onde vejo quando terminam meus testes da App Store?',
-          a: 'No iPhone, abra Ajustes, toque no seu nome e depois em Assinaturas. O Recurred é onde você os reúne com os testes de sites e de outras lojas.'
+          q: 'Como ver quando acaba o teste grátis da App Store?',
+          a: 'No iPhone, abra Ajustes, toque no seu nome e depois em Assinaturas. No Recurred, você junta esses testes com os de sites e de outras lojas.'
         },
         {
-          q: 'O Recurred me avisa automaticamente?',
-          a: 'Sim, depois que você ativa o lembrete de uma assinatura. Você escolhe quantos dias antes e, nos Ajustes, um só horário para todos os lembretes.'
+          q: 'O Recurred avisa automaticamente?',
+          a: 'Sim, depois que você ativa o lembrete da assinatura. Você escolhe quantos dias antes e, nos Ajustes, um só horário para todos os lembretes.'
         },
         {
           q: 'O que acontece no Recurred quando o teste acaba?',
@@ -116,99 +116,99 @@ export default {
     'payment-calendar': {
       metaTitle: 'Calendário de pagamentos para iPhone e Mac | Recurred',
       metaDescription:
-        'Cada renovação e conta em um calendário, com o total do mês na sua moeda. Veja os próximos meses, use widgets e sincronize pelo iCloud. Sem login do banco.',
+        'Renovações e contas num só calendário, com o total do mês na sua moeda. Veja os próximos meses, use widgets e sincronize pelo iCloud. Sem acesso ao banco.',
       name: 'Calendário de pagamentos',
-      h1: 'Um calendário de pagamentos para cada assinatura e conta',
+      h1: 'Um calendário com todas as suas assinaturas e contas',
       intro:
-        'O Recurred coloca cada cobrança no dia em que ela cai, com o total do mês, o que ainda vem e o que está em atraso, convertido para a sua moeda. Deslize para a frente e veja quais meses vão pesar.',
-      card: 'Cada cobrança no seu dia, com o total do mês e os meses seguintes.',
+        'O Recurred coloca cada cobrança no dia em que ela cai, com o total do mês, o que ainda vai cair e o que está em atraso, tudo convertido para a sua moeda. Deslize para os próximos meses e veja quais vão pesar no bolso.',
+      card: 'Cada cobrança no dia certo, com o total do mês e os meses seguintes.',
       alts: [
         'Calendário de pagamentos com o ícone de cada assinatura no dia da cobrança',
         'Widget “Este mês” mostrando quanto do mês já foi pago',
-        'Recurred no Mac com o mês e todas as assinaturas em uma só janela'
+        'Recurred no Mac com o mês e todas as assinaturas numa só janela'
       ],
       steps: [
         {
           title: 'Adicione o que você paga',
-          text: 'Assinaturas, aluguel, contas de consumo, seguro: cada um com preço, ciclo de cobrança e próxima data.'
+          text: 'Assinaturas, aluguel, contas da casa, seguro: cada item com preço, ciclo de cobrança e próxima data.'
         },
         {
           title: 'Abra o calendário',
-          text: 'Cada dia mostra os ícones do que é cobrado nele, e o topo mostra o total do mês, o que ainda vem e o que está em atraso.'
+          text: 'Cada dia mostra os ícones do que cai nele, e no topo aparecem o total do mês, o que ainda vai cair e o que está em atraso.'
         },
         {
-          title: 'Olhe adiante',
-          text: 'Deslize até qualquer mês nos próximos dois anos para ver quando planos anuais e contas se acumulam.'
+          title: 'Veja os próximos meses',
+          text: 'Deslize até dois anos para a frente e veja quando planos anuais e contas se acumulam.'
         }
       ],
       sections: [
         {
-          title: 'Veja os meses caros chegando',
+          title: 'Saiba antes quais meses saem mais caros',
           body: [
             'É fácil esquecer os planos anuais até três deles caírem na mesma semana. No calendário, eles ficam nos dias certos, com meses de antecedência, ao lado de cada cobrança mensal.'
           ],
           bullets: [
             'Ciclos de cobrança mensais, anuais, semanais e personalizados',
-            'Contas que você paga na mão, com as em atraso destacadas',
+            'Contas de pagamento manual, com as atrasadas em destaque',
             'Valores na moeda de cada assinatura, totais na sua'
           ]
         },
         {
-          title: 'O mês num relance, sem abrir o app',
+          title: 'O mês de relance, sem abrir o app',
           body: [
-            'O widget “Este mês” acompanha quanto já saiu neste mês e quanto o próximo mês deve custar.'
+            'O widget “Este mês” mostra quanto já saiu neste mês e quanto o próximo deve custar.'
           ]
         },
         {
           title: 'O mesmo calendário em todos os aparelhos',
           body: [
-            'No iPad e no Mac, o calendário tem espaço para ficar ao lado da sua lista e dos totais. Tudo fica em sincronia pelo seu próprio iCloud.'
+            'No iPad e no Mac, o calendário tem espaço para ficar ao lado da sua lista e dos totais. Tudo fica sincronizado pelo seu próprio iCloud.'
           ]
         }
       ],
       limits:
-        'O Recurred não lê seus extratos do banco ou do cartão. O calendário mostra o que você adiciona, então ele é tão completo quanto a sua lista.',
+        'O Recurred não lê seus extratos do banco ou do cartão. O calendário mostra só o que você adiciona, então ele só fica completo se a sua lista estiver.',
       faq: [
         {
-          q: 'Dá para ver todas as renovações das assinaturas em um só calendário?',
-          a: 'Sim. Cada assinatura e conta aparece no dia da cobrança, e o topo do mês soma o total, o que ainda vem e o que está em atraso.'
+          q: 'Dá para ver todas as renovações das assinaturas num só calendário?',
+          a: 'Sim. Cada assinatura e conta aparece no dia da cobrança, e o topo do mês mostra o total, o que ainda vai cair e o que está em atraso.'
         },
         {
-          q: 'O calendário inclui contas como o aluguel?',
-          a: 'Sim. Marque uma conta como pagamento manual e ela aparece no calendário como qualquer assinatura, e aparece em atraso quando o dia passa sem pagamento.'
+          q: 'O calendário mostra contas como o aluguel?',
+          a: 'Sim. Marque a conta como pagamento manual: ela aparece no calendário como qualquer assinatura e fica marcada em atraso se o dia passar sem pagamento.'
         },
         {
           q: 'Até onde dá para ver no calendário?',
           a: 'Até dois anos para trás ou para a frente, um mês de cada vez.'
         },
         {
-          q: 'Ele sincroniza entre iPhone e Mac?',
-          a: 'Sim, pelo seu próprio iCloud privado. Não é preciso criar cadastro.'
+          q: 'Sincroniza entre iPhone e Mac?',
+          a: 'Sim, pelo seu próprio iCloud privado, sem precisar criar cadastro.'
         }
       ]
     },
     'bill-reminders': {
       metaTitle: 'App para lembrar de pagar contas no iPhone | Recurred',
       metaDescription:
-        'Controle aluguel, luz e outras contas junto com as assinaturas. Receba lembretes, veja o que está em atraso e registre o valor pago. Sem login do banco.',
+        'Controle aluguel, luz e outras contas junto com as assinaturas. Receba lembretes, veja o que está em atraso e registre o valor real. Sem acesso ao banco.',
       name: 'Lembrete de contas',
       h1: 'Lembrete de contas que sabe quando você não pagou',
       intro:
-        'Nem toda conta cai no débito automático. Marque aluguel, luz ou uma fatura como pagamento manual, e o Recurred avisa antes do vencimento, mostra quando o dia passa sem pagamento e registra quanto você realmente pagou.',
-      card: 'Aluguel e contas de consumo ao lado das assinaturas, com as contas em atraso destacadas.',
+        'Nem toda conta cai no débito automático. Marque aluguel, luz ou um boleto como pagamento manual e o Recurred avisa antes do vencimento, mostra quando o dia passa sem pagamento e registra quanto você pagou de verdade.',
+      card: 'Aluguel e contas da casa junto com as assinaturas, com as atrasadas em destaque.',
       alts: [
         'Contas em atraso no Recurred esperando ser marcadas como pagas',
-        'Tela inicial do Recurred com as próximas cobranças e todas as assinaturas',
-        'Widget “A seguir” listando as próximas cobranças com seus preços'
+        'Tela principal do Recurred com as próximas cobranças e todas as assinaturas',
+        'Widget “A seguir” com as próximas cobranças e seus preços'
       ],
       steps: [
         {
           title: 'Adicione a conta',
-          text: 'Escolha Aluguel, Luz, Água ou outra conta, ou digite a sua, com o valor habitual e o dia do vencimento.'
+          text: 'Escolha Aluguel, Luz, Água ou outra conta, ou digite a sua, com o valor de sempre e o dia do vencimento.'
         },
         {
           title: 'Marque como pagamento manual',
-          text: 'A partir daí, o Recurred espera que você confirme cada pagamento em vez de supor que ele foi feito.'
+          text: 'Assim, o Recurred espera você confirmar cada pagamento, em vez de dar a conta como paga.'
         },
         {
           title: 'Confirme quanto pagou',
@@ -217,72 +217,72 @@ export default {
       ],
       sections: [
         {
-          title: 'Em atraso é um fato, não um palpite',
+          title: 'Conta em atraso fica à vista',
           body: [
-            'Uma conta esquecida não some em silêncio. Cada cobrança sem pagamento fica na lista de atrasadas até você marcá-la como paga, e o Recurred manda um lembrete no dia seguinte ao vencimento.'
+            'Uma conta esquecida não some do mapa. Cada cobrança não paga fica na lista de cobranças em atraso até você marcar como paga, e o Recurred manda um lembrete no dia seguinte ao vencimento.'
           ]
         },
         {
           title: 'Contas que mudam todo mês',
           body: [
-            'Luz e água quase nunca custam o mesmo duas vezes. Registre o valor real quando pagar, e seus totais e seu histórico acompanham o que você gastou de fato, não uma estimativa.'
+            'A conta de luz e a de água quase nunca vêm iguais. Registre o valor real quando pagar, e seus totais e o histórico passam a mostrar o que você gastou de verdade, não uma estimativa.'
           ],
           bullets: [
             'Uma só lista para assinaturas e contas',
             'Um lembrete antes do vencimento de cada conta, com a antecedência que quiser',
-            'Cada valor convertido em um só total na sua moeda'
+            'Tudo somado num só total, na sua moeda'
           ]
         },
         {
-          title: 'O que vence, na sua Tela de Início',
+          title: 'O que está para vencer, na Tela de Início',
           body: [
-            'O widget “A seguir” mostra as próximas cobranças e seus valores, contas incluídas, sem abrir o app.'
+            'O widget “A seguir” mostra as próximas cobranças e seus valores, contas incluídas, sem você abrir o app.'
           ]
         }
       ],
       limits:
-        'O Recurred não paga contas nem se conecta ao seu banco ou às contas das concessionárias. Ele avisa e guarda o registro; você paga a conta onde sempre pagou.',
+        'O Recurred não paga contas nem se conecta ao seu banco ou às empresas de luz e água. Ele avisa e guarda o histórico; você continua pagando onde sempre pagou.',
       faq: [
         {
           q: 'Dá para controlar contas que mudam todo mês, como a de luz?',
-          a: 'Sim. Ao marcar a conta como paga, informe quanto ela custou de fato. O Recurred salva esse valor naquele mês e mantém seus totais certos.'
+          a: 'Sim. Ao marcar a conta como paga, informe quanto ela custou de fato. O Recurred guarda esse valor no mês certo e seus totais continuam corretos.'
         },
         {
           q: 'O que acontece se eu esquecer de pagar uma conta?',
-          a: 'Ela fica na lista de atrasadas até você marcá-la como paga, e o Recurred avisa você no dia seguinte ao vencimento.'
+          a: 'Ela fica na lista de cobranças em atraso até você marcar como paga, e o Recurred avisa você no dia seguinte ao vencimento.'
         },
         {
           q: 'Preciso conectar meu banco para controlar as contas?',
-          a: 'Não. O Recurred nunca se conecta ao seu banco. Você adiciona cada conta uma vez e confirma os pagamentos você mesmo.'
+          a: 'Não. O Recurred nunca se conecta ao seu banco. Você mesmo adiciona cada conta, uma vez, e confirma os pagamentos.'
         },
         {
-          q: 'Ele pode me lembrar do aluguel?',
-          a: 'Sim. Adicione Aluguel com o dia do vencimento, ative o lembrete e escolha com quantos dias de antecedência quer recebê-lo.'
+          q: 'Dá para receber lembrete do aluguel?',
+          a: 'Sim. Adicione Aluguel com o dia do vencimento, ative o lembrete e escolha com quantos dias de antecedência quer ser avisado.'
         }
       ]
     },
     'no-bank-login': {
-      metaTitle: 'Controle de assinaturas sem login do banco | Recurred',
+      metaTitle: 'Controle de assinaturas sem conectar o banco | Recurred',
       metaDescription:
         'Controle suas assinaturas sem conectar o banco e sem cadastro. Seus dados ficam no aparelho e no seu iCloud. Adicione com uma frase, um toque ou um CSV.',
-      name: 'Sem login do banco',
-      h1: 'Um app de controle de assinaturas que nunca pede seu banco',
+      name: 'Sem acesso ao banco',
+      h1: 'Controle suas assinaturas sem dar a senha do banco',
       intro:
-        'O Recurred não se conecta ao banco e não tem cadastro. Suas assinaturas ficam no seu aparelho e no seu próprio iCloud, e nunca são enviadas para nós. Mesmo assim, adicioná-las leva minutos, não uma noite inteira.',
-      card: 'Sem conexão com o banco, sem cadastro, e sua lista nunca sai dos seus aparelhos e do seu iCloud.',
+        'O Recurred não se conecta ao banco e não tem cadastro. Suas assinaturas ficam no seu aparelho e no seu próprio iCloud, e nunca são enviadas para nós. E mesmo assim você adiciona tudo em minutos, não numa noite inteira.',
+      card: 'Sem banco conectado e sem cadastro: sua lista não sai dos seus aparelhos e do seu iCloud.',
       alts: [
         'Assinaturas que o Recurred preencheu a partir de uma frase que as descreve',
-        'Adicionando uma assinatura no Recurred, com serviços populares para escolher',
+        'Tela de adicionar assinatura do Recurred, com serviços populares para escolher',
         'Recurred no iPad com o painel e as assinaturas lado a lado'
       ],
       steps: [
         {
           title: 'Descreva o que você paga',
-          text: 'Escreva ou dite com suas palavras, como “Netflix 44,90 por mês, academia 120 todo dia 1”. A Apple Intelligence preenche os detalhes no seu aparelho.'
+          text: 'Escreva ou dite do seu jeito, como “Netflix 15,49 por mês, academia 40 todo dia 1”. A Apple Intelligence preenche os detalhes no seu aparelho.'
         },
         {
           title: 'Ou escolha e importe',
-          text: 'Escolha entre mais de 1.000 serviços já incluídos, busque qualquer empresa para usar o logo de verdade ou importe um arquivo CSV.'
+          text: 'Escolha entre mais de 1.000 serviços que já vêm no app, busque qualquer empresa para usar o logo oficial ou importe um arquivo CSV.'
         },
         {
           title: 'Sincronize com privacidade',
@@ -293,18 +293,18 @@ export default {
         {
           title: 'O preço de conectar o banco',
           body: [
-            'Os apps conectados ao banco encontram assinaturas lendo suas transações, o que significa dar a terceiros acesso às suas contas. O Recurred segue o caminho oposto: você informa uma vez o que paga, e nada financeiro sai das suas mãos.',
-            'A troca é honesta: o Recurred não consegue descobrir uma assinatura que você esqueceu. Uma olhada rápida em Ajustes, no seu nome e depois em Assinaturas no iPhone, e no extrato do mês passado, resolve a maioria dos casos.'
+            'Apps que se conectam ao banco encontram assinaturas lendo suas transações, ou seja, você dá a uma empresa de fora acesso às suas contas bancárias. O Recurred faz o contrário: você conta uma vez o que paga, e nenhum dado financeiro sai das suas mãos.',
+            'Tem um porém: o Recurred não tem como descobrir uma assinatura que você esqueceu. Uma olhada rápida em Ajustes > seu nome > Assinaturas no iPhone e no extrato do mês passado resolve a maioria dos casos.'
           ]
         },
         {
           title: 'Onde ficam seus dados',
           body: [
-            'Tudo o que você adiciona fica guardado no seu aparelho. Com a Sincronia do iCloud ativada, os dados passam pelo seu próprio iCloud privado entre iPhone, iPad e Mac. Não existe conta do Recurred nem servidor do Recurred guardando a sua lista.'
+            'Tudo o que você adiciona fica guardado no seu aparelho. Com a Sincronia do iCloud ativada, iPhone, iPad e Mac trocam os dados pelo seu próprio iCloud privado. Não existe conta no Recurred nem servidor do Recurred guardando a sua lista.'
           ],
           bullets: [
-            'Sem anúncios e sem rastreio',
-            'Dados de uso anônimos só se você quiser',
+            'Sem anúncios e sem rastreamento',
+            'Dados de uso anônimos só se você permitir',
             'Buscar um logo na internet envia só o nome que você digita, e dá para desativar essa busca'
           ]
         },
@@ -319,32 +319,32 @@ export default {
         'Sem acesso ao banco, o Recurred não detecta assinaturas sozinho nem percebe uma cobrança que você não adicionou. Quem cuida da lista é você.',
       faq: [
         {
-          q: 'Existe app de controle de assinaturas que não precisa de acesso ao banco?',
+          q: 'Existe app para controlar assinaturas sem conectar o banco?',
           a: 'Sim. O Recurred funciona só com o que você mesmo adiciona, sem conexão com o banco e sem cadastro.'
         },
         {
           q: 'O Recurred encontra minhas assinaturas sozinho?',
-          a: 'Não. Sem acesso ao banco, ele não consegue. Descrever as assinaturas em uma frase, escolher na lista já incluída ou importar um CSV deixa tudo rápido.'
+          a: 'Não, sem acesso ao banco não tem como. Mas dá para adicionar tudo rápido: descrevendo as assinaturas numa frase, escolhendo na lista do app ou importando um CSV.'
         },
         {
-          q: 'Onde ficam meus dados, e preciso de cadastro para sincronizar?',
-          a: 'No seu aparelho e no seu próprio iCloud privado, se você ativar a sincronia. Não é preciso cadastro, e suas assinaturas nunca são enviadas para nós.'
+          q: 'Onde ficam meus dados? Preciso de cadastro para sincronizar?',
+          a: 'No seu aparelho e, se você ativar a sincronia, no seu próprio iCloud privado. Não precisa de cadastro, e suas assinaturas nunca são enviadas para nós.'
         },
         {
           q: 'Posso importar minhas assinaturas de uma planilha?',
-          a: 'Sim. Importe um CSV com colunas de nome, preço, moeda, ciclo de cobrança, data de início e categoria. O Recurred também oferece um prompt pronto para transformar qualquer lista nesse arquivo com uma ferramenta de IA.'
+          a: 'Sim. Importe um CSV com colunas de nome, preço, moeda, ciclo de cobrança, data de início e categoria. O Recurred também dá um prompt pronto para você transformar qualquer lista nesse arquivo usando uma ferramenta de IA.'
         }
       ]
     },
     optimizer: {
-      metaTitle: 'Quais assinaturas cancelar: o Optimizer do Recurred',
+      metaTitle: 'Descubra quais assinaturas cancelar: Optimizer do Recurred',
       metaDescription:
-        'Registre por uma semana ou alguns meses com que frequência usa cada assinatura. O Optimizer mostra o que cancelar e quanto você economiza por ano.',
+        'Registre o uso de cada assinatura por uma semana ou alguns meses. O Optimizer mostra o que cancelar e quanto você economiza por ano. Sem acesso ao banco.',
       name: 'O Optimizer',
       h1: 'Descubra quais assinaturas cancelar e quanto você economiza',
       intro:
-        'Todo mundo diz para cancelar o que você não usa, mas ninguém diz como saber. Com o Optimizer, você registra o uso real por um período, e ele ordena suas assinaturas por uso e mostra a economia anual de cortar o resto.',
-      card: 'Registre o uso real por um tempo e veja o que cortar e quanto economiza por ano.',
+        'Todo mundo manda cancelar o que você não usa, mas ninguém explica como saber. No Optimizer, você marca o uso real por um período. Depois, ele ordena suas assinaturas pelo uso e mostra quanto você economiza por ano cortando o resto.',
+      card: 'Marque o uso real por um tempo e veja o que cortar e quanto economiza por ano.',
       alts: [
         'Resumo do Optimizer com a economia anual das assinaturas canceladas',
         'Barras de gastos mensais e o resumo anual no Recurred'
@@ -352,15 +352,15 @@ export default {
       steps: [
         {
           title: 'Escolha as assinaturas e um período',
-          text: 'Escolha o que analisar e acompanhe por 1 ou 2 semanas, 1, 3 ou 6 meses ou um ano.'
+          text: 'Defina o que analisar e por quanto tempo: 1 ou 2 semanas, 1, 3 ou 6 meses ou um ano.'
         },
         {
-          title: 'Registre os dias em que usa',
-          text: 'Toque em Hoje ou nos dias do calendário. Se quiser, há um lembrete diário ou semanal para registrar.'
+          title: 'Marque os dias em que usou',
+          text: 'Toque em Hoje ou nos dias do calendário. Se quiser, o app lembra você de marcar todo dia ou toda semana.'
         },
         {
           title: 'Veja o resultado',
-          text: 'Cada serviço é classificado pela frequência com que você o usou. Os pouco ou nunca usados são os que vale a pena cortar.'
+          text: 'Cada serviço é classificado por quanto você usou. Os que você quase nunca ou nunca usou são os candidatos a corte.'
         },
         {
           title: 'Corte e guarde o relatório',
@@ -371,27 +371,27 @@ export default {
         {
           title: 'Com base no que você fez, não no que você lembra',
           body: [
-            'Um mês depois, a maioria das pessoas acha que usa um serviço mais do que usa de fato. Registrar os dias conforme acontecem dá a você um histórico para decidir, e o Optimizer faz a classificação.'
+            'Passado um mês, a maioria das pessoas acha que usa um serviço mais do que realmente usa. Marcando os dias na hora, você tem um registro real para decidir, e o Optimizer faz a classificação.'
           ],
           bullets: [
-            'Uso alto, médio ou baixo, num relance',
+            'Uso alto, médio ou baixo, de relance',
             'Assinaturas que você nunca abriu aparecem primeiro',
-            'A economia mostrada por ano, na sua moeda'
+            'A economia por ano, na sua moeda'
           ]
         },
         {
-          title: 'Veja a diferença no seu total anual',
+          title: 'A diferença aparece no total do ano',
           body: [
-            'Quando você encerra uma assinatura, as barras mensais e os totais anuais na Análise caem junto, então a economia fica visível, não só prometida.'
+            'Quando você encerra uma assinatura, as barras mensais e os totais anuais na Análise caem junto, então a economia aparece de verdade, não fica só na promessa.'
           ]
         }
       ],
       limits:
-        'O Recurred não monitora o uso dos seus apps e não cancela nada por você. Você registra o uso e cancela em cada serviço.',
+        'O Recurred não monitora o uso dos seus apps e não cancela nada por você. Você mesmo marca o uso e cancela em cada serviço.',
       faq: [
         {
           q: 'Como saber quais assinaturas eu não estou usando?',
-          a: 'Acompanhe-as por um período no Optimizer e registre cada dia em que usá-las. No fim, ele mostra quais você quase não usou.'
+          a: 'Coloque as assinaturas no Optimizer por um período e marque cada dia em que usar. No fim, ele mostra quais você quase não usou.'
         },
         {
           q: 'O Recurred pode cancelar assinaturas por mim?',
@@ -403,22 +403,22 @@ export default {
         },
         {
           q: 'O Optimizer monitora o uso do celular automaticamente?',
-          a: 'Não. O Recurred nunca observa o que você faz em outros apps. Você toca nos dias em que usou cada serviço.'
+          a: 'Não. O Recurred nunca vê o que você faz em outros apps. É você quem marca os dias em que usou cada serviço.'
         }
       ]
     },
     'multi-currency': {
       metaTitle: 'Controle de assinaturas em várias moedas | Recurred',
       metaDescription:
-        'Cada assinatura na própria moeda, um só total na sua. 160 moedas, câmbio sempre atualizado, 24 idiomas. Sem login do banco, funciona em qualquer país.',
+        'Cada assinatura na própria moeda, um só total na sua. 160 moedas, câmbio em dia, 24 idiomas. Sem acesso ao banco, funciona em qualquer país.',
       name: 'Qualquer moeda',
       h1: 'Controle assinaturas em qualquer moeda e veja um só total',
       intro:
         'Paga um serviço em dólar, outro em euro e o aluguel em reais? O Recurred mantém cada assinatura na moeda em que você paga e soma tudo na sua.',
       card: 'Cada assinatura na própria moeda, todos os totais na sua.',
       alts: [
-        'Gastos mensais, o resumo anual e a divisão por moeda',
-        'Tela inicial do Recurred com as próximas cobranças e as assinaturas'
+        'Gastos mensais, o resumo anual e os gastos por moeda',
+        'Tela principal do Recurred com as próximas cobranças e as assinaturas'
       ],
       steps: [
         {
@@ -426,8 +426,8 @@ export default {
           text: 'O Recurred começa com a moeda do seu aparelho. Mude quando quiser nos Ajustes.'
         },
         {
-          title: 'Adicione cada assinatura na moeda em que você paga',
-          text: 'Escolha a moeda entre 160, para o preço bater exatamente com o seu extrato.'
+          title: 'Use a moeda em que você paga',
+          text: 'São 160 moedas para escolher, e o preço bate exatamente com o seu extrato.'
         },
         {
           title: 'Veja um só total',
@@ -436,25 +436,25 @@ export default {
       ],
       sections: [
         {
-          title: 'Câmbio sempre atualizado, mesmo offline',
+          title: 'Câmbio em dia, mesmo offline',
           body: [
-            'O Recurred busca novas taxas de câmbio em um serviço mantido por quem desenvolve o app sempre que as atuais completam um dia. Sem conexão, ele continua usando as últimas taxas que tinha e avisa se ficarem desatualizadas.'
+            'Quando as cotações passam de um dia, o Recurred busca novas num serviço mantido pelo próprio desenvolvedor do app. Sem internet, ele continua usando as últimas taxas que tinha e avisa se elas ficarem desatualizadas.'
           ],
           bullets: [
-            'Uma divisão do que você paga em cada moeda',
+            'Quanto você paga em cada moeda',
             'Funciona do mesmo jeito em qualquer país, sem precisar de banco',
-            'O próprio Recurred fala 24 idiomas'
+            'O app está em 24 idiomas'
           ]
         },
         {
-          title: 'Feito para quem vive entre países',
+          title: 'Para quem vive entre dois países',
           body: [
-            'Quem mora fora, estuda no exterior ou paga serviços em dois países tem um número honesto em vez de fazer a conversão de cabeça toda vez.'
+            'Quem mora fora, estuda no exterior ou paga serviços em dois países vê um total de verdade, sem precisar converter de cabeça toda vez.'
           ]
         }
       ],
       limits:
-        'O Recurred converte valores apenas para exibição e totais. Ele não movimenta dinheiro nem mostra as tarifas que seu banco cobra em pagamentos no exterior.',
+        'A conversão do Recurred serve só para mostrar valores e totais. Ele não movimenta dinheiro nem mostra as tarifas que seu banco cobra em pagamentos no exterior.',
       faq: [
         {
           q: 'O total é convertido para a minha moeda?',
@@ -462,14 +462,14 @@ export default {
         },
         {
           q: 'De onde vêm as taxas de câmbio?',
-          a: 'De um serviço de câmbio mantido por quem desenvolve o Recurred. Elas são atualizadas assim que completam um dia, e só as taxas são baixadas: nada sobre você é enviado.'
+          a: 'De um serviço de câmbio mantido pelo desenvolvedor do Recurred. As cotações são atualizadas quando passam de um dia, e o app só as busca, sem enviar nada sobre você.'
         },
         {
-          q: 'Quantas moedas são compatíveis?',
-          a: 'Cento e sessenta, do dólar americano e do euro à grívnia ucraniana e à rupia indiana.'
+          q: 'Quantas moedas o Recurred aceita?',
+          a: 'São 160, do dólar americano e do euro à grívnia ucraniana e à rupia indiana.'
         },
         {
-          q: 'Funciona fora dos Estados Unidos?',
+          q: 'Funciona no Brasil?',
           a: 'Sim. Ele não precisa de conexão com o banco, então funciona do mesmo jeito em qualquer país, em 24 idiomas.'
         }
       ]
@@ -481,12 +481,12 @@ export default {
       name: 'Widgets',
       h1: 'Widgets de assinaturas para a sua Tela de Início',
       intro:
-        'Os widgets do Recurred mostram o que está para ser cobrado e como o mês está indo, sem abrir o app. “A seguir” vem nos tamanhos pequeno e médio, e “Este mês” no médio.',
+        'Os widgets do Recurred mostram o que está para ser cobrado e como anda o mês, sem você abrir o app. “A seguir” vem nos tamanhos pequeno e médio, e “Este mês” no médio.',
       card: 'Suas próximas cobranças e os gastos do mês, direto na Tela de Início.',
       alts: [
-        'Widget “A seguir” listando as três próximas cobranças com seus preços',
-        'Widget “Este mês” acompanhando quanto já foi pago',
-        'Tela inicial do Recurred com as próximas cobranças e as assinaturas'
+        'Widget “A seguir” com as três próximas cobranças e seus preços',
+        'Widget “Este mês” mostrando quanto já foi pago',
+        'Tela principal do Recurred com as próximas cobranças e as assinaturas'
       ],
       steps: [
         {
@@ -498,21 +498,21 @@ export default {
           text: 'Escolha “A seguir” ou “Este mês” e deslize até o tamanho que quiser.'
         },
         {
-          title: 'Posicione',
+          title: 'Coloque no lugar',
           text: 'Toque em Adicionar Widget e arraste para onde quiser. Ele se atualiza sozinho.'
         }
       ],
       sections: [
         {
-          title: '“A seguir”: o que é cobrado primeiro',
+          title: '“A seguir”: o que vence primeiro',
           body: [
             'O widget pequeno reúne tudo o que vence no próximo dia de cobrança, com o valor. O médio lista os três próximos pagamentos com nomes e preços.'
           ]
         },
         {
-          title: '“Este mês”: como o mês está indo',
+          title: '“Este mês”: como anda o mês',
           body: [
-            '“Este mês” mostra quanto dos gastos do mês já saiu e quanto o próximo mês deve custar.'
+            '“Este mês” mostra quanto dos gastos do mês já saiu e quanto o próximo deve custar.'
           ],
           bullets: [
             'Tela de Início clara, escura ou tingida',
@@ -526,14 +526,14 @@ export default {
       faq: [
         {
           q: 'O que os widgets do Recurred mostram?',
-          a: '“A seguir” mostra as cobranças que estão para cair com seus valores. “Este mês” mostra quanto já foi pago no mês e uma previsão para o próximo.'
+          a: '“A seguir” mostra as cobranças que estão para cair, com os valores. “Este mês” mostra quanto já foi pago no mês e uma previsão para o próximo.'
         },
         {
           q: 'Quais tamanhos estão disponíveis?',
           a: '“A seguir” vem nos tamanhos pequeno e médio, e “Este mês” no médio.'
         },
         {
-          q: 'Existem widgets para a Tela Bloqueada?',
+          q: 'Tem widget para a Tela Bloqueada?',
           a: 'Ainda não. Os dois widgets são para a Tela de Início, no iPhone e no iPad, e para a mesa no Mac.'
         },
         {
@@ -547,19 +547,19 @@ export default {
       metaDescription:
         'O Recurred é feito para o iPhone Duo, com layouts próprios fechado e aberto: a tela externa inteira e duas colunas divididas na dobra. Grátis na App Store.',
       name: 'iPhone Duo',
-      h1: 'Um app de controle de assinaturas feito para o iPhone Duo',
+      h1: 'Controle de assinaturas feito para o iPhone Duo',
       intro:
-        'A maioria dos apps só se estica no iPhone Duo. O Recurred tem um layout para cada posição: a tela externa inteira quando ele está fechado, e duas colunas que se encontram bem na dobradiça quando você o abre.',
+        'No iPhone Duo, a maioria dos apps só aparece esticada. O Recurred tem um layout para cada posição: a tela externa inteira com o aparelho fechado, e duas colunas que se encontram bem na dobradiça quando você abre.',
       card: 'Um layout próprio fechado e aberto, com colunas divididas na dobra.',
       alts: [
         'Recurred em um iPhone Duo aberto com o mês e as próximas cobranças em duas colunas',
-        'Recurred em um iPhone Duo fechado, usando a tela externa inteira',
+        'Recurred em um iPhone Duo fechado, ocupando a tela externa inteira',
         'Calendário de pagamentos mostrando em que dia cada assinatura é cobrada'
       ],
       steps: [
         {
           title: 'Use fechado',
-          text: 'A tela externa recebe o app completo, organizado ao lado da coluna do sistema, com a barra de ferramentas na lateral.'
+          text: 'A tela externa mostra o app completo ao lado da coluna do sistema, com a barra de ferramentas na lateral.'
         },
         {
           title: 'Abra para ver mais',
@@ -567,14 +567,14 @@ export default {
         },
         {
           title: 'Gire como quiser',
-          text: 'Na vertical ou na horizontal, da esquerda para a direita ou da direita para a esquerda, cada posição mantém o próprio layout.'
+          text: 'Na vertical ou na horizontal, da esquerda para a direita ou da direita para a esquerda, cada posição tem o próprio layout.'
         }
       ],
       sections: [
         {
           title: 'Duas colunas, divididas na dobradiça',
           body: [
-            'Aberto, o Recurred coloca o seu mês ao lado do que vence a seguir, e a sua lista ao lado dos detalhes. Nada fica sobre a dobra, então nenhuma das metades fica difícil de ler.'
+            'Aberto, o Recurred põe o mês ao lado das próximas cobranças, e a lista ao lado dos detalhes. Nada fica em cima da dobra, então as duas metades são fáceis de ler.'
           ]
         },
         {
@@ -595,31 +595,31 @@ export default {
       faq: [
         {
           q: 'O Recurred é otimizado para o iPhone Duo?',
-          a: 'Sim. Ele tem layouts dedicados para a tela externa com o aparelho fechado e para a tela interna com ele aberto, inclusive duas colunas divididas na dobra.'
+          a: 'Sim. Ele tem layouts próprios para a tela externa (aparelho fechado) e para a tela interna (aparelho aberto), inclusive com duas colunas divididas na dobra.'
         },
         {
           q: 'O que muda quando eu abro o aparelho?',
-          a: 'Início, Análise e os detalhes das assinaturas se espalham em duas colunas, uma de cada lado da dobradiça, para você ver mais coisas ao mesmo tempo.'
+          a: 'Início, Análise e os detalhes das assinaturas se espalham em duas colunas, uma de cada lado da dobradiça, e você vê mais coisas ao mesmo tempo.'
         },
         {
           q: 'Meus dados sincronizam entre o iPhone Duo e meus outros aparelhos?',
           a: 'Sim, pelo seu próprio iCloud privado, sem precisar criar cadastro.'
         },
         {
-          q: 'Ele é grátis no iPhone Duo?',
-          a: 'Sim. É o mesmo download grátis que em qualquer outro iPhone, iPad ou Mac.'
+          q: 'É grátis no iPhone Duo?',
+          a: 'Sim. É o mesmo download grátis de qualquer outro iPhone, iPad ou Mac.'
         }
       ]
     },
     'mac-ipad': {
       metaTitle: 'Controle de assinaturas para Mac, iPad e iPhone | Recurred',
       metaDescription:
-        'Um app nativo de Mac, além de iPad, iPhone e iPhone Duo, em sincronia pelo seu próprio iCloud. Um só download grátis, sem cadastro e sem conectar o banco.',
+        'Um app nativo de Mac, além de iPad, iPhone e iPhone Duo, sincronizados pelo seu próprio iCloud. Um só download grátis, sem cadastro e sem conectar o banco.',
       name: 'Mac e iPad',
-      h1: 'Um só controle de assinaturas para Mac, iPad e iPhone',
+      h1: 'O mesmo controle de assinaturas no Mac, iPad e iPhone',
       intro:
-        'O Recurred é um app nativo em cada aparelho, não um app de celular esticado para caber. Adicione uma assinatura no iPhone e ela já está no Mac e no iPad, pelo seu próprio iCloud.',
-      card: 'Um app nativo no Mac, iPad, iPhone e iPhone Duo, em sincronia pelo iCloud.',
+        'O Recurred é um app nativo em cada aparelho, não um app de celular esticado para caber na tela. Adicione uma assinatura no iPhone e ela já está no Mac e no iPad, pelo seu próprio iCloud.',
+      card: 'Um app nativo no Mac, iPad, iPhone e iPhone Duo, sincronizado pelo iCloud.',
       alts: [
         'Recurred como app nativo de Mac com o mês, as próximas cobranças e todas as assinaturas',
         'Recurred no iPad com o painel e as assinaturas lado a lado',
@@ -628,22 +628,22 @@ export default {
       steps: [
         {
           title: 'Baixe uma vez',
-          text: 'Um só app na App Store vale para iPhone, iPad e Mac, sem custo.'
+          text: 'Um único download grátis na App Store vale para iPhone, iPad e Mac.'
         },
         {
           title: 'Ative a Sincronia do iCloud',
-          text: 'Em cada aparelho, com a mesma Conta Apple. Não é preciso conta no Recurred.'
+          text: 'Em cada aparelho, com a mesma Conta Apple. Não precisa de conta no Recurred.'
         },
         {
-          title: 'Use o que estiver mais perto',
-          text: 'As alterações em um aparelho aparecem nos outros.'
+          title: 'Use o que estiver à mão',
+          text: 'O que você muda em um aparelho aparece nos outros.'
         }
       ],
       sections: [
         {
           title: 'Um app de Mac de verdade',
           body: [
-            'No macOS 15 ou posterior, o Recurred roda como app nativo de Mac, em uma janela que você pode redimensionar, com seus totais, o calendário e a lista espalhados pela tela. Os widgets para a mesa vêm junto.'
+            'No macOS 15 ou posterior, o Recurred roda como app nativo de Mac, numa janela que você pode redimensionar, com seus totais, o calendário e a lista espalhados pela tela. Os widgets para a mesa vêm junto.'
           ]
         },
         {
@@ -667,7 +667,7 @@ export default {
         'A sincronia exige o iCloud em cada aparelho com a mesma Conta Apple. Não há versão para Android, Windows ou web.',
       faq: [
         {
-          q: 'Existe um app de Mac de verdade?',
+          q: 'Tem app de Mac de verdade?',
           a: 'Sim. O Recurred é um app nativo de Mac para macOS 15 ou posterior, não um app de iPad rodando no Mac.'
         },
         {
@@ -679,7 +679,7 @@ export default {
           a: 'Não. É um só download grátis na App Store para iPhone, iPad e Mac.'
         },
         {
-          q: 'Existe versão para Android ou Windows?',
+          q: 'Tem versão para Android ou Windows?',
           a: 'Não. O Recurred é feito só para aparelhos Apple, para ser totalmente nativo em cada um.'
         }
       ]

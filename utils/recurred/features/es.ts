@@ -2,27 +2,27 @@ import type { FeaturesCopy } from './types'
 
 export default {
   hub: {
-    metaTitle: 'Funciones de Recurred: control de suscripciones y facturas',
+    metaTitle: 'Control de suscripciones y facturas: funciones de Recurred',
     metaDescription:
-      'Calendario de pagos, avisos de pruebas gratis, facturas vencidas, cualquier moneda, widgets y el Optimizer. En iPhone, iPad, Mac y iPhone Duo. Sin banco.',
+      'Calendario de pagos, avisos de pruebas gratis, facturas vencidas, multimoneda, widgets y el Optimizer. iPhone, iPad, Mac y iPhone Duo. Sin acceso al banco.',
     h1: 'Todo lo que hace Recurred, función a función',
     intro:
-      'Recurred reúne tus suscripciones y facturas en una lista privada, te avisa antes de que salga el dinero y te muestra qué merece la pena cancelar. Elige una función para ver cómo funciona.',
+      'Recurred reúne tus suscripciones y facturas en una lista privada, te avisa antes de que salga el dinero y te muestra qué vale la pena cancelar. Elige una función para verla en detalle.',
     faq: [
       {
-        q: '¿Recurred es gratis?',
-        a: 'Sí. Recurred se descarga gratis, no tiene anuncios y no hace falta una suscripción para controlar tus suscripciones.'
+        q: '¿Es gratis Recurred?',
+        a: 'Sí. Recurred se descarga gratis, no tiene anuncios y no necesitas ninguna suscripción para controlar las tuyas.'
       },
       {
         q: '¿Recurred necesita acceso a mi banco?',
-        a: 'No. Tú añades lo que pagas, con una frase, desde una lista de servicios populares o con un archivo CSV. No hay conexión bancaria ni cuenta que crear.'
+        a: 'No. Lo que pagas lo añades tú: con una frase, desde una lista de servicios populares o con un archivo CSV. No se conecta a ningún banco ni tienes que crear una cuenta.'
       },
       {
         q: '¿En qué dispositivos funciona?',
         a: 'En iPhone con iOS 18 o posterior, en iPhone Duo plegado o abierto, en iPad con iPadOS 18 o posterior y en Mac con macOS 15 o posterior. Una sola descarga sirve para todos, sincronizados a través de tu iCloud.'
       },
       {
-        q: '¿En qué idiomas está Recurred?',
+        q: '¿En qué idiomas está disponible Recurred?',
         a: 'Recurred está traducida a 24 idiomas y funciona con 160 monedas.'
       }
     ]
@@ -39,18 +39,18 @@ export default {
   },
   pages: {
     'free-trial-reminders': {
-      metaTitle: 'App para recordar pruebas gratis en iPhone | Recurred',
+      metaTitle: 'Recordatorio de pruebas gratis para iPhone | Recurred',
       metaDescription:
-        'Recibe un aviso antes de que una prueba gratis pase a cobrarse y ve su primer cargo en el calendario. Sin cuenta ni acceso bancario. Gratis en el App Store.',
+        'Un aviso antes de que tu prueba gratis pase a ser de pago, y su primer cargo en el calendario. Sin cuenta ni acceso al banco. Gratis en el App Store.',
       name: 'Avisos de pruebas gratis',
       h1: 'Recordatorios de pruebas gratis, antes del primer cobro',
       intro:
-        'Añade una prueba gratis con la fecha en que acaba y Recurred te avisa antes de que pase a cobrarse. Decides a tiempo si te la quedas, y el primer cargo te espera en el calendario de todas formas.',
-      card: 'Un aviso antes de que una prueba se convierta en un pago, con la antelación que necesites.',
+        'Añade una prueba gratis con su fecha de fin y Recurred te avisa antes de que pase a ser de pago. Decides a tiempo si te la quedas y, en cualquier caso, el primer cargo ya está en tu calendario.',
+      card: 'Un aviso antes de que la prueba pase a ser de pago, con la antelación que quieras.',
       alts: [
         'Añadir una suscripción en Recurred, con servicios populares para elegir',
         'Calendario de pagos con el día en que se cobra cada suscripción',
-        'Widget Próximos con los siguientes cargos y sus precios'
+        'Widget Próximos con los cargos siguientes y sus precios'
       ],
       steps: [
         {
@@ -58,50 +58,50 @@ export default {
           text: 'Elige el servicio o escribe su nombre, e indica el día en que acaba la prueba y lo que costará después.'
         },
         {
-          title: 'Elige cuándo enterarte',
+          title: 'Elige cuándo quieres el aviso',
           text: 'Activa su recordatorio: el mismo día o 1, 2, 3, 7, 14, 30 o 90 días antes.'
         },
         {
           title: 'Decide a tiempo',
-          text: 'Cancélala en el servicio antes de que te cobre, o quédatela y deja que Recurred la controle como plan de pago a partir de entonces.'
+          text: 'Cancélala en el servicio antes de que te cobre, o quédatela y, desde entonces, Recurred la tratará como un plan de pago más.'
         }
       ],
       sections: [
         {
-          title: 'Por qué una app de avisos supera a una alarma en el calendario',
+          title: 'Por qué una app de recordatorios es mejor que una alarma en el calendario',
           body: [
-            'Un aviso de Calendario o Recordatorios solo existe si te acuerdas de crearlo, y no sabe nada del precio. Las pruebas que empiezas en una web, en el gimnasio o en otra tienda nunca aparecen en los ajustes de tu iPhone.',
-            'En Recurred la prueba está junto a todo lo demás que pagas, con su fecha de fin, el precio que viene después y un aviso a la hora del día que elijas.'
+            'Una alerta en Calendario o en Recordatorios solo existe si te acuerdas de crearla, y no sabe nada del precio. Y las pruebas que empiezas en una web, en el gimnasio o en otra tienda ni siquiera aparecen en los ajustes del iPhone.',
+            'En Recurred, la prueba está junto a todo lo demás que pagas, con su fecha de fin, el precio que tendrá después y un aviso a la hora que elijas.'
           ],
           bullets: [
-            'Muestra cada prueba como «La prueba acaba mañana» o «en 3 días» para que destaque',
-            'Pone en el calendario de pagos el primer cargo tras la prueba',
+            'Cada prueba destaca con «La prueba acaba mañana» o «en 3 días»',
+            'El primer cargo tras la prueba, ya en el calendario de pagos',
             'Sirve para pruebas del App Store y de cualquier otro servicio'
           ]
         },
         {
           title: 'El primer cargo, ya en tu calendario',
           body: [
-            'Una prueba que pasa a ser de pago empieza a cobrarse el día en que acaba. Ese cargo aparece en el calendario de pagos y en el total del mes, así que lo ves venir antes de que llegue.'
+            'Una prueba que pasa a ser de pago empieza a cobrarse el día en que acaba. Ese cargo aparece en el calendario de pagos y en el total del mes, así que lo ves venir con tiempo.'
           ]
         },
         {
           title: 'También en tu pantalla de inicio',
           body: [
-            'El widget Próximos muestra los cargos que están a punto de llegar sin abrir la app, incluido el primero tras una prueba.'
+            'Sin abrir la app, el widget Próximos te muestra los cargos más cercanos, incluido el primero tras una prueba.'
           ]
         }
       ],
       limits:
-        'Recurred no encuentra tus pruebas ni las cancela por ti. No tiene acceso a tus cuentas, así que añades cada prueba tú y la cancelas en el servicio.',
+        'Recurred no encuentra tus pruebas ni las cancela por ti. No tiene acceso a tus cuentas, así que cada prueba la añades tú y la cancelas en el servicio.',
       faq: [
         {
-          q: '¿Con cuánta antelación debo cancelar una prueba gratis?',
-          a: 'La mayoría de las suscripciones del App Store se renuevan salvo que canceles al menos 24 horas antes de que acabe la prueba, y otros servicios tienen sus propias normas. Un aviso de 1 a 3 días antes de la fecha de fin te da margen en ambos casos.'
+          q: '¿Con cuánta antelación hay que cancelar una prueba gratis?',
+          a: 'La mayoría de las suscripciones del App Store se renuevan si no cancelas al menos 24 horas antes de que acabe la prueba, y otros servicios tienen sus propias reglas. Con un aviso de 1 a 3 días antes de la fecha de fin tienes margen en cualquier caso.'
         },
         {
           q: '¿Dónde veo cuándo acaban mis pruebas del App Store?',
-          a: 'En el iPhone, abre Ajustes, toca tu nombre y luego Suscripciones. Recurred es donde las reúnes junto a las pruebas de webs y otras tiendas.'
+          a: 'En el iPhone, abre Ajustes, toca tu nombre y luego Suscripciones. En Recurred las tienes todas juntas, con las pruebas de webs y de otras tiendas.'
         },
         {
           q: '¿Recurred me avisa automáticamente?',
@@ -109,32 +109,32 @@ export default {
         },
         {
           q: '¿Qué pasa en Recurred cuando acaba la prueba?',
-          a: 'Una prueba añadida como parte de un plan pasa a ser ese plan de pago y sigue renovándose en tu lista hasta que la terminas. Una prueba suelta simplemente acaba.'
+          a: 'Si la añadiste como parte de un plan, pasa a ser ese plan de pago y sigue renovándose en tu lista hasta que le pongas fin. Si es una prueba independiente, simplemente termina.'
         }
       ]
     },
     'payment-calendar': {
       metaTitle: 'Calendario de pagos de suscripciones en iPhone | Recurred',
       metaDescription:
-        'Cada renovación y factura en un calendario, con el total del mes en tu moneda. Mira los meses siguientes, añade widgets y sincroniza por iCloud. Sin banco.',
+        'Cada renovación y factura en su día, con el total del mes en tu moneda y los meses que vienen. Widgets y sincronización con iCloud. Sin acceso al banco.',
       name: 'Calendario de pagos',
       h1: 'Un calendario de pagos para cada suscripción y factura',
       intro:
-        'Recurred pone cada cargo en el día en que llega, con el total del mes, lo que aún está pendiente y lo vencido, convertido a tu moneda. Desliza hacia delante para ver qué meses salen caros.',
-      card: 'Cada cargo en su día, con el total del mes y los meses siguientes.',
+        'Recurred pone cada cargo en su día, con el total del mes, lo pendiente y lo vencido, todo convertido a tu moneda. Desliza hacia delante para ver qué meses vienen cargados.',
+      card: 'Cada cargo en su día, con el total del mes y los meses que vienen.',
       alts: [
         'Calendario de pagos con el icono de cada suscripción en el día en que se cobra',
-        'Widget Este mes con cuánto del mes se ha pagado ya',
+        'Widget Este mes con lo que llevas pagado del mes',
         'Recurred en Mac con el mes y todas las suscripciones en una sola ventana'
       ],
       steps: [
         {
           title: 'Añade lo que pagas',
-          text: 'Suscripciones, alquiler, suministros, seguros: cada uno con su precio, ciclo de facturación y próxima fecha.'
+          text: 'Suscripciones, alquiler, suministros, seguros: cada uno con su precio, su ciclo de facturación y la fecha del próximo cobro.'
         },
         {
           title: 'Abre el calendario',
-          text: 'Cada día muestra los iconos de lo que se cobra ese día, y la cabecera muestra el total del mes, lo pendiente y lo vencido.'
+          text: 'Cada día muestra los iconos de lo que se cobra, y arriba ves el total del mes, lo pendiente y lo vencido.'
         },
         {
           title: 'Mira hacia delante',
@@ -145,40 +145,40 @@ export default {
         {
           title: 'Anticípate a los meses caros',
           body: [
-            'Los planes anuales se olvidan fácilmente hasta que tres caen en la misma semana. En el calendario están en su día real, con meses de antelación, junto a cada cargo mensual.'
+            'Los planes anuales se olvidan con facilidad, hasta que te caen tres en la misma semana. En el calendario aparecen en su día, con meses de antelación, junto a los cargos mensuales.'
           ],
           bullets: [
             'Ciclos de facturación mensuales, anuales, semanales y personalizados',
-            'Facturas que pagas manualmente, con las vencidas marcadas',
+            'Facturas que pagas a mano, con las vencidas señaladas',
             'Importes en la moneda de cada suscripción y totales en la tuya'
           ]
         },
         {
           title: 'El mes de un vistazo, sin abrir la app',
           body: [
-            'El widget Este mes sigue cuánto ha salido ya este mes y cuánto apunta a costar el mes que viene.'
+            'El widget Este mes muestra cuánto llevas gastado en lo que va de mes y una previsión del siguiente.'
           ]
         },
         {
           title: 'El mismo calendario en todos tus dispositivos',
           body: [
-            'En iPad y Mac el calendario tiene sitio para estar junto a tu lista y tus totales. Todo se mantiene sincronizado con tu propio iCloud.'
+            'En iPad y Mac, el calendario cabe junto a tu lista y tus totales. Y todo se sincroniza con tu propio iCloud.'
           ]
         }
       ],
       limits:
-        'Recurred no lee tus extractos bancarios ni los de tu tarjeta. El calendario muestra lo que añades, así que estará tan completo como lo esté tu lista.',
+        'Recurred no lee tus extractos del banco ni de la tarjeta. El calendario muestra lo que añades, así que estará tan completo como tu lista.',
       faq: [
         {
           q: '¿Puedo ver todas las renovaciones de mis suscripciones en un calendario?',
-          a: 'Sí. Cada suscripción y factura aparece el día en que se cobra, y la cabecera del mes suma el total, lo que aún falta por llegar y lo vencido.'
+          a: 'Sí. Cada suscripción y factura aparece el día en que se cobra, y la cabecera del mes muestra el total, lo que aún está por llegar y lo vencido.'
         },
         {
           q: '¿El calendario incluye facturas como el alquiler?',
-          a: 'Sí. Marca una factura como pago manual y aparece en el calendario como cualquier suscripción, y se señala si pasa su día sin pagarse.'
+          a: 'Sí. Marca una factura como pago manual y aparecerá en el calendario como cualquier suscripción, señalada si pasa su día sin pagarse.'
         },
         {
-          q: '¿Hasta dónde puedo mirar?',
+          q: '¿Con cuánta antelación puedo ver los pagos?',
           a: 'Hasta dos años hacia delante o hacia atrás, mes a mes.'
         },
         {
@@ -188,18 +188,18 @@ export default {
       ]
     },
     'bill-reminders': {
-      metaTitle: 'App para recordar pagos de facturas en iPhone | Recurred',
+      metaTitle: 'Recordatorio de pago de facturas para iPhone | Recurred',
       metaDescription:
-        'Controla el alquiler, los suministros y otras facturas junto a tus suscripciones. Recibe avisos, ve lo vencido y anota lo que costó cada una. Sin banco.',
+        'Controla el alquiler, los suministros y otras facturas junto a tus suscripciones: avisos, pagos vencidos y lo que costó cada una. Sin acceso al banco.',
       name: 'Avisos de facturas',
-      h1: 'Recordatorios de facturas que saben cuándo no has pagado',
+      h1: 'Recordatorios de facturas que te avisan si no has pagado',
       intro:
-        'Algunas facturas no se cobran solas. Marca el alquiler, la luz o una factura como pago manual, y Recurred te avisa antes de que venza, te dice cuándo pasa el día sin pagarla y anota lo que pagaste de verdad.',
+        'Algunas facturas no se cobran solas. Marca el alquiler, la luz o cualquier otra factura como pago manual y Recurred te avisa antes de que venza, te dice si pasa el día sin pagarla y anota lo que pagaste realmente.',
       card: 'El alquiler y los suministros junto a tus suscripciones, con las facturas vencidas señaladas.',
       alts: [
         'Facturas vencidas en Recurred pendientes de marcar como pagadas',
         'Inicio de Recurred con los próximos cargos y todas las suscripciones',
-        'Widget Próximos con los siguientes cargos y sus precios'
+        'Widget Próximos con los cargos siguientes y sus precios'
       ],
       steps: [
         {
@@ -217,15 +217,15 @@ export default {
       ],
       sections: [
         {
-          title: 'Vencida es un estado, no una suposición',
+          title: 'Lo vencido no se da por pagado',
           body: [
-            'Una factura olvidada no desaparece sin más. Cada cargo sin pagar sigue en la lista de vencidos hasta que lo marcas como pagado, y Recurred te da un toque el día después de su vencimiento.'
+            'Una factura olvidada no desaparece sin más. Cada cargo sin pagar sigue en la lista de vencidos hasta que lo marcas como pagado, y Recurred te lo recuerda al día siguiente del vencimiento.'
           ]
         },
         {
           title: 'Facturas que cambian cada mes',
           body: [
-            'La luz y el agua casi nunca cuestan lo mismo dos veces. Anota el importe real al pagar, y tus totales y tu historial reflejan lo que gastaste de verdad en lugar de una estimación.'
+            'La luz y el agua casi nunca cuestan lo mismo dos meses seguidos. Anota el importe real al pagar y tus totales y tu historial reflejarán lo que gastaste, no una estimación.'
           ],
           bullets: [
             'Una sola lista para suscripciones y facturas',
@@ -241,7 +241,7 @@ export default {
         }
       ],
       limits:
-        'Recurred no paga facturas ni se conecta a tu banco ni a tus cuentas de suministros. Te avisa y lleva el registro; tú pagas la factura donde siempre.',
+        'Recurred no paga facturas ni se conecta a tu banco ni a tus compañías de suministros. Te avisa y lleva el registro; tú pagas la factura donde siempre.',
       faq: [
         {
           q: '¿Puedo controlar facturas que cambian cada mes, como la luz?',
@@ -249,7 +249,7 @@ export default {
         },
         {
           q: '¿Qué pasa si se me olvida una factura?',
-          a: 'Sigue en la lista de vencidos hasta que la marcas como pagada, y Recurred te da un toque el día después de su vencimiento.'
+          a: 'Sigue en la lista de vencidos hasta que la marcas como pagada, y Recurred te lo recuerda al día siguiente del vencimiento.'
         },
         {
           q: '¿Tengo que conectar mi banco para controlar facturas?',
@@ -264,16 +264,16 @@ export default {
     'no-bank-login': {
       metaTitle: 'Controlar suscripciones sin conectar el banco | Recurred',
       metaDescription:
-        'Controla tus suscripciones sin conexión bancaria ni cuenta. Tus datos se quedan en tu dispositivo y en tu iCloud. Añádelas con una frase, un toque o un CSV.',
-      name: 'Sin acceso bancario',
+        'Controla tus suscripciones sin conectar el banco ni crear cuenta. Todo se queda en tu dispositivo y tu iCloud. Añádelas con una frase, un toque o un CSV.',
+      name: 'Sin acceso al banco',
       h1: 'Una app de suscripciones que nunca te pide acceso al banco',
       intro:
-        'Recurred no tiene conexión bancaria ni cuenta. Tus suscripciones se quedan en tu dispositivo y en tu propio iCloud, y nunca se nos envían. Y añadirlas lleva minutos, no una tarde entera.',
-      card: 'Sin conexión bancaria ni cuenta, y tu lista nunca sale de tus dispositivos y tu iCloud.',
+        'Recurred no tiene conexión bancaria ni cuenta. Tus suscripciones se quedan en tu dispositivo y en tu propio iCloud, y nunca nos llegan. Y añadirlas lleva minutos, no una tarde entera.',
+      card: 'Sin acceso al banco ni cuenta, y tu lista no sale de tus dispositivos ni de tu iCloud.',
       alts: [
         'Suscripciones que Recurred ha rellenado a partir de una frase que las describe',
         'Añadir una suscripción en Recurred, con servicios populares para elegir',
-        'Recurred en iPad con el panel y las suscripciones uno junto a otro'
+        'Recurred en iPad con el panel junto a la lista de suscripciones'
       ],
       steps: [
         {
@@ -281,8 +281,8 @@ export default {
           text: 'Escríbelo o díctalo con tus palabras, como «Netflix 15,49 al mes, gimnasio 40 el día 1». Apple Intelligence rellena los detalles en tu dispositivo.'
         },
         {
-          title: 'O elige e importa',
-          text: 'Elige entre más de 1000 servicios incluidos, busca cualquier empresa para usar su logo real o importa un archivo CSV.'
+          title: 'O elige de la lista',
+          text: 'Elige entre más de 1000 servicios incluidos, busca cualquier empresa para que aparezca con su logo o importa un archivo CSV.'
         },
         {
           title: 'Sincroniza en privado',
@@ -293,19 +293,19 @@ export default {
         {
           title: 'Lo que te costaría conectar el banco',
           body: [
-            'Las apps conectadas al banco encuentran las suscripciones leyendo tus movimientos, lo que supone dar a un tercero acceso a tus cuentas. Recurred va por el otro camino: tú le dices lo que pagas, una vez, y nada financiero sale nunca de tus manos.',
-            'Siendo sinceros, tiene una contrapartida: Recurred no puede descubrir una suscripción que hayas olvidado. Con un vistazo rápido en tu iPhone a Ajustes, luego a tu nombre y luego a Suscripciones, y al extracto del mes pasado, encontrarás la mayoría.'
+            'Las apps conectadas al banco encuentran las suscripciones leyendo tus movimientos, lo que supone dar a un tercero acceso a tus cuentas. Recurred va por el otro camino: tú le dices lo que pagas, una sola vez, y ningún dato financiero sale de tus manos.',
+            'Eso sí, seamos sinceros: Recurred no puede descubrir una suscripción que hayas olvidado. Para dar con la mayoría, basta con abrir Ajustes > tu nombre > Suscripciones en el iPhone y repasar el extracto del mes pasado.'
           ]
         },
         {
-          title: 'Dónde viven tus datos',
+          title: 'Dónde se guardan tus datos',
           body: [
-            'Todo lo que añades se guarda en tu dispositivo. Con la sincronización iCloud activada, viaja por tu propio iCloud privado entre tu iPhone, iPad y Mac. No hay cuenta de Recurred ni servidor de Recurred que guarde tu lista.'
+            'Todo lo que añades se guarda en tu dispositivo. Con la sincronización iCloud activada, pasa entre tu iPhone, tu iPad y tu Mac a través de tu propio iCloud privado. No existe una cuenta de Recurred ni un servidor de Recurred que guarde tu lista.'
           ],
           bullets: [
             'Sin anuncios ni rastreo',
-            'Datos de uso anónimos solo si aceptas',
-            'Buscar un logo en internet solo envía el nombre que escribes, y puedes desactivarlo'
+            'Datos de uso anónimos, solo si tú quieres',
+            'Al buscar un logo en internet solo se envía el nombre que escribes, y puedes desactivarlo'
           ]
         },
         {
@@ -324,11 +324,11 @@ export default {
         },
         {
           q: '¿Recurred encuentra mis suscripciones automáticamente?',
-          a: 'No. Sin acceso bancario no puede. Describirlas en una frase, elegirlas de la lista incluida o importar un CSV hace que añadirlas sea rápido.'
+          a: 'No, sin acceso al banco no puede. Pero añadirlas es rápido: descríbelas en una frase, elígelas de la lista incluida o importa un CSV.'
         },
         {
           q: '¿Dónde se guardan mis datos y necesito una cuenta para sincronizar?',
-          a: 'En tu dispositivo y, si activas la sincronización, en tu propio iCloud privado. No hace falta ninguna cuenta, y tus suscripciones nunca se nos envían.'
+          a: 'En tu dispositivo y, si activas la sincronización, en tu propio iCloud privado. No hace falta ninguna cuenta, y tus suscripciones nunca nos llegan.'
         },
         {
           q: '¿Puedo importar mis suscripciones desde una hoja de cálculo?',
@@ -339,11 +339,11 @@ export default {
     optimizer: {
       metaTitle: 'Qué suscripciones cancelar: el Optimizer de Recurred',
       metaDescription:
-        'Registra cuánto usas cada suscripción durante una semana o unos meses. El Optimizer te muestra qué cancelar y cuánto ahorrarías al año. Sin acceso bancario.',
+        'Registra cuánto usas cada suscripción durante una semana o unos meses. El Optimizer te muestra qué cancelar y cuánto ahorrarías al año. Sin acceso al banco.',
       name: 'El Optimizer',
       h1: 'Descubre qué suscripciones cancelar y cuánto ahorras',
       intro:
-        'Todo el mundo dice que canceles lo que no usas, pero nadie explica cómo saberlo. El Optimizer te pide que registres el uso real durante un periodo, ordena tus suscripciones según ese uso y te muestra el ahorro anual de recortar el resto.',
+        'Todo el mundo dice que canceles lo que no usas, pero nadie explica cómo saberlo. El Optimizer te pide que anotes el uso real durante un tiempo, ordena tus suscripciones según ese uso y te dice cuánto ahorrarías al año si cancelaras las que sobran.',
       card: 'Registra el uso real durante un tiempo y mira qué recortar y cuánto ahorras al año.',
       alts: [
         'Resumen del Optimizer con el ahorro anual de las suscripciones canceladas',
@@ -352,15 +352,15 @@ export default {
       steps: [
         {
           title: 'Elige las suscripciones y un periodo',
-          text: 'Elige qué revisar y haz el seguimiento durante 1 o 2 semanas, 1, 3 o 6 meses o un año.'
+          text: 'Elige qué quieres revisar y durante cuánto tiempo: 1 o 2 semanas, 1, 3 o 6 meses, o un año.'
         },
         {
           title: 'Registra los días que las usas',
-          text: 'Toca Hoy o toca los días en el calendario. Si quieres, tienes un recordatorio diario o semanal para registrarlo.'
+          text: 'Toca Hoy o marca los días en el calendario. Si quieres, Recurred te lo recuerda cada día o cada semana.'
         },
         {
-          title: 'Mira el veredicto',
-          text: 'Cada servicio se valora según la frecuencia con que lo usaste. Los que apenas usaste o no usaste nunca son los que hay que recortar.'
+          title: 'Mira el resultado',
+          text: 'Cada servicio se valora según cuánto lo usaste. Los que casi no usaste o nunca abriste son los que sobran.'
         },
         {
           title: 'Recorta y guarda el informe',
@@ -371,38 +371,38 @@ export default {
         {
           title: 'Según lo que hiciste, no lo que recuerdas',
           body: [
-            'Al cabo de un mes, casi todo el mundo cree que usa un servicio más de lo que lo usa. Registrar los días sobre la marcha te da un registro real con el que decidir, y el Optimizer se encarga de ordenarlo.'
+            'Pasado un mes, casi todo el mundo cree que usa un servicio más de lo que en realidad lo usa. Anotar los días sobre la marcha te da datos reales para decidir, y el Optimizer se encarga de ordenarlos.'
           ],
           bullets: [
             'Uso alto, medio o bajo, de un vistazo',
-            'Las suscripciones que nunca abriste, señaladas primero',
-            'El ahorro por año, en tu moneda'
+            'Primero, las suscripciones que nunca abriste',
+            'El ahorro anual, en tu moneda'
           ]
         },
         {
-          title: 'Nota la diferencia en tu total anual',
+          title: 'La diferencia, en tu total anual',
           body: [
             'En cuanto terminas una suscripción, tus barras mensuales y tus totales anuales en Análisis bajan con ella, así que el ahorro se ve, no solo se promete.'
           ]
         }
       ],
       limits:
-        'Recurred no vigila cómo usas tus apps ni cancela nada por ti. Registras el uso tú y cancelas en cada servicio.',
+        'Recurred no vigila cómo usas tus apps ni cancela nada por ti. El uso lo anotas tú, y la cancelación la haces en cada servicio.',
       faq: [
         {
           q: '¿Cómo sé qué suscripciones no estoy usando?',
-          a: 'Haz su seguimiento durante un periodo en el Optimizer y registra cada día que las usas. Al final te muestra cuáles apenas tocaste.'
+          a: 'Revísalas durante un tiempo en el Optimizer y marca cada día que las uses. Al final verás cuáles apenas has tocado.'
         },
         {
           q: '¿Recurred puede cancelar suscripciones por mí?',
-          a: 'No. Te muestra qué cancelar y cuánto ahorrarías; la cancelas en el propio servicio y después la marcas como terminada en Recurred.'
+          a: 'No. Te muestra qué cancelar y cuánto ahorrarías; las cancelas tú en el propio servicio y después las marcas como terminadas en Recurred.'
         },
         {
-          q: '¿Cuánto tiempo debo hacer el seguimiento antes de decidir?',
-          a: 'Un mes va bien para la mayoría de suscripciones de streaming y apps. Para un gimnasio o un plan anual, tres meses dan una imagen más justa.'
+          q: '¿Cuánto tiempo conviene registrar el uso antes de decidir?',
+          a: 'Un mes va bien para la mayoría de suscripciones de streaming y apps. Para un gimnasio o un plan anual, tres meses dan una idea más fiel.'
         },
         {
-          q: '¿El Optimizer registra automáticamente el uso del móvil?',
+          q: '¿El Optimizer registra automáticamente lo que uso en el iPhone?',
           a: 'No. Recurred nunca vigila lo que haces en otras apps. Tú tocas los días en que usaste cada servicio.'
         }
       ]
@@ -410,7 +410,7 @@ export default {
     'multi-currency': {
       metaTitle: 'Control de suscripciones en varias monedas | Recurred',
       metaDescription:
-        'Pon cada suscripción en su moneda y mira un único total en la tuya. 160 monedas, tipos de cambio al día, 24 idiomas. Sin acceso bancario, en cualquier país.',
+        'Pon cada suscripción en su moneda y mira un único total en la tuya. 160 monedas, tipos de cambio al día, 24 idiomas. Sin acceso al banco, en cualquier país.',
       name: 'Cualquier moneda',
       h1: 'Controla suscripciones en cualquier moneda, con un solo total',
       intro:
@@ -423,11 +423,11 @@ export default {
       steps: [
         {
           title: 'Elige tu moneda base',
-          text: 'Recurred empieza con la moneda de tu dispositivo. Cámbiala cuando quieras en Ajustes.'
+          text: 'De entrada, Recurred usa la moneda de tu dispositivo. Puedes cambiarla cuando quieras en Ajustes.'
         },
         {
           title: 'Añade cada suscripción tal como la pagas',
-          text: 'Elige su moneda entre 160, para que el precio coincida exactamente con tu extracto.'
+          text: 'Elige su moneda entre las 160 disponibles para que el precio coincida con el de tu extracto.'
         },
         {
           title: 'Consulta un único total',
@@ -438,7 +438,7 @@ export default {
         {
           title: 'Tipos de cambio al día, incluso sin conexión',
           body: [
-            'Cuando los tipos de cambio cumplen un día, Recurred los actualiza desde un servicio que gestiona quien desarrolla la app. Sin conexión sigue usando los últimos que tenía, y te avisa si se quedan desfasados.'
+            'Recurred actualiza los tipos de cambio en cuanto tienen un día de antigüedad, desde un servicio de su propio desarrollador. Sin conexión, sigue usando los últimos que descargó y te avisa si se quedan desfasados.'
           ],
           bullets: [
             'Un desglose de lo que pagas en cada moneda',
@@ -447,9 +447,9 @@ export default {
           ]
         },
         {
-          title: 'Pensada para quien vive a caballo entre países',
+          title: 'Pensada para quien vive entre dos países',
           body: [
-            'Expatriados, estudiantes en el extranjero y cualquiera que pague servicios en dos países tienen una cifra honesta en lugar de una conversión mental cada vez.'
+            'Expatriados, estudiantes en el extranjero y cualquiera que pague servicios en dos países tienen una sola cifra fiable, sin hacer cuentas de cabeza cada vez.'
           ]
         }
       ],
@@ -462,36 +462,36 @@ export default {
         },
         {
           q: '¿De dónde salen los tipos de cambio?',
-          a: 'De un servicio de tipos de cambio que gestiona quien desarrolla Recurred. Se actualizan cuando tienen un día de antigüedad, y solo se descargan los tipos: no se envía nada sobre ti.'
+          a: 'De un servicio del propio desarrollador de Recurred. Se actualizan en cuanto tienen un día de antigüedad, y solo se descargan los tipos: no se envía nada sobre ti.'
         },
         {
           q: '¿Cuántas monedas admite?',
           a: 'Ciento sesenta, desde el dólar estadounidense y el euro hasta la grivna ucraniana y la rupia india.'
         },
         {
-          q: '¿Funciona fuera de Estados Unidos?',
-          a: 'Sí. No necesita conexión bancaria, así que funciona igual en cualquier país, en 24 idiomas.'
+          q: '¿Funciona en cualquier país?',
+          a: 'Sí. Como no necesita conexión bancaria, funciona igual en todas partes, y en 24 idiomas.'
         }
       ]
     },
     widgets: {
       metaTitle: 'Widgets de suscripciones para iPhone: Próximos y Este mes',
       metaDescription:
-        'Mira tus próximos cargos y el gasto del mes en la pantalla de inicio. Qué muestran los widgets Próximos y Este mes de Recurred, sus tamaños y cómo añadirlos.',
+        'Tus próximos cargos y el gasto del mes en la pantalla de inicio: qué muestran los widgets Próximos y Este mes de Recurred, sus tamaños y cómo añadirlos.',
       name: 'Widgets',
       h1: 'Widgets de suscripciones para tu pantalla de inicio',
       intro:
         'Los widgets de Recurred muestran lo que está a punto de cobrarse y cómo va el mes, sin abrir la app. Próximos viene en tamaño pequeño y mediano, y Este mes en mediano.',
       card: 'Tus próximos cargos y el gasto del mes, directamente en tu pantalla de inicio.',
       alts: [
-        'Widget Próximos con los tres siguientes cargos y sus precios',
+        'Widget Próximos con los tres cargos siguientes y sus precios',
         'Widget Este mes con lo que llevas pagado hasta ahora',
         'Inicio de Recurred con los próximos cargos y las suscripciones'
       ],
       steps: [
         {
           title: 'Mantén pulsada la pantalla de inicio',
-          text: 'Espera a que las apps empiecen a moverse y toca Editar y luego Añadir widget.'
+          text: 'Espera a que las apps empiecen a moverse, toca Editar y luego Añadir widget.'
         },
         {
           title: 'Busca Recurred',
@@ -512,7 +512,7 @@ export default {
         {
           title: 'Este mes: cómo va el mes',
           body: [
-            'Este mes muestra cuánto del gasto del mes ha salido ya y cuánto apunta a costar el mes que viene.'
+            'Este mes muestra cuánto llevas gastado en el mes y una previsión de lo que costará el siguiente.'
           ],
           bullets: [
             'Pantalla de inicio en modo claro, oscuro o tintado',
@@ -522,18 +522,18 @@ export default {
         }
       ],
       limits:
-        'Todavía no hay widgets para la pantalla bloqueada, y los widgets son para consultar, no para editar: los cambios se hacen en la app.',
+        'Todavía no hay widgets para la pantalla de bloqueo, y los widgets son para consultar, no para editar: los cambios se hacen en la app.',
       faq: [
         {
           q: '¿Qué muestran los widgets de Recurred?',
-          a: 'Próximos muestra los cargos que están a punto de llegar, con sus importes. Este mes muestra cuánto se ha pagado este mes y una previsión del mes que viene.'
+          a: 'Próximos muestra los cargos que están a punto de llegar, con sus importes. Este mes muestra cuánto llevas pagado en lo que va de mes y una previsión del siguiente.'
         },
         {
           q: '¿Qué tamaños hay?',
           a: 'Próximos viene en pequeño y mediano, y Este mes en mediano.'
         },
         {
-          q: '¿Hay widgets para la pantalla bloqueada?',
+          q: '¿Hay widgets para la pantalla de bloqueo?',
           a: 'Todavía no. Los dos widgets son para la pantalla de inicio, en iPhone y iPad, y para el escritorio en Mac.'
         },
         {
@@ -545,21 +545,21 @@ export default {
     'iphone-duo': {
       metaTitle: 'Control de suscripciones para iPhone Duo | Recurred',
       metaDescription:
-        'Recurred está hecha para iPhone Duo, con su propio diseño plegado y abierto: toda la pantalla exterior y dos columnas que se dividen en el pliegue. Gratis.',
+        'Recurred tiene diseños propios para iPhone Duo, plegado y abierto: toda la pantalla exterior y dos columnas divididas en el pliegue. Gratis en el App Store.',
       name: 'iPhone Duo',
-      h1: 'Una app de control de suscripciones hecha para iPhone Duo',
+      h1: 'Una app de suscripciones hecha para iPhone Duo',
       intro:
         'La mayoría de las apps simplemente se estiran en el iPhone Duo. Recurred tiene un diseño para cada postura: toda la pantalla exterior cuando está plegado, y dos columnas que se juntan justo en la bisagra cuando lo abres.',
       card: 'Su propio diseño plegado y abierto, con columnas que se dividen en el pliegue.',
       alts: [
         'Recurred en un iPhone Duo abierto con el mes y los próximos cargos en dos columnas',
-        'Recurred en un iPhone Duo plegado, usando toda la pantalla exterior',
+        'Recurred ocupando toda la pantalla exterior de un iPhone Duo plegado',
         'Calendario de pagos con el día en que se cobra cada suscripción'
       ],
       steps: [
         {
           title: 'Úsalo plegado',
-          text: 'La pantalla exterior tiene la app completa, colocada junto a la columna del sistema, con la barra de herramientas en el lateral.'
+          text: 'En la pantalla exterior tienes la app completa, junto a la columna del sistema y con la barra de herramientas en el lateral.'
         },
         {
           title: 'Despliégalo para ver más',
@@ -567,7 +567,7 @@ export default {
         },
         {
           title: 'Gíralo como quieras',
-          text: 'En vertical u horizontal, de izquierda a derecha o de derecha a izquierda, cada postura mantiene su propio diseño.'
+          text: 'En vertical u horizontal, con el texto de izquierda a derecha o de derecha a izquierda: cada postura tiene su propio diseño.'
         }
       ],
       sections: [
@@ -580,7 +580,7 @@ export default {
         {
           title: 'Plegado, sin espacio desperdiciado',
           body: [
-            'La pantalla exterior es estrecha y alta, con la columna del sistema en un lateral. Recurred se adapta a su alrededor, así que los botones y los importes quedan lejos del reloj y de la cámara.'
+            'La pantalla exterior es estrecha y alta, con la columna del sistema en un lateral. Recurred coloca todo a su alrededor, así que los botones y los importes quedan lejos del reloj y de la cámara.'
           ]
         },
         {
@@ -607,7 +607,7 @@ export default {
         },
         {
           q: '¿Es gratis en iPhone Duo?',
-          a: 'Sí. Es la misma descarga gratuita que en cualquier otro iPhone, iPad y Mac.'
+          a: 'Sí. Es la misma descarga gratuita que en cualquier otro iPhone, iPad o Mac.'
         }
       ]
     },
@@ -616,19 +616,19 @@ export default {
       metaDescription:
         'App nativa de Mac, además de iPad, iPhone y iPhone Duo, sincronizados con tu propio iCloud. Una descarga gratis, sin cuenta que crear ni banco que conectar.',
       name: 'Mac y iPad',
-      h1: 'Una sola app para controlar tus suscripciones en Mac, iPad y iPhone',
+      h1: 'Una sola app de suscripciones para Mac, iPad y iPhone',
       intro:
-        'Recurred es una app nativa en cada dispositivo, no una app de móvil estirada para que encaje. Añade una suscripción en tu iPhone y ya está en tu Mac y tu iPad, a través de tu propio iCloud.',
+        'Recurred es una app nativa en cada dispositivo, no una versión de iPhone estirada para que encaje. Añade una suscripción en tu iPhone y ya está en tu Mac y tu iPad, a través de tu propio iCloud.',
       card: 'Una app nativa en Mac, iPad, iPhone y iPhone Duo, sincronizada por iCloud.',
       alts: [
         'Recurred como app nativa de Mac con el mes, los próximos cargos y todas las suscripciones',
-        'Recurred en iPad con el panel y las suscripciones uno junto a otro',
+        'Recurred en iPad con el panel junto a la lista de suscripciones',
         'Recurred en un iPhone Duo abierto con dos columnas'
       ],
       steps: [
         {
           title: 'Descárgala una vez',
-          text: 'Una sola ficha del App Store sirve para iPhone, iPad y Mac, sin coste.'
+          text: 'La misma descarga del App Store sirve para iPhone, iPad y Mac, y es gratis.'
         },
         {
           title: 'Activa la sincronización iCloud',
@@ -647,7 +647,7 @@ export default {
           ]
         },
         {
-          title: 'Sitio para ver más en el iPad',
+          title: 'Más espacio en el iPad',
           body: [
             'En el iPad, el panel, los próximos cargos y las suscripciones están uno junto a otro, y los detalles de una suscripción se abren al lado de la lista.'
           ],

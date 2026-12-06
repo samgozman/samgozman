@@ -2,8 +2,11 @@ export interface ReviewRound {
   brief: string
   sub: string
   code: string[]
-  // 1-based line numbers that count as a catch.
+  // 1-based lines that are the root of the bug: clicking one answers "Yes."
   bug: number[]
+  // Lines a reviewer could fairly flag for the same problem (where it surfaces, or where the
+  // fix also lands). They count as a catch but answer "Close" and point at the root.
+  near?: number[]
   hint: string
   // Static, trusted HTML (<b>, <code>) rendered with v-html.
   why: string
@@ -22,7 +25,8 @@ export const reviewRounds: ReviewRound[] = [
       '    return store.MarkRefunded(ctx, r.ID)',
       '}'
     ],
-    bug: [2, 4, 6],
+    bug: [2],
+    near: [4, 6],
     hint: 'Think about what the retry does if the last line fails.',
     why: '<b>Double refund.</b> If the transfer times out after the bank executed it, or <code>MarkRefunded</code> fails afterwards, the retry sends the money again. Give the transfer an idempotency key derived from the refund ID, so a retry finds the first transfer instead of making a second. When the outcome is unknown, look it up before sending again: a late refund is a ticket, a duplicate one is a loss.'
   },
@@ -40,7 +44,8 @@ export const reviewRounds: ReviewRound[] = [
       '    return math.Round(fee*100) / 100',
       '}'
     ],
-    bug: [3, 6, 7, 8],
+    bug: [3],
+    near: [6, 7, 8],
     hint: 'Look at the types before the maths.',
     why: "<b>Money in floats.</b> Binary floats can't hold most decimal amounts exactly: at runtime 67 × 0.015 is 1.00499999999999989…, just under 1.005, so this returns 1.00 instead of 1.01. Do money arithmetic with a decimal type (<code>shopspring/decimal</code> in Go, <code>NUMERIC</code> in Postgres), and round once, with a rounding rule the product has agreed on."
   },
@@ -54,7 +59,8 @@ export const reviewRounds: ReviewRound[] = [
       '    return time.Date(y, m, day+30, 0, 0, 0, 0, time.UTC)',
       '}'
     ],
-    bug: [2, 3, 4],
+    bug: [3],
+    near: [2, 4],
     hint: 'Which calendar day did the trial start on, for the customer?',
     why: "<b>Off by one day.</b> 08:30 in Tokyo is 23:30 the previous day in UTC, so taking the calendar date in UTC starts the trial a day early, and it ends a day before the customer expects. Do calendar arithmetic in the customer's time zone: take the date from <code>s.CreatedAt.In(loc)</code> and build the end date in <code>loc</code> too."
   },
@@ -71,7 +77,8 @@ export const reviewRounds: ReviewRound[] = [
       '    sendStatements(ctx, page) // queues emails; failures retried per customer',
       '}'
     ],
-    bug: [1, 3, 4],
+    bug: [3, 4],
+    near: [1],
     hint: 'In what order does the database return those rows?',
     why: "<b>Pagination without an order.</b> Without <code>ORDER BY</code> the database may return rows in any order, so pages overlap and skip customers, silently: someone gets two statements, someone gets none. Even ordered, <code>OFFSET</code> shifts when rows are deleted mid-run. Paginate on a stable key instead (keyset: <code>WHERE id &gt; $last ORDER BY id LIMIT $n</code>), which deletes and inserts can't shift."
   },
@@ -85,7 +92,8 @@ export const reviewRounds: ReviewRound[] = [
       'INSERT INTO ledger (account_id, amount) VALUES (42, -100);',
       'COMMIT;'
     ],
-    bug: [1, 2, 3],
+    bug: [3],
+    near: [1, 2],
     hint: 'What happens if two of these run at once?',
     why: "<b>Lost update.</b> Under READ COMMITTED, Postgres's default, both transactions read 500 and both write 400: 200 goes out and only 100 is debited. Make the check and the write one statement, <code>UPDATE accounts SET balance = balance - 100 WHERE id = 42 AND balance &gt;= 100</code>, and look at the rows affected, or lock the row first with <code>SELECT ... FOR UPDATE</code>. Under REPEATABLE READ or SERIALIZABLE, Postgres aborts the second transaction instead, and the app has to retry it."
   },
@@ -102,7 +110,8 @@ export const reviewRounds: ReviewRound[] = [
       '    return out',
       '}'
     ],
-    bug: [2, 5],
+    bug: [2],
+    near: [5],
     hint: 'Add the instalments back up.',
     why: "<b>Parts that don't add up.</b> A decimal type stops float errors, but 100.00 / 3 still has to round: 33.33 × 3 is 99.99. Over six months each part rounds up to 16.67 instead, and the customer pays 100.02. Round each part down, hand out the leftover cents one at a time, and test that the parts always sum to the total."
   },
@@ -119,7 +128,8 @@ export const reviewRounds: ReviewRound[] = [
       '    return dates',
       '}'
     ],
-    bug: [4, 5],
+    bug: [5],
+    near: [4],
     hint: 'Walk through the first three dates.',
     why: '<b>Month-end overflow.</b> <code>AddDate</code> normalizes 31 February 2027 to 3 March, so February has no charge and, because each date is built from the previous one, every later charge drifts to the 3rd. Compute each date from the first one and clamp to the last day of the month: 31 Jan, 28 Feb, 31 Mar, 30 Apr.'
   },
@@ -140,7 +150,8 @@ export const reviewRounds: ReviewRound[] = [
       '}',
       'return err'
     ],
-    bug: [3, 5],
+    bug: [3],
+    near: [5],
     hint: 'What does the provider see on the second attempt?',
     why: "<b>A new key per attempt.</b> A timeout doesn't mean the charge failed. With a fresh key the provider sees every retry as a new payment and can charge the card three times. Create the key once per payment, before the loop, and store it with the payment so a restarted process reuses it too."
   },
@@ -155,7 +166,8 @@ export const reviewRounds: ReviewRound[] = [
       'bus.Publish(ctx, PaymentCreated{ID: p.ID})',
       'return tx.Commit(ctx)'
     ],
-    bug: [5, 6],
+    bug: [5],
+    near: [6],
     hint: 'What if the commit fails?',
     why: "<b>Publish before commit.</b> If the commit fails, the event is already out, and the customer gets a receipt for a payment that doesn't exist. Publishing after the commit has the opposite problem: a crash in between loses the event. Write the event to an outbox table in the same transaction and publish from there. Delivery is then at least once, so the receipt service dedupes on the payment ID."
   },
@@ -177,7 +189,8 @@ export const reviewRounds: ReviewRound[] = [
       '    return decodeStatus(resp.Body)',
       '}'
     ],
-    bug: [1, 3, 4],
+    bug: [1],
+    near: [3, 4],
     hint: 'How long does this wait if the provider stops answering?',
     why: '<b>No timeout.</b> <code>http.Client</code> has no overall timeout by default, and <code>ctx</code> is never passed on. If the provider accepts the connection and stops answering, the call waits as long as the connection stays open, and every checkout hangs with it. Set <code>Timeout</code> on the client and build the request with <code>http.NewRequestWithContext(ctx, ...)</code>, so a cancelled checkout stops waiting too.'
   },
@@ -206,7 +219,8 @@ export const reviewRounds: ReviewRound[] = [
       'WHERE c.id = $1',
       'GROUP BY c.id, c.name;'
     ],
-    bug: [2, 6],
+    bug: [2],
+    near: [6],
     hint: 'What unit is each balance in?',
     why: '<b>Mixed currencies.</b> Customers can hold accounts in several currencies, and 100 dollars plus 100 yen is not 200 of anything. Keep the currency next to every amount, total per currency (<code>SELECT a.currency, SUM(a.balance) ... GROUP BY a.currency</code>), and convert at a stated rate when you need a single number.'
   }

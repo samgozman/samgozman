@@ -33,6 +33,7 @@ const lead = ref('')
 const results = ref<RoundResult[]>(Array(PER_GAME).fill(null))
 const wrongLines = ref<number[]>([])
 const rightLines = ref<number[]>([])
+const nearLines = ref<number[]>([])
 const briefEl = ref<HTMLElement | null>(null)
 
 const round = computed(() => reviewRounds[deck.value[index.value]!]!)
@@ -71,28 +72,41 @@ function pick(n: number) {
     trackEvent('game-start')
   }
   const r = round.value
+  const firstTry = tries.value === 0
   if (r.bug.includes(n)) {
     rightLines.value = [n]
-    if (tries.value === 0) score.value++
-    reveal(tries.value === 0 ? 'done' : 'miss', tries.value === 0 ? 'Yes.' : 'There it is.')
+    if (firstTry) score.value++
+    reveal(firstTry ? 'done' : 'miss', firstTry ? 'Yes.' : 'There it is.', 'root')
     return
   }
-  // A second click on the same wrong line still counts as a miss, as in the mockup.
-  if (!wrongLines.value.includes(n)) wrongLines.value.push(n)
+  if (r.near?.includes(n)) {
+    // A fair catch, but the visitor should see where the bug really starts.
+    rightLines.value = [...r.bug]
+    nearLines.value = [n]
+    if (firstTry) score.value++
+    const root = r.bug.length > 1 ? `lines ${r.bug.join(' and ')}` : `line ${r.bug[0]}`
+    reveal(firstTry ? 'done' : 'miss', `Close. The root of it is ${root}.`, 'near')
+    return
+  }
+  // Clicking a line that's already struck through isn't a second guess.
+  if (wrongLines.value.includes(n)) return
+  wrongLines.value.push(n)
   tries.value++
   if (tries.value >= 2) {
     rightLines.value = [...r.bug]
-    reveal('miss', 'This one.')
+    reveal('miss', 'This one.', 'missed')
   }
 }
 
-function reveal(result: RoundResult, text: string) {
+function reveal(result: RoundResult, text: string, how: 'root' | 'near' | 'missed') {
   results.value[index.value] = result
   lead.value = text
   revealed.value = true
   trackEvent('game-round', {
     bug: round.value.brief,
-    result: result === 'done' ? 'first-try' : tries.value >= 2 ? 'missed' : 'second-try'
+    result: how === 'missed' ? 'missed' : result === 'done' ? 'first-try' : 'second-try',
+    // root: clicked the line where the bug starts; near: a fair neighbouring line.
+    catch: how
   })
   if (isLast.value) trackEvent('game-complete', { score: score.value, deck: decksPlayed })
 }
@@ -104,6 +118,7 @@ function startRound(i: number) {
   lead.value = ''
   wrongLines.value = []
   rightLines.value = []
+  nearLines.value = []
   // The Next / Play again button disappears, so move focus to the new brief.
   nextTick(() => briefEl.value?.focus())
 }
@@ -123,6 +138,7 @@ function playAgain() {
 
 function lineClass(n: number) {
   if (rightLines.value.includes(n)) return 'line-right'
+  if (nearLines.value.includes(n)) return 'line-near'
   if (wrongLines.value.includes(n)) return 'line-wrong'
   return ''
 }
@@ -185,6 +201,11 @@ const dotClass = (r: RoundResult) =>
             v-text="', flagged, not the bug'"
           ></span>
           <span v-else-if="rightLines.includes(i + 1)" class="sr-only" v-text="', the bug'"></span>
+          <span
+            v-else-if="nearLines.includes(i + 1)"
+            class="sr-only"
+            v-text="', close to the bug'"
+          ></span>
         </button>
       </div>
     </div>
@@ -251,6 +272,10 @@ const dotClass = (r: RoundResult) =>
 .code-line.line-right,
 .code-line.line-right:hover {
   @apply border-brand bg-[#fff7ed];
+}
+.code-line.line-near,
+.code-line.line-near:hover {
+  @apply border-brand/40 bg-[#fffbf6];
 }
 
 .verdict :deep(b) {

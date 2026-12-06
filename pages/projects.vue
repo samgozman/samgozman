@@ -80,15 +80,15 @@ const gh = (repo: string) => `https://github.com/${repo}`
           personal sites. A side project I built for fun.
         </ProjectsRow>
         <ProjectsRow
-          when="2024"
+          when="2024 – 2026"
           title="go-bloggy"
           :links="[
             { label: 'Backend', href: gh('samgozman/go-bloggy') },
             { label: 'Frontend', href: gh('samgozman/samgozman') }
           ]"
         >
-          The Go backend of this blog, which covers backend development and system design. I started
-          it in 2024; the frontend is Nuxt and Vue.
+          The Go API this blog ran on from 2024 to 2026: posts, an admin editor and an email
+          newsletter. Retired when the posts moved into the site's repo as plain Markdown.
         </ProjectsRow>
       </section>
 

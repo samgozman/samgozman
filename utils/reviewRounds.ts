@@ -47,7 +47,7 @@ export const reviewRounds: ReviewRound[] = [
     bug: [3],
     near: [6, 7, 8],
     hint: 'Look at the types before the maths.',
-    why: "<b>Money in floats.</b> Binary floats can't hold most decimal amounts exactly: at runtime 67 × 0.015 is 1.00499999999999989…, just under 1.005, so this returns 1.00 instead of 1.01. Do money arithmetic with a decimal type (<code>shopspring/decimal</code> in Go, <code>NUMERIC</code> in Postgres), and round once, with a rounding rule the product has agreed on."
+    why: '<b>Money in floats.</b> Binary floats can\'t hold most decimal amounts exactly: at runtime 67 × 0.015 is 1.00499999999999989…, just under 1.005, so this returns 1.00 instead of 1.01. Do money arithmetic with a decimal type (<code>shopspring/decimal</code> in Go, <code>NUMERIC</code> in Postgres), and round once, with a rounding rule the product has agreed on. (For the curious: <a href="https://0.30000000000000004.com" target="_blank" rel="nofollow noopener noreferrer">0.30000000000000004.com</a>.)'
   },
   {
     brief: 'A free trial ends 30 days after sign-up. On what date?',

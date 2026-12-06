@@ -281,6 +281,9 @@ const dotClass = (r: RoundResult) =>
 .verdict :deep(b) {
   @apply font-semibold text-ink;
 }
+.verdict :deep(a) {
+  @apply text-link underline decoration-link/35 underline-offset-[3px] transition-colors hover:decoration-link;
+}
 .verdict :deep(code) {
   @apply rounded bg-[#f5f5f4] px-1 py-px font-geist-mono text-[0.875em] text-ink;
 }

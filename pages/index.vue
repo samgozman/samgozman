@@ -172,7 +172,7 @@ const topics = [
           <h3 class="mb-1.5 text-[17px] leading-[1.35] font-semibold tracking-[-0.01em] text-ink">
             {{ p.title }}
           </h3>
-          <p class="m-0 text-base">{{ p.text }}</p>
+          <p class="m-0 text-base/[1.65]">{{ p.text }}</p>
         </div>
       </div>
     </HomeSectionRow>
@@ -204,14 +204,14 @@ const topics = [
     <HomeSectionRow label="projects">
       <h2 class="sr-only">Projects</h2>
       <div
-        class="mb-[26px] grid grid-cols-1 gap-8 rounded-[10px] border border-hairline bg-white p-[22px] md:grid-cols-[minmax(0,1fr)_220px] md:p-7"
+        class="mb-[26px] grid grid-cols-1 gap-8 rounded-[10px] border border-hairline bg-white p-[22px] lg:grid-cols-[minmax(0,1fr)_220px] md:p-7"
       >
         <div>
           <span class="font-geist-mono text-[13px] leading-normal text-muted">
             My own product · iOS &amp; macOS
           </span>
           <h3 class="mt-0 mb-2 text-2xl font-semibold tracking-[-0.02em] text-ink">Recurred</h3>
-          <p class="mb-3 text-base">
+          <p class="mb-3 text-base/[1.65]">
             A subscription tracker I designed, built and shipped on my own, natively in Swift, in 24
             languages. No ads, no account; data stays on the device.
           </p>
@@ -223,7 +223,7 @@ const topics = [
           height="1568"
           loading="lazy"
           alt="Recurred's home screen on an iPhone"
-          class="hidden h-[230px] w-auto self-center justify-self-end md:block"
+          class="hidden h-[230px] w-auto self-center justify-self-end lg:block"
         />
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 md:gap-x-10">
@@ -232,7 +232,7 @@ const topics = [
             :href="tool.href"
             target="_blank"
             :rel="externalLinkRel(tool.href)"
-            class="rounded-sm font-semibold text-ink no-underline transition-colors hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+            class="rounded-sm font-semibold text-ink no-underline transition-colors hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
           >
             {{ tool.name }}
           </a>
@@ -266,7 +266,7 @@ const topics = [
 
     <section
       id="contact"
-      class="mt-10 mb-0 grid scroll-mt-24 grid-cols-1 items-end gap-10 rounded-[14px] bg-ink px-6 py-8 text-[17px] leading-[1.65] text-[#e7e5e4] md:grid-cols-[minmax(0,1fr)_auto] md:p-14"
+      class="mt-10 mb-0 grid grid-cols-1 items-end gap-10 rounded-[14px] bg-ink px-6 py-8 text-[17px] leading-[1.65] text-[#e7e5e4] md:grid-cols-[minmax(0,1fr)_auto] md:p-14"
     >
       <div>
         <h2 class="contact-h2">Ask me how it's done<span class="text-brand">.</span></h2>
@@ -327,7 +327,7 @@ const topics = [
 
 .inline-link,
 .more-link {
-  @apply rounded-sm text-link underline decoration-[rgb(194_65_12/0.35)] decoration-1 underline-offset-[3px] transition-colors hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand;
+  @apply rounded-sm text-link underline decoration-[rgb(194_65_12/0.35)] decoration-1 underline-offset-[3px] transition-colors hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 }
 .more-link {
   @apply mt-[18px] inline-block text-[15px];

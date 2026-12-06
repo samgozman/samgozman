@@ -6,7 +6,13 @@ const props = defineProps<{
 }>()
 
 const createdAt = new Date(props.post.created_at)
-const dateLabel = `${createdAt.getDate()} ${createdAt.toLocaleString('en-GB', { month: 'short' })} ${createdAt.getFullYear()}`
+// UTC on both server and client, so hydration never disagrees about the day.
+const dateLabel = new Intl.DateTimeFormat('en-GB', {
+  day: 'numeric',
+  month: 'short',
+  year: 'numeric',
+  timeZone: 'UTC'
+}).format(createdAt)
 const readingMinutes = Math.max(1, Math.round(props.post.reading_time / 60))
 const keywords = (props.post.keywords ?? []).join(' · ')
 </script>
@@ -30,12 +36,12 @@ const keywords = (props.post.keywords ?? []).join(' · ')
              so the row is clickable everywhere, not just on the title. -->
         <NuxtLink
           :to="{ name: 'blog-slug', params: { slug: post.slug } }"
-          class="transition-colors group-hover:text-link focus-visible:outline-none after:absolute after:inset-0 after:rounded-sm focus-visible:after:outline-2 focus-visible:after:outline-brand focus-visible:after:outline-offset-2"
+          class="transition-colors group-hover:text-link focus-visible:outline-none after:absolute after:inset-0 after:rounded-sm focus-visible:after:outline-2 focus-visible:after:outline-link focus-visible:after:outline-offset-2"
         >
           {{ post.title }}
         </NuxtLink>
       </h2>
-      <p class="mt-2 text-body text-pretty">
+      <p class="mt-2 max-w-[46rem] text-body text-pretty">
         {{ post.description }}
       </p>
       <p class="mt-3 font-geist-mono text-[0.8125rem] text-muted tabular-nums">

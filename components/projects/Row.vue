@@ -32,6 +32,6 @@ defineProps<{
 @reference '../../assets/css/tailwind.css';
 
 .row-link {
-  @apply rounded-sm text-muted underline decoration-hairline decoration-1 underline-offset-[3px] transition-colors hover:text-ink hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand;
+  @apply rounded-sm text-muted underline decoration-hairline decoration-1 underline-offset-[3px] transition-colors hover:text-ink hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 }
 </style>

@@ -11,7 +11,8 @@ const appStoreLink =
   >
     <div>
       <p class="font-geist-mono text-[0.8125rem] leading-normal text-muted">
-        My own product · iOS &amp; macOS · 2025 – now
+        My own product · iOS &amp; macOS ·
+        <span class="whitespace-nowrap">2025 – now</span>
       </p>
       <h2 id="recurred-title" class="mt-1 mb-2 text-2xl font-semibold tracking-[-0.02em] text-ink">
         Recurred
@@ -56,6 +57,6 @@ const appStoreLink =
 @reference '../../assets/css/tailwind.css';
 
 .card-link {
-  @apply rounded-sm font-medium text-link underline decoration-link/35 decoration-1 underline-offset-[3px] transition-colors hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand;
+  @apply rounded-sm font-medium text-link underline decoration-link/35 decoration-1 underline-offset-[3px] transition-colors hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 }
 </style>

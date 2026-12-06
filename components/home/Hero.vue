@@ -50,7 +50,7 @@ const profiles = [
               :href="profile.href"
               target="_blank"
               :rel="externalLinkRel(profile.href)"
-              class="rounded-sm text-muted no-underline transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand"
+              class="rounded-sm text-muted no-underline transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
             >
               {{ profile.label }}
             </a>
@@ -75,7 +75,7 @@ const profiles = [
 @reference '../../assets/css/tailwind.css';
 
 .home-pill {
-  @apply inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-ink px-[1.125rem] text-[0.90625rem] font-medium text-white no-underline transition hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand active:translate-y-px motion-reduce:transition-none;
+  @apply inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-ink px-[1.125rem] text-[0.90625rem] font-medium text-white no-underline transition hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link active:translate-y-px motion-reduce:transition-none;
 }
 .home-pill .arrow {
   @apply transition-transform duration-200 motion-reduce:transition-none;

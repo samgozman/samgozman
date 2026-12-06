@@ -121,7 +121,7 @@ const goTo = (path: string) => clearError({ redirect: path })
 
 .err-btn {
   @apply inline-flex h-11 items-center justify-center gap-2 rounded-full px-5 font-medium transition;
-  @apply focus-visible:outline-2 focus-visible:outline-brand focus-visible:outline-offset-2;
+  @apply focus-visible:outline-2 focus-visible:outline-link focus-visible:outline-offset-2;
   @apply active:translate-y-px;
 }
 .err-btn--primary {

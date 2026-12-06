@@ -22,7 +22,12 @@ const parsedMarkdown = await parseMarkdown(props.value, {
 
 const publishedLabel = computed(() => {
   const d = props.createdAt
-  return `${d.getDate()} ${d.toLocaleString('en-GB', { month: 'short' })} ${d.getFullYear()}`
+  return new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC'
+  }).format(d)
 })
 </script>
 

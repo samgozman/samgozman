@@ -14,11 +14,11 @@ useSeoMeta({
   ogTitle: () => `Blog${pageSuffix.value} | Sam Gozman`,
   twitterTitle: () => `Blog${pageSuffix.value} | Sam Gozman`,
   description:
-    'Articles on backend engineering, Go, Node.js, Rust, distributed systems, and fintech by Sam Gozman, Engineering Team Lead and Senior Backend Engineer.',
+    'Writing by Sam Gozman, engineering manager and tech lead, on backend engineering in Go, Temporal, PostgreSQL, fintech and AI in engineering teams.',
   ogDescription:
-    'Articles on backend engineering, Go, Node.js, Rust, distributed systems, and fintech by Sam Gozman, Engineering Team Lead and Senior Backend Engineer.',
+    'Writing by Sam Gozman, engineering manager and tech lead, on backend engineering in Go, Temporal, PostgreSQL, fintech and AI in engineering teams.',
   twitterDescription:
-    'Articles on backend engineering, Go, Node.js, Rust, distributed systems, and fintech by Sam Gozman, Engineering Team Lead and Senior Backend Engineer.',
+    'Writing by Sam Gozman, engineering manager and tech lead, on backend engineering in Go, Temporal, PostgreSQL, fintech and AI in engineering teams.',
   twitterImageAlt: 'Blog | Sam Gozman'
 })
 
@@ -133,7 +133,7 @@ const pageHref = (n: number) => (n <= 1 ? '/blog' : `/blog/page/${n}`)
 .page-edge {
   @apply inline-flex items-center gap-2 min-h-11 px-4 rounded-full border border-hairline;
   @apply font-geist text-sm font-medium text-ink transition-colors;
-  @apply focus-visible:outline-2 focus-visible:outline-brand focus-visible:outline-offset-2;
+  @apply focus-visible:outline-2 focus-visible:outline-link focus-visible:outline-offset-2;
 }
 .page-edge:hover {
   @apply text-link border-link/40;
@@ -148,7 +148,7 @@ const pageHref = (n: number) => (n <= 1 ? '/blog' : `/blog/page/${n}`)
 .page-num {
   @apply relative inline-flex h-11 min-w-11 items-center justify-center px-2 rounded-md;
   @apply font-geist-mono text-sm text-muted tabular-nums transition-colors;
-  @apply focus-visible:outline-2 focus-visible:outline-brand focus-visible:outline-offset-2;
+  @apply focus-visible:outline-2 focus-visible:outline-link focus-visible:outline-offset-2;
 }
 .page-num:hover {
   @apply text-ink;

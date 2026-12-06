@@ -33,8 +33,8 @@ const gh = (repo: string) => `https://github.com/${repo}`
     <ElementsHeaderMax value="Projects." />
 
     <p class="max-w-[46rem] text-lg md:text-xl">
-      These are the products and tools I build alongside my day job. Several of them are closed
-      source, so each entry says what the thing does and why it exists rather than showing the code.
+      These are the products and tools I build alongside my day job. Recurred is closed source, so
+      for it and the rest alike, each entry says what the thing does and why it exists.
     </p>
 
     <div class="mt-10 max-w-[46rem] md:mt-12">

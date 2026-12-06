@@ -135,7 +135,7 @@ const dotClass = (r: RoundResult) =>
             ><span
               v-for="(s, j) in segs"
               :key="j"
-              :class="{ 'text-[#9a3412]': s.kind === 'kw', 'text-[#a8a29e]': s.kind === 'comment' }"
+              :class="{ 'text-[#9a3412]': s.kind === 'kw', 'text-muted': s.kind === 'comment' }"
               v-text="s.text"
             ></span
           ></span>
@@ -187,7 +187,7 @@ const dotClass = (r: RoundResult) =>
 @reference '../../assets/css/tailwind.css';
 
 .code-line {
-  @apply block w-full cursor-pointer border-l-[3px] border-transparent pr-[18px] text-left text-[#292524] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-brand motion-reduce:transition-none;
+  @apply block min-h-6 w-full cursor-pointer border-l-[3px] border-transparent pr-[18px] text-left text-[#292524] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-link motion-reduce:transition-none;
 }
 .code-line:not([aria-disabled='true']):hover {
   @apply border-hairline bg-[#fafaf9];
@@ -215,11 +215,11 @@ const dotClass = (r: RoundResult) =>
 }
 
 .game-link {
-  @apply cursor-pointer rounded-sm text-link underline decoration-[rgb(194_65_12/0.35)] decoration-1 underline-offset-[3px] transition-colors hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand;
+  @apply cursor-pointer rounded-sm text-link underline decoration-[rgb(194_65_12/0.35)] decoration-1 underline-offset-[3px] transition-colors hover:decoration-current focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 }
 
 .game-pill {
-  @apply inline-flex h-10 cursor-pointer items-center gap-2 rounded-full bg-ink px-[1.125rem] text-[0.90625rem] font-medium text-white transition hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand active:translate-y-px motion-reduce:transition-none;
+  @apply inline-flex h-10 cursor-pointer items-center gap-2 rounded-full bg-ink px-[1.125rem] text-[0.90625rem] font-medium text-white transition hover:bg-black focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link active:translate-y-px motion-reduce:transition-none;
 }
 .game-pill .arrow {
   @apply transition-transform duration-200 motion-reduce:transition-none;

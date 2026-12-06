@@ -37,6 +37,6 @@ const isExternal = (to: string) => /^https?:\/\//.test(to)
 @reference '../../assets/css/tailwind.css';
 
 .item-title {
-  @apply rounded-sm text-lg font-semibold tracking-[-0.01em] text-ink no-underline transition-colors hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand;
+  @apply rounded-sm text-lg font-semibold tracking-[-0.01em] text-ink no-underline transition-colors hover:text-link focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link;
 }
 </style>

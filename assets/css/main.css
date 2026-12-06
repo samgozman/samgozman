@@ -27,6 +27,17 @@ html {
 /* The page canvas (bg-canvas on <body>) also backs iOS's rubber-band overscroll. */
 html {
   background-color: #fbfaf8;
+  /* Anchors and focused elements land below the sticky header: two rows on phones, one from sm. */
+  scroll-padding-top: 7.75rem;
+}
+@media (min-width: 640px) {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+}
+/* The Recurred pages have their own header and keep the browser default. */
+html:has(body[data-canvas='recurred']) {
+  scroll-padding-top: 0;
 }
 
 /*

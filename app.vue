@@ -17,7 +17,7 @@ useHead({
 useSchemaOrg([
   definePerson({
     name: 'Sam Gozman',
-    image: `${baseUrl}/img/sam.jpg`,
+    image: `${baseUrl}/img/sam-square.jpg`,
     url: baseUrl,
     jobTitle: 'Engineering Manager & Tech Lead',
     description:

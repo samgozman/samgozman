@@ -14,11 +14,11 @@ const profiles = [
     <div class="text-[17px] leading-[1.65]">
       <div class="mb-[22px] flex items-center gap-3.5 md:mb-[30px]">
         <img
-          src="/img/sam.jpg"
-          width="900"
-          height="900"
+          src="/img/sam-square.jpg"
+          width="800"
+          height="800"
           alt=""
-          class="size-14 flex-none rounded-[14px] object-cover object-[48%_32%] md:hidden"
+          class="size-14 flex-none rounded-[14px] object-cover md:hidden"
         />
         <p class="m-0 font-geist-mono text-[13px] leading-[1.45] font-medium text-muted">
           <span class="block font-geist text-[15px] leading-[1.3] font-semibold text-ink">
@@ -68,10 +68,10 @@ const profiles = [
     <figure class="m-0 hidden md:block">
       <img
         src="/img/sam.jpg"
-        width="900"
-        height="900"
+        width="800"
+        height="1000"
         alt="Portrait of Sam Gozman"
-        class="block aspect-[4/5] w-full rounded-lg object-cover object-[48%_30%]"
+        class="block aspect-[4/5] w-full rounded-lg object-cover"
       />
     </figure>
   </div>

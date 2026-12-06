@@ -35,11 +35,11 @@ onUnmounted(() => observer?.disconnect())
 
     <div class="flex items-center gap-3.5">
       <img
-        src="/img/sam.jpg"
+        src="/img/sam-square.jpg"
         width="56"
         height="56"
         alt=""
-        class="size-14 shrink-0 rounded-[14px] object-cover object-[48%_32%]"
+        class="size-14 shrink-0 rounded-[14px] object-cover"
       />
       <div class="leading-snug">
         <p class="font-geist-mono text-[13px] text-muted">Written by</p>

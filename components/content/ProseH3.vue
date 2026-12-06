@@ -1,5 +1,5 @@
 <template>
-  <h3 :id="id" class="leading-tight">
+  <h3 :id="id" class="relative leading-tight">
     <LinkAnchor v-if="generate" :id="id" />
     <span v-html="processedSlotContent" />
   </h3>
@@ -11,7 +11,11 @@ import { computed, useRuntimeConfig } from '#imports'
 const props = defineProps<{ id?: string }>()
 
 const { headings } = useRuntimeConfig().public.mdc
-const generate = computed(() => props.id && headings?.anchorLinks?.h3)
+// MDC's anchorLinks is either `true` (every heading) or a per-level map like { h2: true }.
+const generate = computed(() => {
+  const links = headings?.anchorLinks as boolean | Record<string, boolean> | undefined
+  return Boolean(props.id) && (links === true || (typeof links === 'object' && Boolean(links?.h3)))
+})
 
 const slots = useSlots()
 

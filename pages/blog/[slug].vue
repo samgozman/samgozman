@@ -1,95 +1,85 @@
 <script setup lang="ts">
-import { ref } from 'vue'
-
-const md = ref<string>()
-const createdAt = ref<Date>(new Date())
-const title = ref<string>('')
+const articleEl = ref<HTMLElement | null>(null)
 
 const route = useRoute()
-const pageURL = `${useRuntimeConfig().public.baseUrl}${route.fullPath}`
+const { baseUrl } = useRuntimeConfig().public
 const slug = route.params.slug as string
+// Only real slugs reach the data layer; anything else (encoded slashes, dots, query marks) 404s.
+if (!/^[a-z0-9-]+$/.test(slug)) {
+  throw createError({ statusCode: 404, statusMessage: 'Page Not Found', fatal: true })
+}
+const pageURL = `${baseUrl}/blog/${slug}`
 
-const { error, data } = await useAsyncData<any, any, PostResponse>(
-  `blog-post-${slug}`,
-  async (context) => {
-    if (!slug) {
-      throw createError({
-        statusCode: 404,
-        statusMessage: 'Page Not Found'
-      })
-    }
+const { data: post, error } = await useFetch(`/api/posts/${slug}`, { key: `post-${slug}` })
 
-    const res = await BloggyApi.getPostBySlug(slug)
-    if (!res.ok) {
-      throw createError({
-        statusCode: 404,
-        statusMessage: 'Page Not Found'
-      })
-    }
-
-    return res
-  }
-)
-
-if (error.value) {
-  showError(error.value)
+if (error.value || !post.value) {
+  throw createError({ statusCode: 404, statusMessage: 'Page Not Found', fatal: true })
 }
 
-if (data.value) {
-  md.value = data.value.content
-  createdAt.value = new Date(data.value.created_at)
-  title.value = data.value.title
+const p = post.value
 
-  useSeoMeta({
-    ogUrl: `${useRuntimeConfig().public.baseUrl}${useRoute().path}`,
-    title: `${data.value.title} | Sam Gozman`,
-    ogType: 'article',
-    ogTitle: `${data.value.title} | Sam Gozman`,
-    twitterTitle: `${data.value.title} | Sam Gozman`,
-    description: data.value.description,
-    ogDescription: data.value.description,
-    twitterDescription: data.value.description,
-    twitterImageAlt: `${data.value.title} | Sam Gozman`,
-    articlePublishedTime: createdAt.value.toISOString(),
-    articleModifiedTime: data.value.updated_at,
-    articleTag: data.value.keywords,
-    articleAuthor: ['Sam Gozman']
+useHead({
+  // A clean Markdown copy of the post for AI tools and readers that prefer plain text.
+  link: [{ rel: 'alternate', type: 'text/markdown', href: `/blog/${slug}.md` }]
+})
+
+useSeoMeta({
+  ogUrl: pageURL,
+  title: `${p.title} | Sam Gozman`,
+  ogType: 'article',
+  ogTitle: `${p.title} | Sam Gozman`,
+  twitterTitle: `${p.title} | Sam Gozman`,
+  description: p.description,
+  ogDescription: p.description,
+  twitterDescription: p.description,
+  twitterImageAlt: `${p.title} | Sam Gozman`,
+  articlePublishedTime: p.createdAt,
+  articleModifiedTime: p.updatedAt,
+  articleTag: p.keywords,
+  articleAuthor: [baseUrl]
+})
+
+// BlogPosting with no explicit author: nuxt-schema-org then links it to the site identity
+// (the Person defined in app.vue), so every post is attributed to the same Sam Gozman.
+useSchemaOrg([
+  defineArticle({
+    '@type': 'BlogPosting',
+    headline: p.title,
+    description: p.description,
+    datePublished: p.createdAt,
+    dateModified: p.updatedAt,
+    keywords: p.keywords,
+    wordCount: p.wordCount,
+    timeRequired: `PT${Math.max(1, Math.round(p.readingTime / 60))}M`
+  }),
+  defineBreadcrumb({
+    itemListElement: [
+      { name: 'Home', item: '/' },
+      { name: 'Writing', item: '/blog' },
+      { name: p.title, item: `/blog/${slug}` }
+    ]
   })
+])
 
-  // BlogPosting structured data + breadcrumb trail so Google (and AI answer
-  // engines) can attribute the article, its dates, author and topic.
-  useSchemaOrg([
-    defineArticle({
-      '@type': 'BlogPosting',
-      headline: data.value.title,
-      description: data.value.description,
-      datePublished: data.value.created_at,
-      dateModified: data.value.updated_at,
-      author: { '@type': 'Person', name: 'Sam Gozman', url: useRuntimeConfig().public.baseUrl },
-      keywords: data.value.keywords,
-      // reading_time is provided in seconds; expose as an ISO-8601 duration.
-      timeRequired: data.value.reading_time
-        ? `PT${Math.max(1, Math.round(data.value.reading_time / 60))}M`
-        : undefined
-    }),
-    defineBreadcrumb({
-      itemListElement: [
-        { name: 'Home', item: '/' },
-        { name: 'Blog', item: '/blog' },
-        { name: data.value.title, item: useRoute().path }
-      ]
-    })
-  ])
-
-  defineOgImage('BlogPost', {
-    title: data.value.title
-  })
-}
+defineOgImage('BlogPost', { title: p.title })
 </script>
 
 <template>
   <div class="max-w-fit">
-    <MarkdownView v-if="md" :id="slug" :value="md" :created-at="createdAt" />
-    <LazyBlogComments v-if="pageURL" :page-url="pageURL" :page-slug="slug" :page-title="title" />
+    <BlogReadingProgress
+      :target="articleEl"
+      :post="slug"
+      :minutes="Math.max(1, Math.round(p.readingTime / 60))"
+    />
+    <div ref="articleEl">
+      <MarkdownView
+        :id="slug"
+        :value="p.content"
+        :created-at="p.createdAt"
+        :updated-at="p.updatedAt"
+      />
+    </div>
+    <BlogFollowCard :post="slug" />
+    <LazyBlogComments v-if="pageURL" :page-url="pageURL" :page-slug="slug" :page-title="p.title" />
   </div>
 </template>

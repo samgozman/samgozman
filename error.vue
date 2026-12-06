@@ -78,34 +78,56 @@ const goTo = (path: string) => clearError({ redirect: path })
   </NuxtLayout>
 
   <NuxtLayout v-else name="default">
-    <div class="min-h-[60vh] flex flex-col items-center justify-center text-center px-4">
-      <h1 class="font-black font-poppins text-8xl md:text-9xl text-primary leading-none">
+    <div
+      class="min-h-[60vh] flex flex-col items-center justify-center bg-canvas px-4 py-12 text-center font-geist text-body"
+    >
+      <h1
+        class="font-geist text-8xl md:text-9xl font-semibold tracking-tighter text-brand leading-none tabular-nums"
+      >
         {{ error?.statusCode ?? 404 }}
       </h1>
 
       <template v-if="isNotFound">
-        <p class="mt-4 text-2xl md:text-3xl font-bold font-poppins">
-          Well, this is awkward<span class="text-primary">.</span>
+        <p class="mt-5 text-2xl md:text-3xl font-semibold tracking-tight text-ink text-balance">
+          Well, this is awkward<span class="text-brand">.</span>
         </p>
-        <p class="mt-3 max-w-md text-base-content/70">
+        <p class="mt-3 max-w-md text-pretty">
           That page wandered off somewhere — a few older posts have been retired over the years.
           Good news: the blog is alive and well, with fresh writing.
         </p>
       </template>
 
       <template v-else>
-        <p class="mt-4 text-2xl md:text-3xl font-bold font-poppins">
-          {{ error?.statusMessage || 'Something went wrong' }}<span class="text-primary">.</span>
+        <p class="mt-5 text-2xl md:text-3xl font-semibold tracking-tight text-ink text-balance">
+          {{ error?.statusMessage || 'Something went wrong' }}<span class="text-brand">.</span>
         </p>
-        <p class="mt-3 max-w-md text-base-content/70">
+        <p class="mt-3 max-w-md text-pretty">
           An unexpected error tripped us up. Try the blog or head back home.
         </p>
       </template>
 
       <div class="mt-8 flex flex-col sm:flex-row gap-3">
-        <button class="btn btn-primary" @click="goTo('/blog')">Explore the blog →</button>
-        <button class="btn btn-ghost" @click="goTo('/')">Back home</button>
+        <button type="button" class="err-btn err-btn--primary" @click="goTo('/blog')">
+          Explore the blog <span aria-hidden="true">→</span>
+        </button>
+        <button type="button" class="err-btn err-btn--ghost" @click="goTo('/')">Back home</button>
       </div>
     </div>
   </NuxtLayout>
 </template>
+
+<style scoped>
+@reference './assets/css/tailwind.css';
+
+.err-btn {
+  @apply inline-flex h-11 items-center justify-center gap-2 rounded-full px-5 font-medium transition;
+  @apply focus-visible:outline-2 focus-visible:outline-link focus-visible:outline-offset-2;
+  @apply active:translate-y-px;
+}
+.err-btn--primary {
+  @apply bg-ink text-white hover:bg-black;
+}
+.err-btn--ghost {
+  @apply border border-hairline text-ink hover:border-ink/30;
+}
+</style>

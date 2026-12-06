@@ -110,11 +110,24 @@
    */
   --font-sans: ui-sans-serif, system-ui, sans-serif;
   --font-poppins: 'Poppins', sans-serif;
+  /* The main site's type and palette (layouts/default.vue applies them, so the Recurred pages,
+     which use font-sans and their own rc-* colors, are untouched). A warm off-white canvas,
+     near-black ink, and the brand orange used as a signal: `brand` for marks and punctuation,
+     `link` (same family, 5.2:1 on the canvas) for small text that has to stay readable. */
+  --font-geist: 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --font-geist-mono: 'Geist Mono', ui-monospace, monospace;
+  --color-canvas: #fbfaf8;
+  --color-ink: #1c1917;
+  --color-body: #44403c;
+  --color-muted: #78716c;
+  --color-hairline: #e7e5e4;
+  --color-brand: #f97316;
+  --color-link: #c2410c;
   /* Warm-tinted elevation for the signature card lift: a faint orange glow over
      a neutral depth shadow. The violet variant is the same lift recolored. */
   --shadow-lift: 0 12px 24px -10px rgb(249 115 22 / 0.18), 0 6px 12px -6px rgb(31 41 55 / 0.1);
-  --shadow-lift-violet: 0 12px 24px -10px rgb(100 85 224 / 0.22),
-    0 6px 12px -6px rgb(31 41 55 / 0.1);
+  --shadow-lift-violet:
+    0 12px 24px -10px rgb(100 85 224 / 0.22), 0 6px 12px -6px rgb(31 41 55 / 0.1);
   /* Recurred's dark landing (layouts/recurred.vue): the field the app's own art and the 3D
      device renders sit on, its raised surfaces, hairlines and text, and the app's accent pair. */
   --color-rc-bg: #07060f;

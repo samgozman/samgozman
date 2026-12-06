@@ -66,7 +66,11 @@ defineOgImage('BlogPost', { title: p.title })
 
 <template>
   <div class="max-w-fit">
-    <BlogReadingProgress :target="articleEl" />
+    <BlogReadingProgress
+      :target="articleEl"
+      :post="slug"
+      :minutes="Math.max(1, Math.round(p.readingTime / 60))"
+    />
     <div ref="articleEl">
       <MarkdownView
         :id="slug"
@@ -75,6 +79,7 @@ defineOgImage('BlogPost', { title: p.title })
         :updated-at="p.updatedAt"
       />
     </div>
+    <BlogFollowCard :post="slug" />
     <LazyBlogComments v-if="pageURL" :page-url="pageURL" :page-slug="slug" :page-title="p.title" />
   </div>
 </template>

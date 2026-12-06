@@ -1,5 +1,5 @@
 export function addColorPunctuationToHtmlString(value: string) {
-  return value.replace(/([.,;:!?&*$'])/g, '<span class="text-primary">$1</span>')
+  return value.replace(/([.,;:!?&*$])/g, '<span class="text-primary">$1</span>')
 }
 
 export function addColorPunctuationForLastSignToHtmlString(value: string) {

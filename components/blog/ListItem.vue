@@ -6,55 +6,42 @@ const props = defineProps<{
 }>()
 
 const createdAt = new Date(props.post.created_at)
-const readingTime = Math.floor(props.post.reading_time / 60)
-const readingTimeSeconds = props.post.reading_time % 60
+const dateLabel = `${createdAt.getDate()} ${createdAt.toLocaleString('en-GB', { month: 'short' })} ${createdAt.getFullYear()}`
+const readingMinutes = Math.max(1, Math.round(props.post.reading_time / 60))
+const keywords = (props.post.keywords ?? []).join(' · ')
 </script>
 
 <template>
-  <div
-    class="card relative hover:shadow-lift compact bg-base-100 flex flex-col sm:flex-row transition duration-500 ease-in-out transform hover:-translate-y-1 hover:scale-[1.02]"
+  <article
+    class="group relative border-b border-hairline py-6 sm:grid sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-6"
   >
-    <!-- Left Section -->
-    <div
-      class="p-1 md:p-4 flex justify-between sm:justify-start sm:gap-2 items-center sm:flex-col sm:items-center"
+    <time
+      :datetime="post.created_at"
+      class="block font-geist-mono text-sm text-muted tabular-nums sm:pt-1.5"
     >
-      <p
-        class="text-base-content/80 text-2xl font-black font-poppins uppercase tabular-nums"
-      >
-        {{ `${createdAt.getDate()} ${createdAt.toLocaleString('en-GB', { month: 'short' })}` }}
-      </p>
-      <p
-        class="text-base-content/20 text-2xl sm:text-4xl font-poppins font-semibold tabular-nums"
-      >
-        {{ createdAt.getFullYear() }}
-      </p>
-    </div>
+      {{ dateLabel }}
+    </time>
 
-    <!-- Middle Section -->
-    <div class="flex-1 p-1 md:p-4 flex flex-col justify-center">
-      <!-- The after: pseudo-element stretches the link over the whole card,
-           so the lifting card is clickable everywhere, not just on the title. -->
-      <NuxtLink
-        :to="{ name: 'blog-slug', params: { slug: post.slug } }"
-        class="card-title text-primary font-poppins text-2xl font-semibold hover:underline after:absolute after:inset-0"
+    <div class="mt-1.5 sm:mt-0">
+      <h2
+        class="text-ink text-xl sm:text-[1.375rem] font-semibold tracking-tight leading-snug text-balance"
       >
-        {{ post.title }}
-      </NuxtLink>
-      <p class="text-base-content/80 text-left">
+        <!-- The after: pseudo-element stretches the link over the whole row,
+             so the row is clickable everywhere, not just on the title. -->
+        <NuxtLink
+          :to="{ name: 'blog-slug', params: { slug: post.slug } }"
+          class="transition-colors group-hover:text-link focus-visible:outline-none after:absolute after:inset-0 after:rounded-sm focus-visible:after:outline-2 focus-visible:after:outline-brand focus-visible:after:outline-offset-2"
+        >
+          {{ post.title }}
+        </NuxtLink>
+      </h2>
+      <p class="mt-2 text-body text-pretty">
         {{ post.description }}
       </p>
-      <div class="flex flex-wrap gap-2 mt-1">
-        <div v-for="(keyword, index) in post.keywords" :key="index" class="badge text-sm">
-          {{ keyword }}
-        </div>
-      </div>
-    </div>
-
-    <!-- Right Section -->
-    <div class="p-4 flex flex-col justify-end items-end">
-      <p class="text-sm text-gray-700 tabular-nums whitespace-nowrap">
-        {{ readingTime }}m {{ readingTimeSeconds }}s read
+      <p class="mt-3 font-geist-mono text-[0.8125rem] text-muted tabular-nums">
+        <span class="whitespace-nowrap">{{ readingMinutes }} min read</span>
+        <template v-if="keywords"> · {{ keywords }}</template>
       </p>
     </div>
-  </div>
+  </article>
 </template>

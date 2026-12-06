@@ -7,7 +7,7 @@ const profiles = [
 </script>
 
 <template>
-  <footer class="container mx-auto mt-16 max-w-6xl px-5 md:px-8">
+  <footer class="container mx-auto mt-12 max-w-6xl px-5 md:px-8">
     <div
       class="flex flex-col gap-8 border-t border-hairline py-10 text-[0.9375rem] sm:flex-row sm:items-end sm:justify-between"
     >

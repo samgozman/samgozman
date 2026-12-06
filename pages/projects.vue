@@ -108,10 +108,6 @@ const gh = (repo: string) => `https://github.com/${repo}`
           sources, uses AI to pick out the relevant items and shorten them, and posts the result.
           Built as a proof of concept in Go with PostgreSQL.
         </ProjectsRow>
-        <ProjectsRow when="2023" title="Hopa Bot">
-          A small Telegram bot built around a running joke in the local developer community. Written
-          in Go, with Redis for rate limiting and the OpenAI API.
-        </ProjectsRow>
         <ProjectsRow
           when="2023"
           title="RVP"

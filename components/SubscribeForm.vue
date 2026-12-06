@@ -72,11 +72,14 @@ const onInputFocus = () => {
         type="email"
         required
         placeholder="Enter your email"
-        class="input input-bordered join-item min-w-0"
+        class="input input-bordered join-item min-w-0 bg-white"
         v-model="email"
         @focus="onInputFocus"
       />
-      <button class="btn btn-primary join-item text-base-100" :disabled="submitting">
+      <button
+        class="btn join-item border-ink bg-ink text-white hover:border-black hover:bg-black"
+        :disabled="submitting"
+      >
         <span v-if="submitting" class="loading loading-spinner loading-sm"></span>
         <span v-else>Subscribe</span>
       </button>

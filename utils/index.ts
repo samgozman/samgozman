@@ -22,8 +22,12 @@ export function isEndorsedUrl(href: string): boolean {
     return false
   }
   if (ENDORSED_HOSTS.has(url.hostname)) return true
-  if (url.hostname === 'github.com') {
-    return url.pathname.split('/').filter(Boolean)[0]?.toLowerCase() === 'samgozman'
+  // Sam's own profiles: followed links, so search engines tie them to this site.
+  const firstSegment = (n: number) =>
+    url.pathname.split('/').filter(Boolean)[n]?.toLowerCase() === 'samgozman'
+  if (url.hostname === 'github.com' || url.hostname === 't.me') return firstSegment(0)
+  if (url.hostname === 'www.linkedin.com' || url.hostname === 'linkedin.com') {
+    return url.pathname.split('/').filter(Boolean)[0] === 'in' && firstSegment(1)
   }
   return false
 }

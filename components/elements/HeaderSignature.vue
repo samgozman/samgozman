@@ -9,5 +9,5 @@ const processed = computed(() => {
 </script>
 
 <template>
-  <span class="text-xl font-semibold font-poppins" v-html="processed"></span>
+  <span class="font-poppins text-xl font-semibold text-ink" v-html="processed"></span>
 </template>

@@ -4,84 +4,95 @@
 const route = useRoute()
 const isActive = (prefix: string) =>
   prefix === '/' ? route.path === '/' : route.path.startsWith(prefix)
-const sectionClass = (prefix: string) => (isActive(prefix) ? 'nav-active' : undefined)
 
 const links = [
   { name: 'index', prefix: '/', label: 'About' },
-  { name: 'blog', prefix: '/blog', label: 'Blog' },
+  { name: 'blog', prefix: '/blog', label: 'Writing' },
   { name: 'projects', prefix: '/projects', label: 'Projects' }
 ]
 </script>
 
 <template>
-  <!-- Mobile: two-tier header. Row 1 = signature + Subscribe, Row 2 = full-width
-       nav tabs. No hamburger — four links fit comfortably on every phone. -->
-  <div class="sm:hidden px-2 pt-2">
-    <div class="flex items-center justify-between px-2 py-1">
-      <span class="text-xl select-none">
-        <ElementsHeaderSignature value="gozman." />
-      </span>
-      <NuxtLink class="btn btn-sm" :to="{ name: 'subscription' }">Subscribe</NuxtLink>
-    </div>
-    <nav class="mt-2 flex border-t border-base-200 font-poppins font-medium">
-      <NuxtLink
-        v-for="link in links"
-        :key="link.name"
-        :to="{ name: link.name }"
-        class="mobile-nav-link flex-auto px-1 py-3 text-center"
-        :class="{ 'mobile-nav-active': isActive(link.prefix) }"
-      >
-        {{ link.label }}
-      </NuxtLink>
-      <RecurredNavMark class="mobile-nav-link flex-auto px-1 py-3 text-center" />
-    </nav>
-  </div>
+  <!-- Row 1 on every screen: wordmark, the section links from sm up, and the contact button. -->
+  <div class="flex h-16 items-center justify-between gap-6 sm:h-[4.25rem]">
+    <NuxtLink :to="{ name: 'index' }" class="select-none" aria-label="Sam Gozman, home">
+      <ElementsHeaderSignature value="gozman." />
+    </NuxtLink>
 
-  <!-- Desktop: unchanged daisyUI navbar. -->
-  <div class="navbar hidden sm:flex sm:p-4">
-    <div class="navbar-start">
-      <span class="text-xl select-none">
-        <ElementsHeaderSignature value="gozman." />
-      </span>
-    </div>
-    <div class="navbar-center">
-      <ul class="menu menu-horizontal gap-1 font-poppins font-medium">
+    <nav class="hidden sm:block" aria-label="Main">
+      <ul class="flex items-center gap-7 text-[0.9375rem] font-medium">
         <li v-for="link in links" :key="link.name">
-          <NuxtLink :to="{ name: link.name }" :class="sectionClass(link.prefix)">{{
-            link.label
-          }}</NuxtLink>
+          <NuxtLink
+            :to="{ name: link.name }"
+            class="nav-link"
+            :class="{ 'nav-active': isActive(link.prefix) }"
+            :aria-current="isActive(link.prefix) ? 'page' : undefined"
+          >
+            {{ link.label }}
+          </NuxtLink>
         </li>
         <li>
-          <RecurredNavMark class="hover:bg-[#6455E0]/10" />
+          <RecurredNavMark class="nav-link" />
         </li>
       </ul>
-    </div>
-    <div class="navbar-end">
-      <NuxtLink class="btn" :to="{ name: 'subscription' }">Subscribe</NuxtLink>
-    </div>
+    </nav>
+
+    <NuxtLink to="/#contact" class="contact-pill">
+      Get in touch <span aria-hidden="true" class="arrow">→</span>
+    </NuxtLink>
   </div>
+
+  <!-- Phones: the sections as a row of tabs under the wordmark. No hamburger, four links fit. -->
+  <nav
+    class="-mx-1 flex border-t border-hairline text-[0.9375rem] font-medium sm:hidden"
+    aria-label="Main"
+  >
+    <NuxtLink
+      v-for="link in links"
+      :key="link.name"
+      :to="{ name: link.name }"
+      class="tab flex-auto px-1 py-3 text-center"
+      :class="{ 'tab-active': isActive(link.prefix) }"
+      :aria-current="isActive(link.prefix) ? 'page' : undefined"
+    >
+      {{ link.label }}
+    </NuxtLink>
+    <RecurredNavMark class="tab flex-auto px-1 py-3 text-center" />
+  </nav>
 </template>
 
 <style scoped>
-/* Tailwind v4: @reference so @apply can resolve daisyUI's text-primary. */
 @reference '../assets/css/tailwind.css';
-.menu .nav-active {
-  @apply text-primary font-semibold;
+
+.nav-link {
+  @apply relative pb-1 text-muted transition-colors duration-200 hover:text-ink;
+}
+.nav-active {
+  @apply text-ink;
+}
+.nav-active::after {
+  content: '';
+  @apply absolute inset-x-0 -bottom-0.5 h-[2px] rounded-full bg-brand;
 }
 
-/* Mobile nav tabs: quiet by default, brand-orange with a short underline when
-   the section is active. */
-.mobile-nav-link {
-  @apply relative text-base-content/60 transition-colors;
+.contact-pill {
+  @apply inline-flex h-10 shrink-0 items-center gap-2 rounded-full bg-ink px-[1.125rem] text-[0.90625rem] font-medium text-white transition hover:bg-black active:translate-y-px max-sm:h-9 max-sm:px-3.5 max-sm:text-sm;
 }
-.mobile-nav-link:hover {
-  @apply text-base-content;
+.contact-pill .arrow {
+  @apply transition-transform duration-200;
 }
-.mobile-nav-active {
-  @apply text-primary font-semibold;
+.contact-pill:hover .arrow {
+  @apply translate-x-0.5;
 }
-.mobile-nav-active::after {
+
+.tab {
+  @apply relative text-muted transition-colors hover:text-ink;
+}
+.tab-active {
+  @apply text-ink;
+}
+.tab-active::after {
   content: '';
-  @apply absolute bottom-0 left-1/2 h-[3px] w-6 -translate-x-1/2 rounded-full bg-primary;
+  @apply absolute bottom-0 left-1/2 h-[2px] w-6 -translate-x-1/2 rounded-full bg-brand;
 }
 </style>

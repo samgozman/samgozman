@@ -81,7 +81,7 @@ const gh = (repo: string) => `https://github.com/${repo}`
         </ProjectsRow>
         <ProjectsRow
           when="2024 – 2026"
-          title="go-bloggy"
+          title="go-bloggy (archived)"
           :links="[
             { label: 'Backend', href: gh('samgozman/go-bloggy') },
             { label: 'Frontend', href: gh('samgozman/samgozman') }

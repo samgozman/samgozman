@@ -37,7 +37,11 @@ const links = [
       </ul>
     </nav>
 
-    <NuxtLink to="/#contact" class="contact-pill">
+    <NuxtLink
+      to="/#contact"
+      class="contact-pill"
+      v-bind="clickEvent('contact-jump', { placement: 'nav' })"
+    >
       Get in touch <span aria-hidden="true" class="arrow">→</span>
     </NuxtLink>
   </div>

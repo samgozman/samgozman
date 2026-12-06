@@ -285,16 +285,30 @@ const topics = [
         </ul>
       </div>
       <div>
-        <a href="mailto:sam@gozman.space" class="mail-pill">
+        <a
+          href="mailto:sam@gozman.space"
+          class="mail-pill"
+          v-bind="profileClickEvent('mailto:sam@gozman.space', 'contact')"
+        >
           sam@gozman.space <span aria-hidden="true" class="arrow">→</span>
         </a>
         <p class="mt-3.5 mb-0 text-sm md:text-right">
           or
-          <a :href="linkedIn" target="_blank" :rel="externalLinkRel(linkedIn)" class="contact-alt"
+          <a
+            :href="linkedIn"
+            target="_blank"
+            :rel="externalLinkRel(linkedIn)"
+            class="contact-alt"
+            v-bind="profileClickEvent(linkedIn, 'contact')"
             >LinkedIn</a
           >
           ·
-          <a :href="telegram" target="_blank" :rel="externalLinkRel(telegram)" class="contact-alt"
+          <a
+            :href="telegram"
+            target="_blank"
+            :rel="externalLinkRel(telegram)"
+            class="contact-alt"
+            v-bind="profileClickEvent(telegram, 'contact')"
             >Telegram</a
           >
         </p>

@@ -59,8 +59,17 @@ function segments(line: string): Segment[] {
 }
 const lines = computed(() => round.value.code.map(segments))
 
+// Umami: one game-start per page view (the first click), a game-round per answered round,
+// game-complete with the score, and game-replay when a visitor asks for four more.
+let started = false
+let decksPlayed = 1
+
 function pick(n: number) {
   if (revealed.value) return
+  if (!started) {
+    started = true
+    trackEvent('game-start')
+  }
   const r = round.value
   if (r.bug.includes(n)) {
     rightLines.value = [n]
@@ -81,6 +90,11 @@ function reveal(result: RoundResult, text: string) {
   results.value[index.value] = result
   lead.value = text
   revealed.value = true
+  trackEvent('game-round', {
+    bug: round.value.brief,
+    result: result === 'done' ? 'first-try' : tries.value >= 2 ? 'missed' : 'second-try'
+  })
+  if (isLast.value) trackEvent('game-complete', { score: score.value, deck: decksPlayed })
 }
 
 function startRound(i: number) {
@@ -102,6 +116,8 @@ function playAgain() {
   score.value = 0
   results.value = Array(PER_GAME).fill(null)
   deck.value = dealNewDeck()
+  decksPlayed++
+  trackEvent('game-replay', { deck: decksPlayed })
   startRound(0)
 }
 
@@ -199,6 +215,7 @@ const dotClass = (r: RoundResult) =>
             href="https://www.linkedin.com/in/samgozman/"
             target="_blank"
             :rel="externalLinkRel('https://www.linkedin.com/in/samgozman/')"
+            v-bind="profileClickEvent('https://www.linkedin.com/in/samgozman/', 'game')"
             class="game-link"
             >Follow me on LinkedIn for new posts →</a
           >

@@ -41,7 +41,11 @@ const profiles = [
       </p>
 
       <div class="flex flex-wrap items-center gap-[18px] text-[15px] md:gap-[26px]">
-        <a href="#contact" class="home-pill">
+        <a
+          href="#contact"
+          class="home-pill"
+          v-bind="clickEvent('contact-jump', { placement: 'hero' })"
+        >
           Get in touch <span aria-hidden="true" class="arrow">→</span>
         </a>
         <ul class="m-0 flex list-none gap-5 p-0">
@@ -50,6 +54,7 @@ const profiles = [
               :href="profile.href"
               target="_blank"
               :rel="externalLinkRel(profile.href)"
+              v-bind="profileClickEvent(profile.href, 'hero')"
               class="rounded-sm text-muted no-underline transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
             >
               {{ profile.label }}

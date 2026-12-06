@@ -20,6 +20,7 @@ const profiles = [
               :href="p.href"
               target="_blank"
               :rel="externalLinkRel(p.href)"
+              v-bind="profileClickEvent(p.href, 'footer')"
               class="text-muted transition-colors hover:text-ink"
               >{{ p.label }}</a
             >
@@ -34,6 +35,7 @@ const profiles = [
             href="https://www.linkedin.com/in/samgozman/"
             target="_blank"
             :rel="externalLinkRel('https://www.linkedin.com/in/samgozman/')"
+            v-bind="profileClickEvent('https://www.linkedin.com/in/samgozman/', 'footer-follow')"
             class="text-link underline decoration-link/35 underline-offset-[3px] transition-colors hover:decoration-link"
             >LinkedIn</a
           >

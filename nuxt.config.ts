@@ -20,6 +20,8 @@ export default defineNuxtConfig({
   },
   nitro: {
     preset: 'bun',
+    // Blog posts are Markdown files in /posts, bundled with the server (see server/utils/posts.ts).
+    serverAssets: [{ baseName: 'posts', dir: '../posts' }],
     externals: {
       inline: ['vue']
     },
@@ -43,20 +45,13 @@ export default defineNuxtConfig({
   sitemap: {
     sitemaps: {
       pages: {
-        exclude: [
-          '/admin/**',
-          '/subscription/confirm',
-          '/subscription/unsubscribe',
-          '/subscription/success',
-          '/apps/recurred/**'
-        ],
+        exclude: ['/apps/recurred/**'],
         sources: ['/api/__sitemap__/urls'],
         // Static pages: their lastmod tracks the build. /blog and blog posts are
         // supplied by the source endpoint above so their lastmod can follow content.
         urls: () => [
           { loc: '/', changefreq: 'weekly', priority: 1, lastmod: buildTime },
-          { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime },
-          { loc: '/subscription', changefreq: 'yearly', priority: 0.3, lastmod: buildTime }
+          { loc: '/projects', changefreq: 'monthly', priority: 0.8, lastmod: buildTime }
         ]
       },
       recurred: {
@@ -87,25 +82,22 @@ export default defineNuxtConfig({
     // TODO: Use 'prerender' option when fixed. isr is a good alternative for now to cache pages on demand
     '/': { isr: true },
     '/projects': { isr: true },
-    '/subscription': { isr: true },
     // Recurred app pages (App Store Connect links to /support and /privacy)
     '/apps/recurred': { isr: true },
     '/apps/recurred/**': { isr: true },
     // English is the bare /apps/recurred; the language list never links /en.
     '/apps/recurred/en': { redirect: { to: '/apps/recurred', statusCode: 301 } },
-    '/subscription/success': { isr: true },
-    // Disable SSR for subscription pages (just in case)
-    '/subscription/confirm': { ssr: false },
-    '/subscription/unsubscribe': { ssr: false },
+    // The email newsletter and the admin editor are gone; old links land somewhere useful.
+    '/subscription': { redirect: { to: '/blog', statusCode: 301 } },
+    '/subscription/**': { redirect: { to: '/blog', statusCode: 301 } },
+    '/admin/**': { redirect: { to: '/', statusCode: 301 } },
     // Blog index (page 1); deeper pages live at /blog/page/N — both matched
     // by /blog/** below. Path-based paging keeps each page's cache distinct.
     '/blog': { swr: true },
     // Post pages and /blog/page/N, generated on demand and cached per path.
     '/blog/**': { swr: true },
-    // Admin pages are not pre-rendered
-    '/admin/**': { ssr: false },
-    // RSS feed fetches each post's full body; cache so the API isn't hit per request.
-    '/feed.xml': { swr: 3600 }
+    '/feed.xml': { swr: 3600 },
+    '/llms-full.txt': { swr: 3600 }
   },
   devtools: { enabled: true },
   devServer: {
@@ -122,7 +114,8 @@ export default defineNuxtConfig({
   // have cached. server/middleware/og-image-stale-signature.ts redirects such
   // stale URLs to the page's current og:image.
   ogImage: {},
-  // Re-enable highlight API route for client-side parseMarkdown in MarkdownView
+  // Posts are parsed on the server; on client-side navigation MarkdownView parses in the browser
+  // and highlights code through this API route.
   mdc: {
     highlight: {
       noApiRoute: false
@@ -132,7 +125,6 @@ export default defineNuxtConfig({
     plugins: [tailwindcss()],
     optimizeDeps: {
       include: [
-        '@hcaptcha/vue3-hcaptcha',
         'debug', // CJS
         '@vue/devtools-core',
         '@vue/devtools-kit',
@@ -289,12 +281,6 @@ export default defineNuxtConfig({
     // Can be exposed to the client
     public: {
       baseUrl: 'https://gozman.space',
-      // apiURL: 'http://localhost:3000',
-      apiURL: 'https://api-gozman-blog.extr.app',
-      githubClientId: '3a1bed516b6eda760936',
-      authTokenTTLseconds: 60,
-      // hcaptchaSiteKey: '10000000-ffff-ffff-ffff-000000000001'
-      hcaptchaSiteKey: '196c72be-eff9-4389-b0bc-f588455611e9',
       buildTime
     }
   }

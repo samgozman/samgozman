@@ -1,23 +1,22 @@
-import { getAllPosts } from '~/server/utils/getAllPosts'
-
 export default defineEventHandler(async (event) => {
   const baseUrl = useRuntimeConfig().public.baseUrl
-  const posts = await getAllPosts()
+  const posts = await getPosts()
 
   const postLines = posts
-    .map((p) => `- [${p.title}](${baseUrl}/blog/${p.slug}): ${p.description}`)
+    .map(
+      (p) =>
+        `- [${p.title}](${baseUrl}/blog/${p.slug}) ([Markdown](${baseUrl}/blog/${p.slug}.md)): ${p.description}`
+    )
     .join('\n')
 
-  const md = `# Sam Gozman
-
-> Sam Gozman — engineering manager and tech lead building fintech products in Go. Writing on backend engineering, Temporal, Go performance and AI in engineering teams.
-
+  const md = `${profileMarkdown(baseUrl)}
 ## Pages
 - [About](${baseUrl}/): role, how I work, selected writing and career
 - [Projects](${baseUrl}/projects): own products and developer tools
-- [Blog](${baseUrl}/blog): all posts
+- [Writing](${baseUrl}/blog): all posts
+- [Full text](${baseUrl}/llms-full.txt): this profile and every post in one Markdown file
 
-## Blog posts
+## Posts
 ${postLines}
 `
 

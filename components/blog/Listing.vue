@@ -1,6 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import { BloggyApi, type PostListItem } from '~/composables/BloggyApi'
+import { computed } from 'vue'
 
 const props = defineProps<{ page: number }>()
 
@@ -34,27 +33,17 @@ useSchemaOrg([
 
 defineOgImage('Default', { title: 'Blog' })
 
-const fetchError = ref<Error | null>(null)
+const { data: allPosts } = await useFetch('/api/posts', { key: 'posts' })
 
-// Keyed per page. Parent routes remount this component on page change (:key),
-// so each page fetches its own slice and caches under a distinct key.
-const { data } = await useAsyncData(`blog-list-${props.page}`, async () => {
-  fetchError.value = null
-  const res = await BloggyApi.getPosts(props.page, PER_PAGE)
-  if (!res.ok) {
-    console.error('Failed to fetch posts:', res)
-    fetchError.value = new Error('Failed to fetch posts')
-    return { posts: [] as PostListItem[], total: 0 }
-  }
-  return { posts: res.posts, total: res.total }
-})
-
-const totalPages = computed(() => Math.max(1, Math.ceil((data.value?.total ?? 0) / PER_PAGE)))
+const total = computed(() => allPosts.value?.length ?? 0)
+const totalPages = computed(() => Math.max(1, Math.ceil(total.value / PER_PAGE)))
+const posts = computed(() =>
+  (allPosts.value ?? []).slice((props.page - 1) * PER_PAGE, props.page * PER_PAGE)
+)
 
 // Pages past the last must hard-404 rather than render an empty list with a 200
-// (a 200 reads as a soft 404 to crawlers and dilutes crawl budget). Skip when
-// the fetch failed so a transient API error isn't reported as "not found".
-if (!fetchError.value && props.page > totalPages.value) {
+// (a 200 reads as a soft 404 to crawlers and dilutes crawl budget).
+if (props.page > totalPages.value) {
   throw createError({ statusCode: 404, statusMessage: 'Page Not Found' })
 }
 
@@ -64,16 +53,8 @@ const pageHref = (n: number) => (n <= 1 ? '/blog' : `/blog/page/${n}`)
 
 <template>
   <ElementsHeaderMax value="Writing." />
-  <div
-    v-if="fetchError"
-    role="alert"
-    class="mt-6 rounded-lg border border-red-200 bg-red-50 px-4 py-3 text-red-800"
-  >
-    <p>{{ fetchError.message }}</p>
-  </div>
-
   <div class="mt-8 mb-4 border-t border-hairline">
-    <BlogListItem v-for="item in data?.posts" :key="item.slug" :post="item" />
+    <BlogListItem v-for="item in posts" :key="item.slug" :post="item" />
   </div>
 
   <!-- Crawlable pagination. Edge-anchored Newer/Older with centered numbers;

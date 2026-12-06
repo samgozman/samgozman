@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import { type PostListItem } from '../../composables/BloggyApi'
+import type { PostMeta } from '~~/server/utils/posts'
 
 const props = defineProps<{
-  post: PostListItem
+  post: PostMeta
 }>()
 
-const createdAt = new Date(props.post.created_at)
+const createdAt = new Date(props.post.createdAt)
 // UTC on both server and client, so hydration never disagrees about the day.
 const dateLabel = new Intl.DateTimeFormat('en-GB', {
   day: 'numeric',
@@ -13,7 +13,7 @@ const dateLabel = new Intl.DateTimeFormat('en-GB', {
   year: 'numeric',
   timeZone: 'UTC'
 }).format(createdAt)
-const readingMinutes = Math.max(1, Math.round(props.post.reading_time / 60))
+const readingMinutes = Math.max(1, Math.round(props.post.readingTime / 60))
 const keywords = (props.post.keywords ?? []).join(' · ')
 </script>
 
@@ -22,7 +22,7 @@ const keywords = (props.post.keywords ?? []).join(' · ')
     class="group relative border-b border-hairline py-6 sm:grid sm:grid-cols-[7.5rem_minmax(0,1fr)] sm:gap-6"
   >
     <time
-      :datetime="post.created_at"
+      :datetime="post.createdAt"
       class="block font-geist-mono text-sm text-link tabular-nums sm:pt-1.5"
     >
       {{ dateLabel }}

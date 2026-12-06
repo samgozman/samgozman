@@ -24,14 +24,26 @@ const profiles = [
               >{{ p.label }}</a
             >
           </li>
-          <li>
-            <a href="/feed.xml" class="text-muted transition-colors hover:text-ink">RSS</a>
-          </li>
         </ul>
       </div>
       <div class="sm:text-right">
-        <p class="mb-3 font-medium text-ink">Get new posts by email</p>
-        <SubscribeForm />
+        <p class="mb-2 font-medium text-ink">Follow new posts</p>
+        <p class="text-muted">
+          On
+          <a
+            href="https://www.linkedin.com/in/samgozman/"
+            target="_blank"
+            :rel="externalLinkRel('https://www.linkedin.com/in/samgozman/')"
+            class="text-link underline decoration-link/35 underline-offset-[3px] transition-colors hover:decoration-link"
+            >LinkedIn</a
+          >
+          or by
+          <a
+            href="/feed.xml"
+            class="text-link underline decoration-link/35 underline-offset-[3px] transition-colors hover:decoration-link"
+            >RSS</a
+          >
+        </p>
       </div>
     </div>
   </footer>

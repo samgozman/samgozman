@@ -4,7 +4,9 @@ import { parseMarkdown } from '@nuxtjs/mdc/runtime'
 const props = defineProps<{
   id: string
   value: string
-  createdAt: Date
+  /** ISO timestamps from the post's frontmatter. */
+  createdAt: string
+  updatedAt: string
 }>()
 
 // Parse once on the server and ship the result in the payload. Parsing again in the browser
@@ -25,15 +27,24 @@ const { data: parsedMarkdown } = await useAsyncData(`md-${props.id}`, () =>
   })
 )
 
-const publishedLabel = computed(() => {
-  const d = props.createdAt
-  return new Intl.DateTimeFormat('en-GB', {
+const formatDay = (iso: string) =>
+  new Intl.DateTimeFormat('en-GB', {
     day: 'numeric',
     month: 'short',
     year: 'numeric',
     timeZone: 'UTC'
-  }).format(d)
+  }).format(new Date(iso))
+
+const published = computed(() => formatDay(props.createdAt))
+// Only worth showing when the post changed on a later day than it went out.
+const updated = computed(() => {
+  const label = formatDay(props.updatedAt)
+  return label === published.value ? null : label
 })
+// The posts live in the public site repo, so every edit has a visible history.
+const historyUrl = computed(
+  () => `https://github.com/samgozman/samgozman/commits/main/posts/${props.id}.md`
+)
 </script>
 
 <style>
@@ -51,8 +62,18 @@ const publishedLabel = computed(() => {
     <p
       class="not-prose mt-10 border-t border-hairline pt-4 font-geist-mono text-sm text-muted tabular-nums"
     >
-      Published
-      <time :datetime="createdAt.toISOString()">{{ publishedLabel }}</time>
+      Published <time :datetime="createdAt">{{ published }}</time>
+      <template v-if="updated">
+        · Updated <time :datetime="updatedAt">{{ updated }}</time>
+      </template>
+      ·
+      <a
+        :href="historyUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="underline decoration-hairline underline-offset-[3px] transition-colors hover:text-link"
+        >History</a
+      >
     </p>
   </ElementsArticleProse>
 </template>

@@ -195,7 +195,13 @@ const dotClass = (r: RoundResult) =>
           <span>
             <b class="font-semibold text-ink">{{ score }} of {{ PER_GAME }}</b> on the first try.
           </span>
-          <NuxtLink to="/subscription" class="game-link"> Get new posts by email → </NuxtLink>
+          <a
+            href="https://www.linkedin.com/in/samgozman/"
+            target="_blank"
+            :rel="externalLinkRel('https://www.linkedin.com/in/samgozman/')"
+            class="game-link"
+            >Follow me on LinkedIn for new posts →</a
+          >
           <button type="button" class="game-link" @click="playAgain">Four new bugs →</button>
         </template>
         <button v-else type="button" class="game-pill" @click="next">

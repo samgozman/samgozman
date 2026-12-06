@@ -1,8 +1,8 @@
 <script setup lang="ts">
 import '~/assets/css/main.css'
-import { onMounted } from 'vue'
 
 const baseUrl = useRuntimeConfig().public.baseUrl
+const route = useRoute()
 
 // Pages already author their own full title (e.g. "Blog | Sam Gozman"), so
 // neutralize the module's "%s | <site.name>" template to avoid a doubled
@@ -42,32 +42,16 @@ useSchemaOrg([
     description:
       'Sam Gozman — engineering manager and tech lead building fintech products in Go. Writing on backend engineering, Temporal, Go performance and AI in engineering teams.'
   }),
-  defineWebPage()
+  // The homepage is a profile page about the Person above: the signal search engines and AI
+  // answer engines use to tie the name to this site. Every other page stays a plain WebPage.
+  defineWebPage(
+    computed(() =>
+      route.path === '/'
+        ? { '@type': 'ProfilePage', mainEntity: { '@id': `${baseUrl}/#identity` } }
+        : {}
+    )
+  )
 ])
-
-// Token TTL in milliseconds
-const ttl = Number(useRuntimeConfig().public.authTokenTTLseconds) * 1000
-
-// TODO: proxy auth request to the server via Nuxt
-onMounted(async () => {
-  // Refresh token while user is still active on the page
-  setInterval(async () => {
-    const token = StorageKeeper.get<string>('token')
-    if (!token) {
-      return
-    }
-
-    const refreshToken = await BloggyApi.refreshToken(token)
-    if (!refreshToken.ok) {
-      console.error('Token refresh failed:', refreshToken.message)
-      StorageKeeper.remove('token')
-      return
-    }
-
-    const expireTime = new Date().getTime() + ttl
-    StorageKeeper.set<string>('token', refreshToken.token, expireTime)
-  }, ttl)
-})
 </script>
 
 <template>

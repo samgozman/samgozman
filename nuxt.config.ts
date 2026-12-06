@@ -12,7 +12,7 @@ export default defineNuxtConfig({
     url: 'https://gozman.space',
     name: 'Sam Gozman',
     description:
-      'Developer blog of Sam Gozman — Engineering Manager & Tech Lead and senior backend engineer (Go, TypeScript, Rust), building fintech products and open-source tools.',
+      'Sam Gozman — engineering manager and tech lead building fintech products in Go. Writing on backend engineering, Temporal, Go performance and AI in engineering teams.',
     defaultLocale: 'en',
     // Canonicalize the trailing-slash variant (/blog/ -> /blog) so Google
     // does not treat them as duplicate URLs. Also drives the auto rel=canonical.
@@ -245,7 +245,7 @@ export default defineNuxtConfig({
           media: '(prefers-color-scheme: dark)'
         },
         { property: 'og:locale', content: 'en_US' },
-        { key: 'og-site-name', property: 'og:site_name', content: 'Sam Gozman Blog' },
+        { key: 'og-site-name', property: 'og:site_name', content: 'Sam Gozman' },
         { property: 'og:logo', content: 'https://gozman.space/apple-touch-icon.png' }
       ],
       link: [

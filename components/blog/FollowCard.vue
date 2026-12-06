@@ -1,6 +1,6 @@
 <script setup lang="ts">
 // The end of a post is where a reader is most convinced, so this is the one place the site asks
-// for something: follow on LinkedIn, where Sam posts more often than here. Views and clicks are
+// for something: follow on LinkedIn. Views and clicks are
 // tracked so the conversion rate (linkedin-click / follow-card-view) is visible in Umami.
 const props = defineProps<{ post: string }>()
 
@@ -52,11 +52,11 @@ onUnmounted(() => observer?.disconnect())
       id="follow-card-title"
       class="mt-6 mb-2 text-xl font-semibold tracking-[-0.015em] text-balance text-ink md:text-2xl"
     >
-      I post on LinkedIn more often than I write here<span class="text-brand">.</span>
+      Found this useful? There's more on LinkedIn<span class="text-brand">.</span>
     </h2>
     <p class="m-0 max-w-[38em] text-body">
-      Shorter notes from running a fintech engineering team: Go and Temporal in production, hiring,
-      and how my team actually works with AI. Follow along, and the next one lands in your feed.
+      Follow me there for more practical takes on Go and Temporal in production, running a fintech
+      engineering team, hiring, and working with AI, plus a heads-up when a new article is out.
     </p>
 
     <div class="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">

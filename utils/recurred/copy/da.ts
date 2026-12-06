@@ -4,87 +4,87 @@ export default {
   meta: {
     title: 'Recurred: Abonnementsoversigt til iPhone, iPad og Mac',
     description:
-      'Se hver fornyelse, før pengene trækkes. Påmindelser før gratis prøveperioder slutter, en betalingskalender og Optimizer. Ingen konto, intet bank-login.'
+      'Se alle fornyelser, før pengene trækkes. Påmindelser, før gratis prøveperioder udløber, en betalingskalender og Optimizer. Ingen konto, ingen bankadgang.'
   },
   nav: { features: 'Funktioner', privacy: 'Privatliv', support: 'Support', language: 'Sprog' },
   hero: {
     eyebrow: 'Abonnementsoversigt til iPhone, iPad og Mac',
-    title: 'Styr på hver fornyelse, *før pengene trækkes.*',
-    text: 'Se, hvad der snart fornyes, få besked, før gratis prøveperioder slutter, og find det, du kan opsige.',
-    chips: ['Ingen konto', 'Intet bank-login', 'Helt på dansk'],
-    note: 'Gratis og uden reklamer.',
-    alt: 'Recurred på iPhone: det, der fornyes som det næste, og alle abonnementer med pris og fornyelsesdato'
+    title: 'Styr på alle fornyelser, *før pengene trækkes.*',
+    text: 'Se, hvad der snart fornyes, få besked, før gratis prøveperioder udløber, og find det, du kan undvære.',
+    chips: ['Ingen konto', 'Ingen bankadgang', '24 sprog'],
+    note: 'Gratis at hente. Ingen reklamer.',
+    alt: 'Recurred på iPhone: de næste fornyelser og alle abonnementer med pris og fornyelsesdato'
   },
   badgeAlt: 'Hent i App Store',
   tour: {
-    title: 'Alle betalinger i klart overblik.',
-    text: 'Hvad der står for tur, hver betaling på sin dag, hele året samlet i ét beløb, og hvad du kan skære fra.',
+    title: 'Alle betalinger samlet i ét overblik.',
+    text: 'Det, der står for tur, hver betaling på sin dag, hele året i ét beløb og det, du kan skære fra.',
     label: 'En kort rundvisning i Recurred på iPhone',
     play: 'Afspil rundvisningen',
     pause: 'Sæt rundvisningen på pause'
   },
   features: {
-    title: 'Bygget til den måde, du betaler på.',
+    title: 'Passer til den måde, du betaler på.',
     learnMore: 'Læs mere',
     all: 'Se alle funktioner',
     items: [
       {
         screen: 'add-subscription',
         title: 'Tilføj på få sekunder',
-        text: 'Vælg blandt mere end 1.000 populære tjenester, eller søg efter enhver virksomhed, og brug dens rigtige logo.',
-        alt: 'Recurreds skærm til at tilføje abonnementer med et gitter af populære tjenester at vælge imellem'
+        text: 'Vælg blandt over 1.000 populære tjenester, eller søg et hvilket som helst firma frem og brug dets rigtige logo.',
+        alt: 'Skærmen til nye abonnementer i Recurred med populære tjenester at vælge imellem'
       },
       {
         screen: 'import-describe-result',
         title: 'Eller beskriv dem bare',
-        text: 'Skriv eller indtal din liste med dine egne ord. Apple Intelligence udfylder detaljerne, direkte på din enhed.',
-        alt: 'Abonnementer, som Recurred har udfyldt ud fra en sætning, der beskriver dem'
+        text: 'Skriv eller indtal listen med dine egne ord. Apple Intelligence udfylder resten på din enhed.',
+        alt: 'Abonnementer, som Recurred har udfyldt ud fra en enkelt sætning'
       },
       {
         screen: 'analytics-calendar',
         title: 'Hver betaling på sin dag',
-        text: 'En kalender over måneden viser præcis, hvornår pengene forlader kontoen, så intet kommer bag på dig.',
+        text: 'Månedskalenderen viser præcis, hvornår pengene trækkes, så intet kommer bag på dig.',
         alt: 'Betalingskalender med hvert abonnement på den dag, det trækkes'
       },
       {
         screen: 'overdue',
         title: 'Regninger, du betaler selv',
-        text: 'Husleje, el, en faktura. Recurred siger til, hvis en af dem ikke bliver betalt, og registrerer, hvad den reelt kostede.',
+        text: 'Husleje, el, en faktura. Recurred siger til, hvis noget ikke bliver betalt til tiden, og noterer, hvad det faktisk kostede.',
         alt: 'En forfalden regning, der venter på at blive markeret som betalt'
       },
       {
         screen: 'analytics-trends',
-        title: 'Alle valutaer, én total',
-        text: 'Betal i kroner, euro og dollars. Se måneden og året samlet i din egen valuta, med kurser, der holdes opdaterede.',
+        title: 'Alle valutaer, ét samlet beløb',
+        text: 'Uanset om du betaler i euro, dollars eller pund, ser du måneden og året samlet i din egen valuta med opdaterede kurser.',
         alt: 'Søjler med månedlige udgifter, årsoversigten og en fordeling pr. valuta'
       },
       {
         screen: 'optimizer-summary',
         title: 'Opsig det, du ikke bruger',
-        text: 'Registrér i en periode, hvor ofte du bruger hver tjeneste. Optimizer viser, hvad du kan droppe, og hvad du sparer.',
+        text: 'Notér i en periode, hvor ofte du bruger hver tjeneste. Optimizer viser, hvad du kan droppe, og hvad du sparer.',
         alt: 'Optimizer-oversigt med den årlige besparelse fra opsagte abonnementer'
       }
     ]
   },
   reminders: {
     title: 'Du får besked, før pengene trækkes.',
-    text: 'En påmindelse kommer før hver fornyelse, og før en gratis prøveperiode bliver til en betaling. Widgets på hjemmeskærmen viser, hvad der skal betales.',
+    text: 'Der kommer en påmindelse før hver fornyelse og inden en gratis prøveperiode går over til betaling. Widgets på hjemmeskærmen viser, hvad der snart skal betales.',
     upNextAlt: 'Widgetten Næste med de tre kommende betalinger og deres priser',
     thisMonthAlt: 'Widgetten Denne måned, der viser, hvor meget der er betalt indtil videre'
   },
   devices: {
     title: 'Én liste på alle dine enheder.',
-    text: 'iPhone, iPad og Mac holdes synkroniseret via din egen iCloud. Tilføj et abonnement på den ene, så er det allerede på de andre.',
+    text: 'Din iPhone, iPad og Mac synkroniseres via din egen iCloud. Tilføj et abonnement på én af dem, så ligger det allerede på de andre.',
     macAlt: 'Recurred som native Mac-app med måneden, kommende betalinger og alle abonnementer',
     ipadAlt: 'Recurred på iPad med oversigten og abonnementerne side om side',
     iphoneAlt: 'Recurred på iPhone'
   },
   duo: {
     eyebrow: 'Lavet til iPhone Duo',
-    title: 'Foldet eller åben – den passer bare.',
-    text: 'Foldet bruger Recurred hele den ydre skærm. Fold den ud, så mødes de to kolonner præcis ved hængslet, med din måned ved siden af det, der forfalder som det næste.',
+    title: 'Foldet eller åben – den sidder lige i skabet.',
+    text: 'Sammenfoldet bruger Recurred hele den ydre skærm. Fold den ud, og de to kolonner mødes præcis ved hængslet, med din måned på den ene side og det, der snart skal betales, på den anden.',
     points: [
-      'Fuld bredde på den foldede skærm',
+      'Hele bredden på den ydre skærm',
       'To kolonner, der deles ved folden',
       'Alle stillinger, stående eller liggende'
     ],
@@ -93,13 +93,13 @@ export default {
     openAlt: 'Recurred på en åben iPhone Duo med måneden og kommende betalinger i to kolonner'
   },
   privacy: {
-    title: 'Dine abonnementer forbliver dine.',
-    text: 'De ligger på din enhed og i din egen iCloud, og de bliver aldrig sendt til os.',
+    title: 'Dine abonnementer bliver hos dig.',
+    text: 'De ligger på din enhed og i din egen iCloud og sendes aldrig til os.',
     points: [
       'Ingen konto at oprette',
-      'Aldrig noget bank-login',
+      'Aldrig adgang til din bank',
       'Ingen reklamer eller sporing',
-      'Brugsdata kun, hvis du vil'
+      'Brugsdata kun, hvis du siger ja'
     ],
     link: 'Læs privatlivspolitikken'
   },
@@ -115,32 +115,32 @@ export default {
         a: 'Ja. Appen er gratis at hente og uden reklamer, og du skal ikke have et abonnement for at holde styr på dine abonnementer.'
       },
       {
-        q: 'Forbinder Recurred sig til min bank?',
-        a: 'Nej. Der er intet bank-login og ingen konto at oprette. Du tilføjer selv det, du betaler for, så Recurred rører aldrig dine bankkonti.'
+        q: 'Skal Recurred have adgang til min bank?',
+        a: 'Nej. Du skal hverken logge ind i din bank eller oprette en konto. Du tilføjer selv det, du betaler for, så Recurred kommer aldrig i nærheden af dine konti.'
       },
       {
         q: 'Hvor bliver mine data gemt?',
-        a: 'På din enhed og i din egen iCloud, hvis du slår synkronisering til. Dine abonnementer bliver aldrig sendt til os. Søger du på nettet efter et firmalogo, er det kun navnet, du skriver, der sendes ud for at finde det, og det kan du slå fra.'
+        a: 'På din enhed og i din egen iCloud, hvis du slår synkronisering til. Dine abonnementer sendes aldrig til os. Søger du på nettet efter et firmalogo, sendes kun det navn, du skriver, og den søgning kan du slå fra.'
       },
       {
-        q: 'Hvilke enheder fungerer den på?',
-        a: 'iPhone med iOS 18 eller nyere (også iPhone Duo, foldet eller åben), iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én download fra App Store dækker alle tre, og de holdes synkroniseret via iCloud.'
+        q: 'Hvilke enheder kan Recurred bruges på?',
+        a: 'iPhone med iOS 18 eller nyere (også iPhone Duo, foldet eller åben), iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én download fra App Store dækker alle tre, og de synkroniseres via iCloud.'
       },
       {
         q: 'Får jeg en påmindelse, før en gratis prøveperiode slutter?',
-        a: 'Ja. Markér et abonnement som prøveperiode, så minder Recurred dig om det, før det bliver til en betaling, præcis som før hver fornyelse.'
+        a: 'Ja. Markér abonnementet som prøveperiode, så minder Recurred dig om det, før der trækkes penge, ligesom før hver fornyelse.'
       },
       {
         q: 'Kan jeg holde styr på regninger, jeg betaler manuelt?',
-        a: 'Ja. Markér husleje, el eller en faktura som manuel betaling. Recurred siger til, når dagen er gået, uden at den er betalt, og registrerer det faktiske beløb, når du markerer den som betalt.'
+        a: 'Ja. Sæt husleje, el eller en faktura til “Betales manuelt”. Recurred siger til, hvis dagen går, uden at den er betalt, og gemmer det faktiske beløb, når du markerer den som betalt.'
       },
       {
         q: 'Kan Recurred hjælpe mig med at opsige abonnementer, jeg ikke bruger?',
-        a: 'Ja. I en periode, du selv vælger, registrerer du, hvor ofte du bruger hver tjeneste. Optimizer sorterer dem derefter efter brug og viser, hvor meget du ville spare om året ved at skære dem fra, som du næsten aldrig åbner.'
+        a: 'Ja. I en periode, du selv vælger, noterer du, hvor ofte du bruger hver tjeneste. Derefter sorterer Optimizer dem efter brug og viser, hvor meget du kan spare om året ved at droppe dem, du næsten aldrig åbner.'
       },
       {
         q: 'Skal jeg have Apple Intelligence?',
-        a: 'Nej. Apple Intelligence bruges kun til at beskrive dine abonnementer med almindelige ord og til at foreslå et ikon, begge dele på din enhed. Alt andet, også import af en CSV-fil, fungerer uden.'
+        a: 'Nej. Apple Intelligence bruges kun, når du beskriver dine abonnementer med dine egne ord, og når appen foreslår et ikon. Begge dele sker på din enhed. Alt andet, også import fra en CSV-fil, virker uden.'
       },
       {
         q: 'Findes der en Android-version?',
@@ -148,21 +148,21 @@ export default {
       },
       {
         q: 'Hvem står bag Recurred?',
-        a: 'Én uafhængig udvikler. Jeg byggede den for at få styr på mine egne abonnementer og gjorde den derefter god nok til at dele med andre.'
+        a: 'En enkelt, uafhængig udvikler. Jeg byggede den for at få styr på mine egne abonnementer og har siden finpudset den, så andre også kan bruge den.'
       }
     ]
   },
   cta: {
     title: 'Få styr på dine abonnementer.',
     text: 'Du skal ikke have et abonnement for at holde styr på dine abonnementer.',
-    requirements: 'Gratis i App Store. Kræver iOS 18, iPadOS 18 eller macOS 15 eller nyere.'
+    requirements: 'Gratis i App Store. Kræver mindst iOS 18, iPadOS 18 eller macOS 15.'
   },
   sticky: { tagline: 'Styr på abonnementer', get: 'Hent' },
   footer: {
     tagline: 'Abonnementsoversigt til iPhone, iPad og Mac',
     app: 'Recurred',
     elsewhere: 'Andre steder',
-    follow: 'Følg os',
+    follow: 'Følg med',
     privacyPolicy: 'Privatlivspolitik',
     englishOnly: 'på engelsk'
   }

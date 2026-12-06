@@ -2,12 +2,12 @@ import type { FeaturesCopy } from './types'
 
 export default {
   hub: {
-    metaTitle: 'Functies van Recurred: abonnementen en rekeningen bijhouden',
+    metaTitle: 'Abonnementen en rekeningen bijhouden: functies van Recurred',
     metaDescription:
       'Betaalkalender, herinneringen voor proefperiodes, te late rekeningen, elke valuta, widgets en Optimizer. iPhone, iPad, Mac, iPhone Duo. Geen bankkoppeling.',
     h1: 'Alles wat Recurred doet, functie voor functie',
     intro:
-      'Recurred houdt je abonnementen en rekeningen bij in één privélijst, herinnert je eraan voordat er geld van je rekening gaat en laat zien wat je beter kunt opzeggen. Kies een functie om te zien hoe het werkt.',
+      'Recurred zet je abonnementen en rekeningen in één lijst die van jou blijft, herinnert je eraan voordat er geld afgaat en laat zien wat je beter kunt opzeggen. Kies een functie om te zien hoe die werkt.',
     faq: [
       {
         q: 'Is Recurred gratis?',
@@ -19,7 +19,7 @@ export default {
       },
       {
         q: 'Op welke apparaten werkt het?',
-        a: 'iPhone met iOS 18 of nieuwer, iPhone Duo dichtgevouwen of open, iPad met iPadOS 18 of nieuwer en Mac met macOS 15 of nieuwer. Eén download werkt op allemaal, gesynchroniseerd via je eigen iCloud.'
+        a: 'iPhone met iOS 18 of nieuwer, iPhone Duo dichtgevouwen of open, iPad met iPadOS 18 of nieuwer en Mac met macOS 15 of nieuwer. Met één download heb je het op al je apparaten, gesynchroniseerd via je eigen iCloud.'
       },
       {
         q: 'In welke talen is Recurred beschikbaar?',
@@ -39,14 +39,14 @@ export default {
   },
   pages: {
     'free-trial-reminders': {
-      metaTitle: 'Herinnering voor je gratis proefperiode op iPhone | Recurred',
+      metaTitle: 'Herinnering voor gratis proefperiodes op iPhone | Recurred',
       metaDescription:
-        'Een seintje voordat je gratis proefperiode overgaat in betalen, met de eerste betaling in je kalender. Geen account of bankkoppeling. Gratis in de App Store.',
+        'Een seintje voordat je gratis proefperiode afloopt, met de eerste betaling al in je kalender. Geen account of bankkoppeling. Gratis in de App Store.',
       name: 'Herinnering proefperiode',
-      h1: 'Een herinnering voor je gratis proefperiode, vóór de eerste betaling',
+      h1: 'Herinnering voor je gratis proefperiode, vóór de eerste betaling',
       intro:
-        'Voeg een gratis proefperiode toe met de datum waarop die afloopt, en Recurred herinnert je eraan voordat die overgaat in een betaald abonnement. Zo beslis je op tijd of je het houdt, en de eerste betaling staat hoe dan ook al in je kalender.',
-      card: 'Een herinnering voordat een proefperiode een betaling wordt, zo vroeg als jij wilt.',
+        'Zet je gratis proefperiode met de einddatum in Recurred, dan krijg je een herinnering voordat je moet gaan betalen. Zo beslis je op tijd of je doorgaat, en de eerste betaling staat hoe dan ook al in je kalender.',
+      card: 'Een herinnering voordat je na je proefperiode moet betalen, zo vroeg als jij wilt.',
       alts: [
         'Een abonnement toevoegen in Recurred, met populaire diensten om uit te kiezen',
         'Betaalkalender die laat zien op welke dag elk abonnement wordt afgeschreven',
@@ -82,7 +82,7 @@ export default {
         {
           title: 'De eerste betaling staat al in je kalender',
           body: [
-            'Een proefperiode die overgaat in een betaald abonnement, wordt afgeschreven op de dag dat die afloopt. Die betaling staat in de betaalkalender en in het maandtotaal, zodat je hem ziet aankomen.'
+            'Gaat een proefperiode over in een betaald abonnement, dan volgt de eerste afschrijving op de dag dat de proefperiode afloopt. Die betaling staat in de betaalkalender en in het maandtotaal, zodat je die ziet aankomen.'
           ]
         },
         {
@@ -93,10 +93,10 @@ export default {
         }
       ],
       limits:
-        'Recurred zoekt je proefperiodes niet voor je op en zegt ze niet op. Het heeft geen toegang tot je accounts, dus je voegt elke proefperiode zelf toe en zegt die op bij de dienst.',
+        'Recurred spoort je proefperiodes niet zelf op en zegt ze ook niet voor je op. Het heeft geen toegang tot je accounts, dus je voegt elke proefperiode zelf toe en zegt die op bij de dienst.',
       faq: [
         {
-          q: 'Hoe vroeg moet ik een gratis proefperiode opzeggen?',
+          q: 'Wanneer moet ik een gratis proefperiode opzeggen?',
           a: 'De meeste abonnementen uit de App Store worden verlengd, tenzij je minstens 24 uur voor het einde van de proefperiode opzegt, en andere diensten hebben hun eigen regels. Met een herinnering 1 tot 3 dagen voor de einddatum zit je in beide gevallen goed.'
         },
         {
@@ -109,7 +109,7 @@ export default {
         },
         {
           q: 'Wat gebeurt er in Recurred als de proefperiode afloopt?',
-          a: 'Een proefperiode die je als onderdeel van een abonnement hebt toegevoegd, gaat over in dat betaalde abonnement, dat in je lijst wordt verlengd tot je het beëindigt. Een losse proefperiode loopt gewoon af.'
+          a: 'Hoort de proefperiode bij een abonnement, dan gaat hij daarna over in dat betaalde abonnement. Dat blijft in je lijst staan en wordt verlengd tot je het beëindigt. Een losse proefperiode loopt gewoon af.'
         }
       ]
     },
@@ -121,7 +121,7 @@ export default {
       h1: 'Een betaalkalender voor al je abonnementen en rekeningen',
       intro:
         'Recurred zet elke betaling op de dag dat die wordt afgeschreven, met het maandtotaal, wat er nog aankomt en wat te laat is, omgerekend naar jouw valuta. Veeg vooruit om te zien welke maanden duur worden.',
-      card: 'Elke betaling op de juiste dag, met het maandtotaal en de maanden die komen.',
+      card: 'Elke betaling op de dag van afschrijving, met het maandtotaal en de maanden die eraan komen.',
       alts: [
         'Betaalkalender met het icoon van elk abonnement op de dag dat het wordt afgeschreven',
         'De widget Deze maand, die laat zien hoeveel er deze maand al is betaald',
@@ -134,29 +134,29 @@ export default {
         },
         {
           title: 'Open de kalender',
-          text: 'Elke dag toont de iconen van wat er dan wordt afgeschreven, en bovenaan zie je het maandtotaal en wat er nog aankomt of te laat is.'
+          text: 'Bij elke dag zie je de iconen van wat er dan wordt afgeschreven, en bovenaan het maandtotaal en wat er nog aankomt of te laat is.'
         },
         {
           title: 'Kijk vooruit',
-          text: 'Veeg naar elke maand tot twee jaar vooruit om te zien wanneer jaarabonnementen en rekeningen zich opstapelen.'
+          text: 'Veeg maand voor maand tot twee jaar vooruit en zie wanneer jaarabonnementen en rekeningen zich opstapelen.'
         }
       ],
       sections: [
         {
-          title: 'Zie de dure maanden aankomen',
+          title: 'Dure maanden zie je van tevoren',
           body: [
             'Jaarabonnementen vergeet je makkelijk, tot er drie in dezelfde week vallen. In de kalender staan ze maanden van tevoren op hun echte dag, naast elke maandelijkse betaling.'
           ],
           bullets: [
             'Maandelijkse, jaarlijkse, wekelijkse en aangepaste betaalperiodes',
             'Rekeningen die je zelf betaalt, met een markering als ze te laat zijn',
-            'Bedragen in de valuta van elk abonnement, totalen in die van jou'
+            'Bedragen in de valuta van elk abonnement, totalen in de jouwe'
           ]
         },
         {
           title: 'De maand in één oogopslag, zonder de app te openen',
           body: [
-            'De widget Deze maand houdt bij hoeveel er deze maand al van je rekening is gegaan en wat volgende maand gaat kosten.'
+            'De widget Deze maand houdt bij hoeveel er deze maand al van je rekening is gegaan en wat volgende maand naar verwachting kost.'
           ]
         },
         {
@@ -170,12 +170,12 @@ export default {
         'Recurred leest je bank- of creditcardafschriften niet. De kalender toont wat jij toevoegt, dus hij is zo volledig als je lijst.',
       faq: [
         {
-          q: 'Kan ik al mijn verlengingen van abonnementen in één kalender zien?',
+          q: 'Kan ik al mijn abonnementen en verlengingen in één kalender zien?',
           a: 'Ja. Elk abonnement en elke rekening staat op de dag van afschrijving, en bovenaan de maand zie je het totaal, wat er nog komt en wat te laat is.'
         },
         {
           q: 'Staan rekeningen zoals huur ook in de kalender?',
-          a: 'Ja. Markeer een rekening als zelf betaald en die verschijnt in de kalender zoals elk abonnement. Gaat de dag onbetaald voorbij, dan wordt hij gemarkeerd.'
+          a: 'Ja. Geef bij een rekening aan dat je die zelf betaalt, dan staat hij in de kalender zoals elk abonnement. Gaat de betaaldag onbetaald voorbij, dan krijgt hij het label Te laat.'
         },
         {
           q: 'Hoe ver kan ik vooruitkijken?',
@@ -190,11 +190,11 @@ export default {
     'bill-reminders': {
       metaTitle: 'Herinnering voor rekeningen en vaste lasten | Recurred',
       metaDescription:
-        'Houd huur, energie en andere rekeningen bij naast je abonnementen. Met herinneringen, te late betalingen in beeld en echte bedragen. Geen bankkoppeling.',
+        'Huur, energie en andere rekeningen bij je abonnementen. Je krijgt een herinnering, ziet wat te laat is en noteert wat je echt betaalt. Geen bankkoppeling.',
       name: 'Herinnering rekeningen',
-      h1: 'Herinneringen voor rekeningen die weten of je al hebt betaald',
+      h1: 'Herinneringen voor rekeningen, ook als je vergeet te betalen',
       intro:
-        'Sommige rekeningen worden niet automatisch afgeschreven. Markeer huur, stroom of een factuur als zelf betaald, en Recurred herinnert je eraan voordat je moet betalen, meldt het als de dag onbetaald voorbijgaat en legt vast wat je echt hebt betaald.',
+        'Niet elke rekening wordt automatisch afgeschreven. Markeer huur, stroom of een factuur als zelf betaald, dan krijg je vooraf een herinnering en een seintje als de betaaldag onbetaald voorbijgaat. Wat je echt betaalt, legt Recurred vast.',
       card: 'Huur en energie naast je abonnementen, met een markering als een rekening te laat is.',
       alts: [
         'Rekeningen in Recurred die te laat zijn en nog als betaald gemarkeerd moeten worden',
@@ -211,13 +211,13 @@ export default {
           text: 'Recurred verwacht dan dat je elke betaling bevestigt, in plaats van aan te nemen dat die gelukt is.'
         },
         {
-          title: 'Bevestig wat je betaalde',
-          text: 'Als je hem als betaald markeert, vul je het echte bedrag in als dat is veranderd. Recurred bewaart het in de prijsgeschiedenis van de rekening.'
+          title: 'Bevestig wat je hebt betaald',
+          text: 'Markeer je hem als betaald en was het bedrag anders, vul dan het echte bedrag in. Recurred bewaart het in de prijsgeschiedenis van de rekening.'
         }
       ],
       sections: [
         {
-          title: 'Te laat is een feit, geen gok',
+          title: 'Wat openstaat, blijft in beeld',
           body: [
             'Een gemiste rekening verdwijnt niet stilletjes. Elke openstaande betaling blijft op de lijst met te late betalingen staan tot je die als betaald markeert, en Recurred stuurt je de dag na de betaaldatum een seintje.'
           ]
@@ -225,7 +225,7 @@ export default {
         {
           title: 'Rekeningen die elke maand anders zijn',
           body: [
-            'Stroom en water kosten zelden twee keer hetzelfde. Leg het echte bedrag vast als je betaalt, en je totalen en geschiedenis volgen wat je echt hebt uitgegeven in plaats van een schatting.'
+            'Stroom en water kosten zelden twee keer hetzelfde. Leg bij elke betaling het echte bedrag vast, dan kloppen je totalen en geschiedenis met wat je echt hebt uitgegeven, niet met een schatting.'
           ],
           bullets: [
             'Eén lijst voor abonnementen en rekeningen',
@@ -245,18 +245,18 @@ export default {
       faq: [
         {
           q: 'Kan ik rekeningen bijhouden die elke maand verschillen, zoals stroom?',
-          a: 'Ja. Als je de rekening als betaald markeert, vul je in wat die echt kostte. Recurred bewaart dat bedrag voor die maand en houdt je totalen kloppend.'
+          a: 'Ja. Als je de rekening als betaald markeert, vul je het echte bedrag in. Recurred bewaart dat bedrag voor die maand en houdt je totalen kloppend.'
         },
         {
           q: 'Wat gebeurt er als ik een rekening vergeet?',
-          a: 'Die blijft op de lijst met te late betalingen staan tot je hem als betaald markeert, en Recurred stuurt je de dag na de betaaldatum een seintje.'
+          a: 'De rekening blijft op de lijst met te late betalingen staan tot je hem als betaald markeert, en de dag na de betaaldatum krijg je een seintje van Recurred.'
         },
         {
           q: 'Moet ik mijn bank koppelen om rekeningen bij te houden?',
           a: 'Nee. Recurred maakt nooit verbinding met je bank. Je voegt elke rekening één keer toe en bevestigt betalingen zelf.'
         },
         {
-          q: 'Kan het me herinneren aan de huur?',
+          q: 'Kan Recurred me aan de huur herinneren?',
           a: 'Ja. Voeg Huur toe met de dag waarop je moet betalen, zet de herinnering aan en kies hoeveel dagen van tevoren je die wilt krijgen.'
         }
       ]
@@ -271,30 +271,30 @@ export default {
         'Recurred heeft geen bankkoppeling en geen account. Je abonnementen blijven op je apparaat en in je eigen iCloud, en worden nooit naar ons gestuurd. Toevoegen kost toch maar een paar minuten, geen hele avond.',
       card: 'Geen bankkoppeling, geen account, en je lijst blijft op je apparaten en in je iCloud.',
       alts: [
-        'Abonnementen die Recurred heeft ingevuld op basis van een zin die ze beschrijft',
+        'Abonnementen die Recurred heeft ingevuld aan de hand van één beschrijvende zin',
         'Een abonnement toevoegen in Recurred, met populaire diensten om uit te kiezen',
         'Recurred op iPad met het dashboard en de abonnementen naast elkaar'
       ],
       steps: [
         {
           title: 'Beschrijf wat je betaalt',
-          text: 'Typ of dicteer het in gewone woorden, zoals ‘Netflix 15,49 per maand, sportschool 40 op de 1e’. Apple Intelligence vult de details in, op je apparaat.'
+          text: 'Typ of dicteer het in je eigen woorden, zoals ‘Netflix 15,49 per maand, sportschool 40 op de 1e’. Apple Intelligence vult de details in, op je apparaat.'
         },
         {
           title: 'Of kies en importeer',
-          text: 'Kies uit meer dan 1.000 ingebouwde diensten, zoek elk bedrijf op om het echte logo te gebruiken, of importeer een CSV-bestand.'
+          text: 'Kies uit meer dan 1.000 ingebouwde diensten, zoek een bedrijf op voor het echte logo, of importeer een CSV-bestand.'
         },
         {
-          title: 'Privé gesynchroniseerd',
-          text: 'Zet iCloud-synchronisatie aan en je lijst verschijnt op je andere apparaten, via je eigen privé-iCloud.'
+          title: 'Synchroniseer je apparaten',
+          text: 'Zet iCloud-synchronisatie aan en je lijst staat ook op je andere apparaten. Privé, via je eigen iCloud.'
         }
       ],
       sections: [
         {
           title: 'Wat een bankkoppeling je kost',
           body: [
-            'Apps met een bankkoppeling vinden abonnementen door je transacties te lezen, en dus geef je een derde partij toegang tot je rekeningen. Recurred kiest de andere weg: je vertelt één keer wat je betaalt, en je geeft nooit financiële gegevens uit handen.',
-            'Eerlijk is eerlijk: Recurred kan geen abonnement ontdekken dat je bent vergeten. Even kijken in Instellingen, dan je naam en dan Abonnementen op je iPhone, plus het afschrift van vorige maand, en je hebt de meeste te pakken.'
+            'Apps met een bankkoppeling vinden abonnementen door je transacties te lezen, en daarvoor geef je een derde partij toegang tot je rekeningen. Recurred doet het andersom: je vertelt één keer wat je betaalt, en financiële gegevens geef je nooit uit handen.',
+            'Eerlijk is eerlijk: een abonnement dat je bent vergeten, kan Recurred niet ontdekken. Kijk op je iPhone even in Instellingen, onder je naam bij Abonnementen, en loop het afschrift van vorige maand door. Dan heb je de meeste wel te pakken.'
           ]
         },
         {
@@ -304,7 +304,7 @@ export default {
           ],
           bullets: [
             'Geen advertenties en geen tracking',
-            'Anonieme gebruiksdata alleen als je daarvoor kiest',
+            'Anonieme gebruiksgegevens alleen als je daarvoor kiest',
             'Zoek je online naar een logo, dan wordt alleen de naam verstuurd die je typt, en dat kun je uitzetten'
           ]
         },
@@ -341,10 +341,10 @@ export default {
       metaDescription:
         'Houd een week of een paar maanden bij hoe vaak je je abonnementen gebruikt. De Optimizer toont wat weg kan en wat dat per jaar scheelt. Geen bankkoppeling.',
       name: 'De Optimizer',
-      h1: 'Ontdek welke abonnementen je kunt opzeggen, en wat je bespaart',
+      h1: 'Welke abonnementen je kunt opzeggen, en wat je bespaart',
       intro:
-        'Iedereen zegt dat je moet opzeggen wat je niet gebruikt, maar niemand zegt hoe je dat weet. Met de Optimizer houd je een vaste periode je echte gebruik bij. Daarna sorteert hij je abonnementen op gebruik en zie je wat schrappen per jaar oplevert.',
-      card: 'Houd een tijdje je echte gebruik bij en zie wat weg kan en wat je per jaar bespaart.',
+        'Iedereen zegt dat je moet opzeggen wat je niet gebruikt, maar niemand zegt hoe je dat weet. In de Optimizer houd je een periode lang bij hoe vaak je elke dienst gebruikt. Daarna zet hij ze op volgorde en zie je wat schrappen per jaar oplevert.',
+      card: 'Je houdt een tijdje bij wat je gebruikt en ziet wat weg kan en wat dat per jaar scheelt.',
       alts: [
         'Samenvatting van de Optimizer met de jaarlijkse besparing door opgezegde abonnementen',
         'Maandelijkse uitgaven in staven en het jaaroverzicht in Recurred'
@@ -360,10 +360,10 @@ export default {
         },
         {
           title: 'Bekijk de uitkomst',
-          text: 'Elke dienst wordt ingedeeld naar hoe vaak je hem gebruikte. Wat je amper of nooit gebruikte, kun je schrappen.'
+          text: 'Elke dienst wordt ingedeeld naar hoe vaak je hem hebt gebruikt. Wat je amper of nooit hebt gebruikt, kun je schrappen.'
         },
         {
-          title: 'Schrap en bewaar het rapport',
+          title: 'Kies wat weg mag, bewaar het rapport',
           text: 'Markeer wat je opzegt om de besparing per jaar te zien, en bewaar het rapport om later terug te kijken.'
         }
       ],
@@ -371,27 +371,27 @@ export default {
         {
           title: 'Op basis van wat je deed, niet van wat je je herinnert',
           body: [
-            'Een maand later denken de meeste mensen dat ze een dienst vaker gebruiken dan ze echt doen. Houd je de dagen bij terwijl ze gebeuren, dan heb je zwart op wit waarop je beslist, en de Optimizer sorteert het voor je.'
+            'Een maand later denken de meeste mensen dat ze een dienst vaker gebruiken dan ze echt doen. Houd je het bij op de dag zelf, dan beslis je op basis van wat er echt gebeurde, en de Optimizer zet alles voor je op volgorde.'
           ],
           bullets: [
-            'Veel, matig of weinig gebruikt, in één oogopslag',
-            'Abonnementen die je nooit opende, staan bovenaan',
+            'Veel, matig of laag gebruik, in één oogopslag',
+            'Abonnementen die je nooit hebt geopend, staan bovenaan',
             'De besparing per jaar, in jouw valuta'
           ]
         },
         {
-          title: 'Zie het verschil in je jaartotaal',
+          title: 'Het verschil zie je terug in je jaartotaal',
           body: [
             'Zodra je een abonnement beëindigt, dalen je maandstaven en jaartotalen in Analyse mee, zodat je de besparing echt ziet in plaats van alleen beloofd krijgt.'
           ]
         }
       ],
       limits:
-        'Recurred kijkt niet mee met je appgebruik en zegt niets voor je op. Je houdt het gebruik zelf bij en zegt op bij elke dienst.',
+        'Recurred kijkt niet mee met je appgebruik en zegt niets voor je op. Je houdt het gebruik zelf bij en zegt zelf op bij de dienst.',
       faq: [
         {
           q: 'Hoe weet ik welke abonnementen ik niet gebruik?',
-          a: 'Houd ze een vaste periode bij in de Optimizer en tik elke dag aan waarop je ze gebruikt. Aan het einde zie je welke je amper hebt aangeraakt.'
+          a: 'Kies in de Optimizer een periode en tik elke dag aan waarop je ze gebruikt. Aan het einde zie je welke je amper hebt gebruikt.'
         },
         {
           q: 'Kan Recurred abonnementen voor me opzeggen?',
@@ -403,18 +403,18 @@ export default {
         },
         {
           q: 'Houdt de Optimizer mijn telefoongebruik automatisch bij?',
-          a: 'Nee. Recurred kijkt nooit mee met wat je in andere apps doet. Je tikt zelf de dagen aan waarop je elke dienst gebruikte.'
+          a: 'Nee. Recurred kijkt nooit mee met wat je in andere apps doet. Je tikt zelf de dagen aan waarop je elke dienst hebt gebruikt.'
         }
       ]
     },
     'multi-currency': {
       metaTitle: 'Abonnementen in meerdere valuta bijhouden | Recurred',
       metaDescription:
-        'Geef elk abonnement zijn eigen valuta en zie één totaal in de jouwe. 160 valuta, actuele wisselkoersen, 24 talen. Geen bankkoppeling, werkt in elk land.',
+        'Elk abonnement in zijn eigen valuta, één totaal in de jouwe. 160 valuta, actuele wisselkoersen, 24 talen. Geen bankkoppeling, werkt in elk land.',
       name: 'Elke valuta',
       h1: 'Abonnementen in elke valuta bijhouden, met één totaal',
       intro:
-        'Betaal je de ene dienst in dollars, de andere in euro en je huur in je eigen valuta? Recurred houdt elk abonnement bij in de valuta waarin je betaalt en telt alles op in de jouwe.',
+        'Betaal je de ene dienst in dollars, de andere in euro’s en je huur in je eigen valuta? Recurred houdt elk abonnement bij in de valuta waarin je betaalt en telt alles op in de jouwe.',
       card: 'Elk abonnement in zijn eigen valuta, elk totaal in de jouwe.',
       alts: [
         'Maandelijkse uitgaven, het jaaroverzicht en een verdeling per valuta',
@@ -423,14 +423,14 @@ export default {
       steps: [
         {
           title: 'Stel je basisvaluta in',
-          text: 'Recurred begint met de valuta van je apparaat. Je wijzigt die op elk moment in Instellingen.'
+          text: 'Recurred begint met de valuta van je apparaat. Je kunt die altijd wijzigen in Instellingen.'
         },
         {
-          title: 'Voeg elk abonnement toe zoals je het betaalt',
-          text: 'Kies de valuta uit 160, zodat de prijs precies overeenkomt met je afschrift.'
+          title: 'Voeg elk abonnement toe in de valuta waarin je betaalt',
+          text: 'Kies uit 160 valuta, zodat de prijs precies overeenkomt met je afschrift.'
         },
         {
-          title: 'Lees één totaal af',
+          title: 'Bekijk één totaal',
           text: 'Maand- en jaartotalen, de kalender en de besparingen van de Optimizer staan allemaal in je basisvaluta.'
         }
       ],
@@ -443,13 +443,13 @@ export default {
           bullets: [
             'Een verdeling van wat je in elke valuta betaalt',
             'Werkt in elk land hetzelfde, zonder bankkoppeling',
-            'Recurred zelf spreekt 24 talen'
+            'Recurred zelf is er in 24 talen'
           ]
         },
         {
-          title: 'Gemaakt voor wie over grenzen heen leeft',
+          title: 'Voor wie tussen twee landen leeft',
           body: [
-            'Expats, studenten in het buitenland en iedereen die diensten in twee landen betaalt, krijgen één eerlijk getal in plaats van elke keer zelf om te rekenen.'
+            'Expats, studenten in het buitenland en iedereen die diensten in twee landen betaalt, zien één totaal dat klopt, zonder elke keer zelf om te rekenen.'
           ]
         }
       ],
@@ -466,11 +466,11 @@ export default {
         },
         {
           q: 'Hoeveel valuta worden ondersteund?',
-          a: 'Honderdzestig, van de Amerikaanse dollar en de euro tot de Oekraïense hryvnia en de Indiase roepie.'
+          a: 'Het zijn er 160, van de Amerikaanse dollar en de euro tot de Oekraïense hryvnia en de Indiase roepie.'
         },
         {
-          q: 'Werkt het ook buiten de VS?',
-          a: 'Ja. Er is geen bankkoppeling nodig, dus het werkt in elk land hetzelfde, in 24 talen.'
+          q: 'Werkt het in elk land?',
+          a: 'Ja. Er is geen bankkoppeling nodig, dus het werkt overal hetzelfde, in 24 talen.'
         }
       ]
     },
@@ -512,7 +512,7 @@ export default {
         {
           title: 'Deze maand: hoe de maand verloopt',
           body: [
-            'Deze maand toont hoeveel van de uitgaven van deze maand al van je rekening is gegaan en wat volgende maand gaat kosten.'
+            'De widget Deze maand laat zien hoeveel je al kwijt bent en wat volgende maand naar verwachting kost.'
           ],
           bullets: [
             'Lichte, donkere en getinte beginschermen',
@@ -545,12 +545,12 @@ export default {
     'iphone-duo': {
       metaTitle: 'Abonnementen bijhouden op iPhone Duo | Recurred',
       metaDescription:
-        'Recurred heeft een eigen indeling voor iPhone Duo, dicht en open: het hele buitenscherm, en twee kolommen die splitsen bij de vouw. Gratis in de App Store.',
+        'Recurred heeft een eigen indeling voor iPhone Duo, dicht en open: het hele buitenscherm, en twee kolommen met de vouw ertussen. Gratis in de App Store.',
       name: 'iPhone Duo',
-      h1: 'Een app om abonnementen bij te houden, gemaakt voor iPhone Duo',
+      h1: 'Abonnementen bijhouden, speciaal voor iPhone Duo',
       intro:
         'De meeste apps worden op iPhone Duo gewoon uitgerekt. Recurred heeft voor elke stand een eigen indeling: het hele buitenscherm als hij dichtgevouwen is, en twee kolommen die precies bij het scharnier samenkomen als je hem openvouwt.',
-      card: 'Een eigen indeling dicht en open, met kolommen die splitsen bij de vouw.',
+      card: 'Een eigen indeling, dicht en open, met de vouw tussen twee kolommen.',
       alts: [
         'Recurred op een opengevouwen iPhone Duo met de maand en aankomende betalingen in twee kolommen',
         'Recurred op een dichtgevouwen iPhone Duo, over het hele buitenscherm',
@@ -572,7 +572,7 @@ export default {
       ],
       sections: [
         {
-          title: 'Twee kolommen, gesplitst op het scharnier',
+          title: 'Twee kolommen, met het scharnier ertussen',
           body: [
             'Opengevouwen zet Recurred je maand naast wat er binnenkort aankomt, en je lijst naast de details. Niets loopt over de vouw heen, dus beide helften lezen prettig.'
           ]
@@ -595,7 +595,7 @@ export default {
       faq: [
         {
           q: 'Is Recurred geoptimaliseerd voor iPhone Duo?',
-          a: 'Ja. Het heeft eigen indelingen voor het buitenscherm als hij dicht is en het binnenscherm als hij open is, met onder meer twee kolommen die splitsen bij de vouw.'
+          a: 'Ja. Recurred heeft een eigen indeling voor het buitenscherm als de telefoon dicht is en voor het binnenscherm als hij open is, met onder meer twee kolommen aan weerszijden van de vouw.'
         },
         {
           q: 'Wat verandert er als ik hem openvouw?',
@@ -628,7 +628,7 @@ export default {
       steps: [
         {
           title: 'Eén keer downloaden',
-          text: 'Eén download uit de App Store werkt op iPhone, iPad en Mac, zonder kosten.'
+          text: 'Eén gratis download uit de App Store voor iPhone, iPad en Mac.'
         },
         {
           title: 'Zet iCloud-synchronisatie aan',
@@ -643,7 +643,7 @@ export default {
         {
           title: 'Een echte Mac-app',
           body: [
-            'Op macOS 15 of nieuwer werkt Recurred als native Mac-app in een venster waarvan je het formaat kunt aanpassen, met je totalen, kalender en lijst over het hele scherm. Widgets voor het bureaublad horen erbij.'
+            'Op macOS 15 of nieuwer werkt Recurred als native Mac-app in een venster dat je zo groot maakt als je wilt, met je totalen, kalender en lijst over het hele scherm. Widgets voor het bureaublad horen erbij.'
           ]
         },
         {
@@ -659,7 +659,7 @@ export default {
         {
           title: 'En op iPhone Duo',
           body: [
-            'Dicht of open: iPhone Duo krijgt een eigen indeling, met twee kolommen die splitsen bij de vouw.'
+            'Dicht of open: iPhone Duo krijgt een eigen indeling, met twee kolommen aan weerszijden van de vouw.'
           ]
         }
       ],

@@ -2,24 +2,24 @@ import type { FeaturesCopy } from './types'
 
 export default {
   hub: {
-    metaTitle: 'Recurred-funksjoner: abonnementer og regninger på iPhone',
+    metaTitle: 'Abonnementer og regninger på iPhone: funksjoner i Recurred',
     metaDescription:
-      'Betalingskalender, varsel om prøveperioder, forfalte regninger, alle valutaer, widgeter og Optimizer. iPhone, iPad, Mac og iPhone Duo. Uten bankpålogging.',
-    h1: 'Alt Recurred gjør, én oppgave om gangen',
+      'Betalingskalender, varsel om prøveperioder, forfalte regninger, alle valutaer, widgeter og Optimizer. For iPhone, iPad, Mac og iPhone Duo. Uten bankpålogging.',
+    h1: 'Alt Recurred kan, funksjon for funksjon',
     intro:
       'Recurred samler abonnementene og regningene dine i én privat liste, minner deg på dem før pengene trekkes, og viser hva som er verdt å si opp. Velg en funksjon for å se hvordan den fungerer.',
     faq: [
       {
         q: 'Er Recurred gratis?',
-        a: 'Ja. Recurred er gratis å laste ned, uten reklame, og du trenger ikke et abonnement for å holde styr på abonnementene dine.'
+        a: 'Ja. Recurred er gratis å laste ned, uten reklame, og du trenger ikke abonnement for å holde styr på abonnementene dine.'
       },
       {
-        q: 'Trenger Recurred bankpåloggingen min?',
-        a: 'Nei. Du legger selv inn det du betaler for, med en setning, fra en liste over populære tjenester eller fra en CSV-fil. Det finnes ingen bankkobling og ingen konto å opprette.'
+        q: 'Må jeg logge inn med banken for å bruke Recurred?',
+        a: 'Nei. Du legger selv inn det du betaler for: med en setning, fra en liste over populære tjenester eller fra en CSV-fil. Det er ingen bankkobling og ingen konto å opprette.'
       },
       {
         q: 'Hvilke enheter fungerer den på?',
-        a: 'iPhone med iOS 18 eller nyere, iPhone Duo lukket eller åpen, iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én nedlasting dekker alle, synkronisert via din egen iCloud.'
+        a: 'iPhone med iOS 18 eller nyere, iPhone Duo lukket eller åpen, iPad med iPadOS 18 eller nyere og Mac med macOS 15 eller nyere. Én nedlasting gjelder for alle, synkronisert via din egen iCloud.'
       },
       {
         q: 'Hvilke språk finnes Recurred på?',
@@ -35,31 +35,31 @@ export default {
     related: 'Relaterte funksjoner',
     allFeatures: 'Se alle funksjonene',
     learnMore: 'Les mer',
-    ctaTitle: 'Prøv den på dine egne abonnementer.'
+    ctaTitle: 'Prøv med dine egne abonnementer.'
   },
   pages: {
     'free-trial-reminders': {
       metaTitle: 'Påminnelse om gratis prøveperiode på iPhone | Recurred',
       metaDescription:
-        'Få beskjed før en gratis prøveperiode blir til et betalt abonnement, og se det første trekket i kalenderen. Uten konto og bankpålogging. Gratis i App Store.',
+        'Få beskjed før en gratis prøveperiode går over til betaling, og se det første trekket i kalenderen. Uten konto og bankpålogging. Gratis i App Store.',
       name: 'Påminnelse om prøveperioder',
-      h1: 'Påminnelse om gratis prøveperiode, før det første trekket',
+      h1: 'Påminnelse før gratis prøveperioder går over til betaling',
       intro:
-        'Legg inn en gratis prøveperiode med datoen den slutter, så minner Recurred deg på den før den blir til et betalt abonnement. Du rekker å bestemme deg, og det første trekket står i kalenderen uansett.',
-      card: 'En påminnelse før en prøveperiode blir til en betaling, så tidlig du trenger.',
+        'Legg inn en gratis prøveperiode med datoen den slutter, så minner Recurred deg på den før den går over til et betalt abonnement. Du rekker å bestemme deg, og det første trekket står i kalenderen uansett.',
+      card: 'En påminnelse før prøveperioden går over til betaling, så tidlig du vil.',
       alts: [
-        'Legge til et abonnement i Recurred, med populære tjenester å velge blant',
+        'Skjermen for å legge til abonnementer i Recurred, med populære tjenester å velge blant',
         'Betalingskalender som viser hvilken dag hvert abonnement trekkes',
         'Widgeten Neste med de kommende betalingene og prisene deres'
       ],
       steps: [
         {
           title: 'Legg inn prøveperioden',
-          text: 'Velg tjenesten, eller skriv inn navnet, og legg inn dagen prøveperioden slutter og hva den koster etterpå.'
+          text: 'Velg tjenesten, eller skriv inn navnet, og legg inn datoen prøveperioden slutter og hva den koster etterpå.'
         },
         {
           title: 'Velg når du vil få beskjed',
-          text: 'Slå på påminnelsen for den: samme dag, eller 1, 2, 3, 7, 14, 30 eller 90 dager før.'
+          text: 'Slå på påminnelsen og velg samme dag eller 1, 2, 3, 7, 14, 30 eller 90 dager før.'
         },
         {
           title: 'Bestem deg i tide',
@@ -68,7 +68,7 @@ export default {
       ],
       sections: [
         {
-          title: 'Derfor slår en påminnelsesapp en kalenderalarm',
+          title: 'Hvorfor en påminnelsesapp er bedre enn en kalenderalarm',
           body: [
             'Et varsel i Kalender eller Påminnelser finnes bare hvis du husker å lage det, og det vet ingenting om prisen. Prøveperioder du startet på en nettside, på et treningssenter eller i en annen butikk, dukker aldri opp i innstillingene på iPhonen din.',
             'I Recurred ligger prøveperioden sammen med alt annet du betaler for, med sluttdato, prisen som følger, og en påminnelse på klokkeslettet du velger.'
@@ -82,13 +82,13 @@ export default {
         {
           title: 'Det første trekket står allerede i kalenderen',
           body: [
-            'En prøveperiode som blir til et betalt abonnement, begynner å trekke penger den dagen den slutter. Det trekket vises i betalingskalenderen og i månedssummen, så du ser det komme før det skjer.'
+            'Når en prøveperiode går over til et betalt abonnement, kommer det første trekket den dagen prøveperioden slutter. Trekket vises i betalingskalenderen og i månedssummen, så du ser det komme i god tid.'
           ]
         },
         {
           title: 'Også på Hjem-skjermen',
           body: [
-            'Widgeten Neste viser betalingene som snart trekkes, uten at du åpner appen, også det første trekket etter en prøveperiode.'
+            'Widgeten Neste viser betalingene som snart trekkes, også det første trekket etter en prøveperiode, uten at du trenger å åpne appen.'
           ]
         }
       ],
@@ -104,19 +104,19 @@ export default {
           a: 'På iPhone åpner du Innstillinger, trykker på navnet ditt og deretter på Abonnementer. I Recurred samler du dem med prøveperioder fra nettsider og andre butikker.'
         },
         {
-          q: 'Minner Recurred meg på det automatisk?',
+          q: 'Minner Recurred meg på prøveperioden automatisk?',
           a: 'Ja, når du har slått på påminnelsen for et abonnement. Du velger hvor mange dager før, og ett klokkeslett for alle påminnelser i innstillingene i Recurred.'
         },
         {
           q: 'Hva skjer i Recurred når prøveperioden slutter?',
-          a: 'En prøveperiode som er lagt inn som en del av et abonnement, blir til det betalte abonnementet og fornyes i listen din til du avslutter det. En frittstående prøveperiode slutter bare.'
+          a: 'En prøveperiode som er lagt inn som en del av et abonnement, går over til det betalte abonnementet og fornyes i listen din til du avslutter det. En frittstående prøveperiode tar bare slutt.'
         }
       ]
     },
     'payment-calendar': {
       metaTitle: 'Betalingskalender for abonnementer på iPhone og Mac | Recurred',
       metaDescription:
-        'Alle fornyelser og regninger i én kalender, med månedssummen i din valuta. Bla måneder frem, legg til widgeter, synkroniser via iCloud. Uten bankpålogging.',
+        'Alle fornyelser og regninger i én kalender, med månedssummen i din valuta. Bla frem i månedene, med widgeter og synkronisering via iCloud. Uten bankpålogging.',
       name: 'Betalingskalender',
       h1: 'En betalingskalender for alle abonnementer og regninger',
       intro:
@@ -138,7 +138,7 @@ export default {
         },
         {
           title: 'Se fremover',
-          text: 'Sveip til en hvilken som helst måned inntil to år frem, og se når årsabonnementer og regninger hoper seg opp.'
+          text: 'Sveip deg inntil to år frem, og se når årsabonnementer og regninger hoper seg opp.'
         }
       ],
       sections: [
@@ -154,9 +154,9 @@ export default {
           ]
         },
         {
-          title: 'Måneden på et øyeblikk, uten å åpne appen',
+          title: 'Hele måneden med ett blikk, uten å åpne appen',
           body: [
-            'Widgeten Denne måneden viser hvor mye som allerede har gått ut denne måneden, og hva neste måned ser ut til å koste.'
+            'Widgeten Denne måneden viser hvor mye som har gått ut så langt i måneden, og hva neste måned ser ut til å koste.'
           ]
         },
         {
@@ -171,11 +171,11 @@ export default {
       faq: [
         {
           q: 'Kan jeg se alle abonnementsfornyelsene mine i én kalender?',
-          a: 'Ja. Hvert abonnement og hver regning vises på dagen det trekkes, og øverst i måneden ser du summen, hva som gjenstår og alt som har forfalt.'
+          a: 'Ja. Hvert abonnement og hver regning vises på dagen det trekkes, og øverst ser du månedens sum, hva som gjenstår og alt som har forfalt.'
         },
         {
-          q: 'Tar kalenderen med regninger som husleie?',
-          a: 'Ja. Merk en regning som noe du betaler selv, så vises den i kalenderen som et hvilket som helst abonnement, og den markeres når dagen passerer uten betaling.'
+          q: 'Kommer regninger som husleie også med i kalenderen?',
+          a: 'Ja. Slå på «Jeg betaler dette selv» for regningen, så vises den i kalenderen som et vanlig abonnement og markeres hvis forfallsdagen passerer uten betaling.'
         },
         {
           q: 'Hvor langt frem kan jeg se?',
@@ -188,13 +188,13 @@ export default {
       ]
     },
     'bill-reminders': {
-      metaTitle: 'Påminnelse om regninger på iPhone, også forfalte | Recurred',
+      metaTitle: 'Regningspåminnelser og forfalte regninger på iPhone | Recurred',
       metaDescription:
-        'Husleie, strøm og andre regninger ved siden av abonnementene. Få påminnelser, se hva som har forfalt, og noter hva hver regning kostet. Uten bankpålogging.',
+        'Husleie, strøm og andre regninger ved siden av abonnementene: påminnelser, forfalte regninger og hva hver regning faktisk kostet. Uten bankpålogging.',
       name: 'Regningspåminnelser',
       h1: 'Regningspåminnelser som vet når du ikke har betalt',
       intro:
-        'Noen regninger trekkes ikke av seg selv. Merk husleie, strøm eller en faktura som noe du betaler selv, så minner Recurred deg på den før forfall, sier fra når dagen passerer uten betaling, og fører opp hva du faktisk betalte.',
+        'Noen regninger trekkes ikke av seg selv. Merk husleie, strøm eller en faktura som en regning du betaler selv, så minner Recurred deg på den før forfall, sier fra når dagen passerer uten betaling, og fører opp hva du faktisk betalte.',
       card: 'Husleie og strøm ved siden av abonnementene, med forfalte regninger markert.',
       alts: [
         'Forfalte regninger i Recurred som venter på å bli markert som betalt',
@@ -207,7 +207,7 @@ export default {
           text: 'Velg Husleie, Strøm, Vann eller en annen regning, eller skriv inn din egen, med vanlig beløp og forfallsdato.'
         },
         {
-          title: 'Merk at du betaler den selv',
+          title: 'Slå på «Jeg betaler dette selv»',
           text: 'Da venter Recurred på at du bekrefter hver betaling, i stedet for å anta at den gikk gjennom.'
         },
         {
@@ -217,15 +217,15 @@ export default {
       ],
       sections: [
         {
-          title: 'Forfalt er en status, ikke en gjetning',
+          title: 'Forfalt til du har betalt',
           body: [
-            'En glemt regning forsvinner ikke i det stille. Hver ubetalte betaling blir stående på listen over forfalte til du markerer den som betalt, og Recurred sender en påminnelse dagen etter forfall.'
+            'En glemt regning forsvinner ikke i det stille. Hver regning som ikke er betalt, blir stående på listen over forfalte til du markerer den som betalt, og Recurred sender en påminnelse dagen etter forfall.'
           ]
         },
         {
-          title: 'Regninger som endrer seg hver måned',
+          title: 'Regninger som varierer fra måned til måned',
           body: [
-            'Strøm og vann koster sjelden det samme to ganger. Før opp det faktiske beløpet når du betaler, så følger summene og historikken det du faktisk brukte, ikke et anslag.'
+            'Strøm og vann koster sjelden det samme to ganger. Før opp det riktige beløpet når du betaler, så viser summene og historikken det du faktisk betalte, ikke et anslag.'
           ],
           bullets: [
             'Én liste for abonnementer og regninger',
@@ -241,10 +241,10 @@ export default {
         }
       ],
       limits:
-        'Recurred betaler ikke regninger og kobler seg ikke til banken din eller kontoene dine hos strømselskap og andre leverandører. Appen minner deg på og fører oversikten; du betaler regningen der du alltid gjør.',
+        'Recurred betaler ikke regninger og kobler seg ikke til banken din eller kontoene dine hos strømselskap og andre leverandører. Appen minner deg på og fører oversikten, men selve betalingen gjør du der du pleier.',
       faq: [
         {
-          q: 'Kan jeg følge med på regninger som endrer seg hver måned, som strøm?',
+          q: 'Kan jeg holde styr på regninger som varierer fra måned til måned, som strøm?',
           a: 'Ja. Når du markerer regningen som betalt, legger du inn hva den faktisk kostet. Recurred lagrer beløpet for den måneden og holder summene dine riktige.'
         },
         {
@@ -266,23 +266,23 @@ export default {
       metaDescription:
         'Oversikt over abonnementer uten bankkobling og konto. Dataene blir på enheten og i din iCloud. Legg dem inn med en setning, et trykk eller en CSV-fil.',
       name: 'Uten bankpålogging',
-      h1: 'Abonnementsoversikt som aldri spør etter bankpålogging',
+      h1: 'Abonnementsoversikt som aldri ber om bankpålogging',
       intro:
         'Recurred har ingen bankkobling og ingen konto. Abonnementene dine blir på enheten og i din egen iCloud, og de blir aldri sendt til oss. Likevel tar det minutter å legge dem inn, ikke en hel kveld.',
-      card: 'Ingen bankkobling, ingen konto, og listen forlater aldri enhetene dine og iCloud.',
+      card: 'Ingen bankkobling, ingen konto, og listen holder seg på enhetene dine og i iCloud.',
       alts: [
-        'Abonnementer som Recurred har fylt inn ut fra en setning som beskriver dem',
+        'Abonnementer som Recurred har hentet ut av en setning som beskriver dem',
         'Legge til et abonnement i Recurred, med populære tjenester å velge blant',
         'Recurred på iPad med oversikten og abonnementene side om side'
       ],
       steps: [
         {
           title: 'Beskriv det du betaler',
-          text: 'Skriv det med vanlige ord, eller si det høyt, for eksempel «Netflix 129 kr i måneden, treningssenter 449 kr den 1.». Apple Intelligence fyller inn detaljene på enheten din.'
+          text: 'Skriv eller dikter det med vanlige ord, for eksempel «Netflix 15,49 i måneden, treningssenter 40 den 1.». Apple Intelligence fyller ut detaljene lokalt på enheten.'
         },
         {
           title: 'Eller velg og importer',
-          text: 'Velg blant over 1000 innebygde tjenester, søk opp et hvilket som helst selskap og bruk den ekte logoen, eller importer en CSV-fil.'
+          text: 'Velg blant over 1000 innebygde tjenester, søk opp andre selskaper og få riktig logo, eller importer en CSV-fil.'
         },
         {
           title: 'Synkroniser privat',
@@ -293,14 +293,14 @@ export default {
         {
           title: 'Hva en bankkobling ville kostet deg',
           body: [
-            'Abonnementsapper med bankkobling finner abonnementer ved å lese transaksjonene dine, og det betyr å gi en tredjepart tilgang til kontoene dine. Recurred går den andre veien: Du forteller appen hva du betaler, én gang, og ingen økonomiske opplysninger går noen gang ut av hendene dine.',
-            'Ulempen skal vi være ærlige om: Recurred kan ikke finne et abonnement du har glemt. En rask titt i Innstillinger, så navnet ditt, så Abonnementer på iPhonen, og gjennom forrige måneds kontoutskrift, fanger opp de fleste.'
+            'Abonnementsapper med bankkobling finner abonnementer ved å lese transaksjonene dine, og det betyr å gi en tredjepart tilgang til kontoene dine. Recurred går den andre veien: Du forteller appen hva du betaler, én gang, og gir aldri fra deg noen økonomiske opplysninger.',
+            'Ulempen er at Recurred ikke kan finne et abonnement du har glemt. Åpne Innstillinger på iPhonen, trykk på navnet ditt og deretter Abonnementer, og se over forrige måneds kontoutskrift. Da finner du de fleste.'
           ]
         },
         {
           title: 'Hvor dataene dine ligger',
           body: [
-            'Alt du legger inn, lagres på enheten din. Med iCloud-synkronisering på går det via din egen private iCloud mellom iPhone, iPad og Mac. Det finnes ingen Recurred-konto og ingen Recurred-server som har listen din.'
+            'Alt du legger inn, lagres på enheten din. Med iCloud-synkronisering slått på går det via din egen private iCloud mellom iPhone, iPad og Mac. Det finnes ingen Recurred-konto og ingen Recurred-server som lagrer listen din.'
           ],
           bullets: [
             'Ingen reklame og ingen sporing',
@@ -316,7 +316,7 @@ export default {
         }
       ],
       limits:
-        'Uten banktilgang kan ikke Recurred oppdage abonnementer automatisk eller legge merke til et trekk du ikke har lagt inn. Det er du som styrer listen.',
+        'Uten banktilgang kan Recurred ikke oppdage abonnementer automatisk eller legge merke til et trekk du ikke har lagt inn. Det er du som styrer listen.',
       faq: [
         {
           q: 'Finnes det en abonnementsoversikt som ikke trenger banktilgang?',
@@ -332,7 +332,7 @@ export default {
         },
         {
           q: 'Kan jeg importere abonnementene mine fra et regneark?',
-          a: 'Ja. Importer en CSV med kolonner for navn, pris, valuta, betalingsintervall, startdato og kategori. Recurred kan også gi deg en ferdig ledetekst som gjør en hvilken som helst liste om til en slik fil med et KI-verktøy.'
+          a: 'Ja. Importer en CSV med kolonner for navn, pris, valuta, betalingsintervall, startdato og kategori. Recurred kan også gi deg en ferdig ledetekst, så et KI-verktøy kan gjøre om hvilken som helst liste til en slik fil.'
         }
       ]
     },
@@ -343,28 +343,28 @@ export default {
       name: 'Optimizer',
       h1: 'Finn ut hvilke abonnementer du bør si opp, og hva du sparer',
       intro:
-        'Alle sier at du bør si opp det du ikke bruker, men ingen sier hvordan du finner det ut. Med Optimizer registrerer du faktisk bruk i en fast periode. Så sorteres abonnementene etter bruk, og du ser hva du sparer i året på å kutte resten.',
-      card: 'Registrer faktisk bruk en stund, og se hva du bør kutte og hva du sparer i året.',
+        'Alle sier at du bør si opp det du ikke bruker, men ingen sier hvordan du finner det ut. Med Optimizer registrerer du selv bruken i en fast periode. Så sorteres abonnementene etter bruk, og du ser hva du sparer i året på å kutte resten.',
+      card: 'Registrer bruken en stund, og se hva du bør kutte og hva du sparer i året.',
       alts: [
         'Optimizer-oppsummering med den årlige besparelsen fra oppsagte abonnementer',
-        'Månedlige utgifter som stolper og årsoversikten i Recurred'
+        'Stolpediagram over månedlige utgifter og årsoversikten i Recurred'
       ],
       steps: [
         {
           title: 'Velg abonnementer og en periode',
-          text: 'Velg hva du vil se nærmere på, og registrer det i 1 eller 2 uker, 1, 3 eller 6 måneder eller et år.'
+          text: 'Velg hva du vil se nærmere på, og hvor lenge: 1 eller 2 uker, 1, 3 eller 6 måneder eller et år.'
         },
         {
           title: 'Registrer dagene du bruker dem',
-          text: 'Trykk på I dag, eller trykk på dager i kalenderen. Vil du ha en daglig eller ukentlig påminnelse om å registrere, kan du slå det på.'
+          text: 'Trykk på I dag, eller velg dager i kalenderen. Vil du ha en daglig eller ukentlig påminnelse om å registrere, kan du slå den på.'
         },
         {
           title: 'Se resultatet',
           text: 'Hver tjeneste vurderes etter hvor ofte du brukte den. De du nesten aldri eller aldri brukte, er de du bør kutte.'
         },
         {
-          title: 'Kutt og ta vare på rapporten',
-          text: 'Marker hva du sier opp for å se den årlige besparelsen, og ta vare på rapporten så du kan se tilbake på den.'
+          title: 'Si opp og lagre rapporten',
+          text: 'Marker det du sier opp, så ser du hva du sparer i året. Rapporten kan du ta vare på og se tilbake på senere.'
         }
       ],
       sections: [
@@ -374,15 +374,15 @@ export default {
             'En måned senere tror de fleste at de bruker en tjeneste mer enn de gjør. Når du registrerer dagene mens de skjer, har du noe konkret å bestemme ut fra, og Optimizer tar seg av sorteringen.'
           ],
           bullets: [
-            'Brukt ofte, av og til eller sjelden, på et øyeblikk',
+            'Brukt ofte, av og til eller sjelden, med ett blikk',
             'Abonnementer du aldri åpnet, kommer først',
-            'Besparelsen vist per år, i din valuta'
+            'Besparelsen per år, i din valuta'
           ]
         },
         {
           title: 'Se forskjellen i årssummen',
           body: [
-            'Når du avslutter et abonnement, synker de månedlige stolpene og årssummene i Analyse tilsvarende, så besparelsen er synlig, ikke bare lovet.'
+            'Når du avslutter et abonnement, synker de månedlige stolpene og årssummene i Analyse tilsvarende, så du ser besparelsen svart på hvitt.'
           ]
         }
       ],
@@ -391,14 +391,14 @@ export default {
       faq: [
         {
           q: 'Hvordan vet jeg hvilke abonnementer jeg ikke bruker?',
-          a: 'Følg dem i en fast periode i Optimizer, og registrer hver dag du bruker dem. Til slutt ser du hvilke du knapt rørte.'
+          a: 'Legg dem inn i Optimizer for en fast periode, og registrer selv hver dag du bruker dem. Til slutt ser du hvilke du knapt har rørt.'
         },
         {
           q: 'Kan Recurred si opp abonnementer for meg?',
-          a: 'Nei. Appen viser hva du bør si opp og hva du ville spart; du sier opp hos selve tjenesten og markerer det som avsluttet i Recurred.'
+          a: 'Nei. Appen viser hva du bør si opp og hva du ville spart. Selve oppsigelsen gjør du hos tjenesten, og så markerer du abonnementet som avsluttet i Recurred.'
         },
         {
-          q: 'Hvor lenge bør jeg registrere før jeg bestemmer meg?',
+          q: 'Hvor lenge bør jeg registrere bruken før jeg bestemmer meg?',
           a: 'En måned passer for de fleste strømmetjenester og appabonnementer. For et treningssenter eller et årsabonnement gir tre måneder et mer rettferdig bilde.'
         },
         {
@@ -426,11 +426,11 @@ export default {
           text: 'Recurred starter med valutaen på enheten din. Du kan endre den når som helst i innstillingene i appen.'
         },
         {
-          title: 'Legg inn hvert abonnement slik du betaler det',
-          text: 'Velg valutaen blant 160, så prisen stemmer nøyaktig med kontoutskriften.'
+          title: 'Legg inn hvert abonnement i valutaen du betaler i',
+          text: 'Velg blant 160 valutaer, så prisen stemmer nøyaktig med kontoutskriften.'
         },
         {
-          title: 'Les av én sum',
+          title: 'Se alt i én sum',
           text: 'Måneds- og årssummer, kalenderen og besparelsene i Optimizer vises alle i basisvalutaen din.'
         }
       ],
@@ -438,18 +438,18 @@ export default {
         {
           title: 'Oppdaterte kurser, også uten nett',
           body: [
-            'Recurred oppdaterer valutakursene fra en tjeneste som utvikleren av appen driver, når kursene er en dag gamle. Uten forbindelse bruker appen de siste kursene den har, og sier fra hvis de blir utdaterte.'
+            'Når kursene er en dag gamle, henter Recurred nye fra en tjeneste som utvikleren driver. Uten nett bruker appen de siste kursene den har, og sier fra hvis de blir for gamle.'
           ],
           bullets: [
             'En oversikt over hva du betaler i hver valuta',
-            'Fungerer likt i alle land, uten bank',
-            'Recurred selv snakker 24 språk'
+            'Fungerer likt i alle land, uten bankkobling',
+            'Selve appen finnes på 24 språk'
           ]
         },
         {
           title: 'Laget for et liv på tvers av landegrenser',
           body: [
-            'Alle som bor i utlandet, studerer ute eller betaler for tjenester i to land, får ett ærlig tall i stedet for å regne om i hodet hver gang.'
+            'Alle som bor i utlandet, studerer ute eller betaler for tjenester i to land, får én sum å forholde seg til i stedet for å regne om i hodet hver gang.'
           ]
         }
       ],
@@ -466,7 +466,7 @@ export default {
         },
         {
           q: 'Hvor mange valutaer støttes?',
-          a: 'Hundre og seksti, fra amerikanske dollar og euro til ukrainske hryvnja og indiske rupi.'
+          a: '160, fra amerikanske dollar og euro til ukrainske hryvnja og indiske rupi.'
         },
         {
           q: 'Fungerer den utenfor USA?',
@@ -491,7 +491,7 @@ export default {
       steps: [
         {
           title: 'Trykk og hold på Hjem-skjermen',
-          text: 'Vent til appene begynner å riste, og trykk deretter på Rediger og Legg til widget.'
+          text: 'Vent til appene begynner å riste, og trykk på Rediger og deretter Legg til widget.'
         },
         {
           title: 'Søk etter Recurred',
@@ -545,21 +545,21 @@ export default {
     'iphone-duo': {
       metaTitle: 'Abonnementsoversikt for iPhone Duo | Recurred',
       metaDescription:
-        'Recurred er laget for iPhone Duo, med egne oppsett lukket og åpen: hele den ytre skjermen, og to kolonner som deles ved bretten. Gratis i App Store.',
+        'Recurred er laget for iPhone Duo, med egne oppsett lukket og åpen: hele ytterskjermen, og to kolonner som deles ved bretten. Gratis i App Store.',
       name: 'iPhone Duo',
       h1: 'En abonnementsoversikt laget for iPhone Duo',
       intro:
-        'De fleste apper blir bare strukket ut på iPhone Duo. Recurred har et eget oppsett for hver stilling: hele den ytre skjermen når den er lukket, og to kolonner som møtes rett ved hengselet når du åpner den.',
+        'De fleste apper blir bare strukket ut på iPhone Duo. Recurred har et eget oppsett for hver stilling: hele ytterskjermen når telefonen er lukket, og to kolonner som møtes akkurat ved hengselet når du åpner den.',
       card: 'Eget oppsett lukket og åpen, med kolonner som deles ved bretten.',
       alts: [
         'Recurred på en åpen iPhone Duo med måneden og kommende betalinger i to kolonner',
-        'Recurred på en lukket iPhone Duo, som bruker hele den ytre skjermen',
+        'Recurred på en lukket iPhone Duo, over hele ytterskjermen',
         'Betalingskalender som viser hvilken dag hvert abonnement trekkes'
       ],
       steps: [
         {
           title: 'Bruk den lukket',
-          text: 'Den ytre skjermen får hele appen, lagt ut ved siden av systemkolonnen, med verktøylinjen langs siden.'
+          text: 'Ytterskjermen får hele appen, lagt ut ved siden av systemkolonnen, med verktøylinjen langs siden.'
         },
         {
           title: 'Brett ut for mer',
@@ -567,20 +567,20 @@ export default {
         },
         {
           title: 'Snu den som du vil',
-          text: 'Stående eller liggende, venstre mot høyre eller høyre mot venstre: Hver stilling beholder sitt eget oppsett.'
+          text: 'Stående eller liggende, på språk som leses fra venstre eller fra høyre: Hver stilling har sitt eget oppsett.'
         }
       ],
       sections: [
         {
           title: 'To kolonner, delt ved hengselet',
           body: [
-            'Når den er åpen, legger Recurred måneden ved siden av det som forfaller snart, og listen ved siden av detaljene. Ingenting krysser bretten, så ingen av halvdelene er vanskelige å lese.'
+            'Når den er åpen, legger Recurred måneden ved siden av det som forfaller snart, og listen ved siden av detaljene. Ingenting ligger på tvers av bretten, så begge halvdelene er lette å lese.'
           ]
         },
         {
           title: 'Lukket, uten bortkastet plass',
           body: [
-            'Den ytre skjermen er smal og høy, med systemkolonnen langs den ene siden. Recurred tilpasser oppsettet rundt den, så knapper og beløp holder seg unna klokken og kameraet.'
+            'Ytterskjermen er smal og høy, med systemkolonnen langs den ene siden. Recurred tilpasser oppsettet rundt den, så knapper og beløp holder seg unna klokken og kameraet.'
           ]
         },
         {
@@ -595,7 +595,7 @@ export default {
       faq: [
         {
           q: 'Er Recurred tilpasset iPhone Duo?',
-          a: 'Ja. Appen har egne oppsett for den ytre skjermen når telefonen er lukket og den indre skjermen når den er åpen, blant annet to kolonner som deles ved bretten.'
+          a: 'Ja. Appen har egne oppsett for ytterskjermen når telefonen er lukket og innerskjermen når den er åpen, blant annet to kolonner som deles ved bretten.'
         },
         {
           q: 'Hva endrer seg når jeg bretter den ut?',
@@ -607,7 +607,7 @@ export default {
         },
         {
           q: 'Er den gratis på iPhone Duo?',
-          a: 'Ja. Det er den samme gratis nedlastingen som på alle andre iPhone-, iPad- og Mac-enheter.'
+          a: 'Ja. Det er den samme gratis nedlastingen som på alle andre iPhone-modeller, iPad og Mac.'
         }
       ]
     },
@@ -628,14 +628,14 @@ export default {
       steps: [
         {
           title: 'Last ned én gang',
-          text: 'Én oppføring i App Store dekker iPhone, iPad og Mac, uten kostnad.'
+          text: 'Én gratis nedlasting fra App Store gjelder for iPhone, iPad og Mac.'
         },
         {
           title: 'Slå på iCloud-synkronisering',
           text: 'På hver enhet, logget på med samme Apple-konto. Du trenger ingen Recurred-konto.'
         },
         {
-          title: 'Bruk den som er nærmest',
+          title: 'Bruk enheten du har nærmest',
           text: 'Endringer på én enhet dukker opp på de andre.'
         }
       ],
@@ -680,7 +680,7 @@ export default {
         },
         {
           q: 'Finnes det en versjon for Android eller Windows?',
-          a: 'Nei. Recurred er bare laget for Apple-enheter, for å være en ekte app på hver av dem.'
+          a: 'Nei. Recurred er bare laget for Apple-enheter, som en ekte app på hver av dem.'
         }
       ]
     }

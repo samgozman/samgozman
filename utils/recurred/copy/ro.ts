@@ -4,7 +4,7 @@ export default {
   meta: {
     title: 'Recurred: manager de abonamente pentru iPhone, iPad și Mac',
     description:
-      'Aflați de fiecare reînnoire înainte de plată. Mementouri înainte să expire o probă gratuită, calendar de plăți și Optimizer. Fără cont, fără logare la bancă.'
+      'Aflați de fiecare reînnoire înainte de plată: mementouri pentru perioade de probă, calendar de plăți și Optimizer. Fără cont, fără acces la bancă.'
   },
   nav: {
     features: 'Funcții',
@@ -14,16 +14,16 @@ export default {
   },
   hero: {
     eyebrow: 'Manager de abonamente pentru iPhone, iPad și Mac',
-    title: 'Aflați de fiecare reînnoire *înainte de plată.*',
-    text: 'Vedeți ce urmează, primiți un memento înainte să expire perioada de probă gratuită și aflați ce merită anulat.',
-    chips: ['Fără cont', 'Fără acces bancar', 'Complet în română'],
-    note: 'Gratuită. Fără reclame.',
+    title: 'Aflați de fiecare reînnoire *înainte să plătiți.*',
+    text: 'Vedeți ce urmează să plătiți și ce merită anulat. Primiți un memento înainte să expire perioada de probă.',
+    chips: ['Fără cont', 'Fără acces la bancă', 'În limba română'],
+    note: 'Descărcare gratuită. Fără reclame.',
     alt: 'Recurred pe iPhone: ce se reînnoiește în curând și fiecare abonament cu prețul și data reînnoirii'
   },
   badgeAlt: 'Descărcați din App Store',
   tour: {
-    title: 'Fiecare plată, la vedere.',
-    text: 'Ce se reînnoiește în curând, fiecare plată în ziua ei, tot anul într-un singur total și la ce ați putea renunța.',
+    title: 'Toate plățile, la vedere.',
+    text: 'Ce se reînnoiește în curând, fiecare plată în ziua ei, cât vă costă tot anul și la ce ați putea renunța.',
     label: 'Un scurt tur al aplicației Recurred pe iPhone',
     play: 'Porniți turul',
     pause: 'Puneți turul pe pauză'
@@ -36,31 +36,31 @@ export default {
       {
         screen: 'add-subscription',
         title: 'Adăugați în câteva secunde',
-        text: 'Alegeți dintre peste 1.000 de servicii populare sau căutați orice companie ca să folosiți logoul ei real.',
+        text: 'Alegeți dintre peste 1.000 de servicii populare sau căutați orice companie, cu tot cu logoul ei.',
         alt: 'Ecranul de adăugare din Recurred, cu o grilă de servicii populare'
       },
       {
         screen: 'import-describe-result',
-        title: 'Sau doar descrieți-le',
-        text: 'Scrieți sau dictați lista cu cuvinte obișnuite, într-o limbă acceptată de Apple Intelligence, care completează detaliile pe dispozitiv.',
+        title: 'Sau pur și simplu descrieți-le',
+        text: 'Scrieți sau dictați lista cu propriile cuvinte. Apple Intelligence completează detaliile pe dispozitiv, în limbile pe care le acceptă.',
         alt: 'Abonamente completate de Recurred dintr-o propoziție care le descrie'
       },
       {
         screen: 'analytics-calendar',
         title: 'Fiecare plată în ziua ei',
-        text: 'Un calendar al lunii arată exact când pleacă banii, ca nicio plată să nu vă ia prin surprindere.',
+        text: 'Calendarul lunii vă arată exact când pleacă banii, ca nicio plată să nu vă ia prin surprindere.',
         alt: 'Calendar de plăți cu fiecare abonament în ziua în care se plătește'
       },
       {
         screen: 'overdue',
         title: 'Facturi plătite manual',
-        text: 'Chirie, curent, o factură. Recurred vă spune când una rămâne neplătită și notează cât a costat de fapt.',
+        text: 'Chirie, curent sau orice altă factură. Recurred vă anunță când rămâne una neplătită și notează cât ați plătit de fapt.',
         alt: 'O factură restantă care așteaptă să fie marcată ca plătită'
       },
       {
         screen: 'analytics-trends',
-        title: 'Orice monedă, un total',
-        text: 'Plătiți în lei, euro și dolari. Vedeți luna și anul în moneda dvs., cu cursuri de schimb actualizate.',
+        title: 'Orice monedă, un singur total',
+        text: 'Plătiți în lei, euro și dolari. Totalurile lunii și ale anului apar în moneda dvs., la cursuri actualizate.',
         alt: 'Bare cu cheltuielile lunare, rezumatul anual și o defalcare pe monede'
       },
       {
@@ -72,14 +72,14 @@ export default {
     ]
   },
   reminders: {
-    title: 'Vă anunță înainte de plată.',
-    text: 'Primiți un memento înainte de fiecare reînnoire și înainte ca o perioadă de probă gratuită să devină plătită. Widgeturile vă arată pe ecranul principal ce aveți de plătit.',
+    title: 'Vă anunță înainte să vi se ia banii.',
+    text: 'Primiți un memento înainte de fiecare reînnoire și înainte ca o perioadă de probă gratuită să devină cu plată. Widgeturile vă arată pe ecranul principal ce urmează să plătiți.',
     upNextAlt: 'Widgetul Urmează, cu următoarele trei plăți și prețurile lor',
     thisMonthAlt: 'Widgetul Luna aceasta, cu suma plătită până acum'
   },
   devices: {
     title: 'O singură listă pe toate dispozitivele.',
-    text: 'iPhone, iPad și Mac, sincronizate prin propriul iCloud. Adăugați un abonament pe unul și apare deja pe celelalte.',
+    text: 'iPhone, iPad și Mac, sincronizate prin contul dvs. iCloud. Adăugați un abonament pe unul dintre ele și îl găsiți imediat pe celelalte.',
     macAlt:
       'Recurred ca aplicație nativă pentru Mac, cu luna curentă, plățile care urmează și toate abonamentele',
     ipadAlt: 'Recurred pe iPad, cu panoul principal și abonamentele alăturate',
@@ -87,30 +87,30 @@ export default {
   },
   duo: {
     eyebrow: 'Gândită pentru iPhone Duo',
-    title: 'Pliat sau deschis, se potrivește mereu.',
-    text: 'Când telefonul e pliat, Recurred folosește tot ecranul exterior. Deschideți-l, iar cele două coloane se întâlnesc exact la balama, cu luna dvs. lângă ce urmează.',
+    title: 'Pliat sau deschis, totul e la locul lui.',
+    text: 'Când telefonul e pliat, Recurred folosește tot ecranul exterior. Deschideți-l, iar cele două coloane se întâlnesc exact la balama, cu luna curentă alături de plățile care urmează.',
     points: [
       'Pe toată lățimea ecranului exterior',
       'Două coloane despărțite la pliu',
       'Orice poziție, vertical sau orizontal'
     ],
-    videoLabel: 'Recurred pe iPhone Duo, deschizându-se de la ecranul exterior la cel interior',
-    foldedAlt: 'Recurred pe un iPhone Duo pliat, folosind tot ecranul exterior',
+    videoLabel: 'Recurred pe iPhone Duo: telefonul se deschide, iar aplicația trece de pe ecranul exterior pe cel interior',
+    foldedAlt: 'Recurred pe un iPhone Duo pliat, pe tot ecranul exterior',
     openAlt: 'Recurred pe un iPhone Duo deschis, cu luna și plățile care urmează pe două coloane'
   },
   privacy: {
-    title: 'Abonamentele dvs. rămân ale dvs.',
-    text: 'Sunt păstrate pe dispozitiv și în propriul iCloud și nu ne sunt trimise niciodată.',
+    title: 'Abonamentele rămân ale dvs.',
+    text: 'Sunt păstrate pe dispozitiv și în contul dvs. iCloud și nu ajung niciodată la noi.',
     points: [
       'Nu aveți nevoie de cont',
-      'Fără logare la bancă',
+      'Fără acces la contul bancar',
       'Fără reclame, fără urmărire',
-      'Date de utilizare: opțional'
+      'Date de utilizare doar cu acordul dvs.'
     ],
     link: 'Citiți politica de confidențialitate'
   },
   languages: {
-    title: 'Vorbește limba dvs.',
+    title: 'Vorbește românește.',
     text: 'Recurred este tradusă în 24 de limbi și funcționează cu orice monedă.'
   },
   faq: {
@@ -118,57 +118,56 @@ export default {
     items: [
       {
         q: 'Recurred este gratuită?',
-        a: 'Da. Se descarcă gratuit, nu are reclame și nu aveți nevoie de un abonament ca să vă urmăriți abonamentele.'
+        a: 'Da. Se descarcă gratuit, nu are reclame și nu vă trebuie un abonament ca să țineți evidența abonamentelor.'
       },
       {
         q: 'Recurred se conectează la banca mea?',
-        a: 'Nu. Nu există logare la bancă și nici cont de creat. Introduceți chiar dvs. ce plătiți, așa că Recurred nu are niciodată acces la conturile dvs. financiare.'
+        a: 'Nu. Nu vă conectați la bancă și nu creați niciun cont. Plățile le introduceți chiar dvs., așa că Recurred nu are niciodată acces la conturile dvs. bancare.'
       },
       {
         q: 'Unde sunt păstrate datele mele?',
-        a: 'Pe dispozitiv și în propriul iCloud, dacă activați sincronizarea. Abonamentele dvs. nu ne sunt trimise niciodată. Dacă căutați pe web logoul unei companii, se trimite doar numele introdus, iar această opțiune poate fi dezactivată.'
+        a: 'Pe dispozitiv și, dacă activați sincronizarea, în contul dvs. iCloud. Abonamentele nu ne sunt trimise niciodată. Când căutați pe web logoul unei companii, se trimite doar numele introdus, iar această căutare o puteți dezactiva.'
       },
       {
         q: 'Pe ce dispozitive funcționează?',
-        a: 'Pe iPhone cu iOS 18 sau o versiune ulterioară (inclusiv iPhone Duo, pliat sau deschis), pe iPad cu iPadOS 18 sau o versiune ulterioară și pe Mac cu macOS 15 sau o versiune ulterioară. O singură descărcare din App Store le acoperă pe toate trei, sincronizate prin iCloud.'
+        a: 'Pe iPhone cu iOS 18 sau mai nou (inclusiv iPhone Duo, pliat sau deschis), pe iPad cu iPadOS 18 sau mai nou și pe Mac cu macOS 15 sau mai nou. O descărcați o singură dată din App Store și o aveți pe toate trei, sincronizată prin iCloud.'
       },
       {
-        q: 'Primesc un memento înainte să se încheie o perioadă de probă gratuită?',
-        a: 'Da. Marcați abonamentul ca perioadă de probă, iar Recurred vă amintește înainte să devină plătit, la fel ca înainte de fiecare reînnoire.'
+        q: 'Îmi amintește înainte să expire perioada de probă gratuită?',
+        a: 'Da. Marcați abonamentul ca perioadă de probă, iar Recurred vă anunță înainte să înceapă plata, la fel cum face înainte de fiecare reînnoire.'
       },
       {
-        q: 'Pot urmări facturile pe care le plătesc manual?',
-        a: 'Da. Marcați chiria, curentul sau o factură ca plată manuală. Recurred vă anunță când ziua trece fără plată și notează suma reală atunci când o marcați ca plătită.'
+        q: 'Pot ține evidența facturilor pe care le plătesc manual?',
+        a: 'Da. Activați „Plătesc manual” pentru chirie, curent sau orice altă factură. Dacă trece scadența fără plată, Recurred vă anunță, iar când marcați factura ca plătită, notează suma reală.'
       },
       {
         q: 'Mă poate ajuta Recurred să anulez abonamentele pe care nu le folosesc?',
-        a: 'Da. Pe o perioadă aleasă de dvs., notați cât de des folosiți fiecare serviciu. Optimizer le ordonează apoi după utilizare și arată cât ați economisi pe an renunțând la cele pe care abia le deschideți.'
+        a: 'Da. Pe o perioadă aleasă de dvs., notați cât de des folosiți fiecare serviciu. Apoi Optimizer le ordonează după utilizare și vă arată cât ați economisi pe an dacă renunțați la cele pe care abia le deschideți.'
       },
       {
         q: 'Am nevoie de Apple Intelligence?',
-        a: 'Nu. Este folosită doar pentru descrierea abonamentelor cu cuvinte obișnuite și pentru sugerarea unei pictograme, ambele pe dispozitiv. Restul, inclusiv importul dintr-un fișier CSV, funcționează și fără ea.'
+        a: 'Nu. E folosită doar când descrieți abonamentele cu propriile cuvinte și când vi se sugerează o pictogramă, ambele direct pe dispozitiv. Restul, inclusiv importul dintr-un fișier CSV, funcționează și fără ea.'
       },
       {
         q: 'Există o versiune pentru Android?',
-        a: 'Nu, și nici nu este plănuită. Recurred este gândită să fie complet nativă pe iPhone, iPad și Mac.'
+        a: 'Nu. Și nici nu e în plan. Recurred este construită ca aplicație complet nativă pentru iPhone, iPad și Mac.'
       },
       {
         q: 'Cine dezvoltă Recurred?',
-        a: 'Un proiect independent al unei singure persoane. Am creat-o ca să-mi țin propriile abonamente sub control, apoi am șlefuit-o până a fost destul de bună ca s-o împart cu alții.'
+        a: 'Un singur dezvoltator independent. Am făcut aplicația ca să-mi țin sub control propriile abonamente, apoi am lucrat la ea până a ajuns destul de bună ca s-o ofer și altora.'
       }
     ]
   },
   cta: {
     title: 'Țineți-vă abonamentele sub control.',
-    text: 'Nu aveți nevoie de un abonament ca să vă urmăriți abonamentele.',
-    requirements:
-      'Gratuită în App Store. Necesită iOS 18, iPadOS 18 sau macOS 15 ori o versiune ulterioară.'
+    text: 'Nu vă trebuie un abonament ca să țineți evidența abonamentelor.',
+    requirements: 'Gratuită în App Store. Necesită iOS 18, iPadOS 18, macOS 15 sau o versiune ulterioară.'
   },
   sticky: { tagline: 'Manager de abonamente', get: 'Obțineți' },
   footer: {
     tagline: 'Manager de abonamente pentru iPhone, iPad și Mac',
     app: 'Recurred',
-    elsewhere: 'În altă parte',
+    elsewhere: 'Alte linkuri',
     follow: 'Urmăriți-ne',
     privacyPolicy: 'Politica de confidențialitate',
     englishOnly: 'în engleză'

@@ -2,6 +2,7 @@
 import { ref } from 'vue'
 
 const md = ref<string>()
+const articleEl = ref<HTMLElement | null>(null)
 const createdAt = ref<Date>(new Date())
 const title = ref<string>('')
 
@@ -89,7 +90,10 @@ if (data.value) {
 
 <template>
   <div class="max-w-fit">
-    <MarkdownView v-if="md" :id="slug" :value="md" :created-at="createdAt" />
+    <BlogReadingProgress :target="articleEl" />
+    <div ref="articleEl">
+      <MarkdownView v-if="md" :id="slug" :value="md" :created-at="createdAt" />
+    </div>
     <LazyBlogComments v-if="pageURL" :page-url="pageURL" :page-slug="slug" :page-title="title" />
   </div>
 </template>

@@ -23,7 +23,7 @@ const keywords = (props.post.keywords ?? []).join(' · ')
   >
     <time
       :datetime="post.created_at"
-      class="block font-geist-mono text-sm text-muted tabular-nums sm:pt-1.5"
+      class="block font-geist-mono text-sm text-link tabular-nums sm:pt-1.5"
     >
       {{ dateLabel }}
     </time>

@@ -34,8 +34,9 @@ const appStoreLink =
             :href="appStoreLink"
             target="_blank"
             :rel="externalLinkRel(appStoreLink)"
-            class="card-link"
+            class="card-link inline-flex items-center gap-1"
           >
+            <Icon name="i-ion:logo-apple" class="text-[1.1em]" aria-hidden="true" />
             App Store<span class="sr-only"> (opens in a new tab)</span>
           </a>
         </li>

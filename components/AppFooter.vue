@@ -21,8 +21,10 @@ const profiles = [
               target="_blank"
               :rel="externalLinkRel(p.href)"
               v-bind="profileClickEvent(p.href, 'footer')"
-              class="text-muted transition-colors hover:text-ink"
-              >{{ p.label }}</a
+              class="inline-flex items-center gap-1.5 text-muted transition-colors hover:text-ink"
+              ><Icon :name="linkIcon(p.href)" class="text-[1.1em]" aria-hidden="true" />{{
+                p.label
+              }}</a
             >
           </li>
         </ul>

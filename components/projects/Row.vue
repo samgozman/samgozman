@@ -19,7 +19,13 @@ defineProps<{
       </p>
       <ul v-if="links?.length" class="mt-2 flex flex-wrap gap-x-4 gap-y-1 text-sm">
         <li v-for="link in links" :key="link.href">
-          <a :href="link.href" target="_blank" :rel="externalLinkRel(link.href)" class="row-link">
+          <a
+            :href="link.href"
+            target="_blank"
+            :rel="externalLinkRel(link.href)"
+            class="row-link inline-flex items-center gap-1"
+          >
+            <Icon :name="linkIcon(link.href, link.label)" class="text-[1.1em]" aria-hidden="true" />
             {{ link.label }}<span class="sr-only"> (opens in a new tab)</span>
           </a>
         </li>

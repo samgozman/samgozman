@@ -55,8 +55,9 @@ const profiles = [
               target="_blank"
               :rel="externalLinkRel(profile.href)"
               v-bind="profileClickEvent(profile.href, 'hero')"
-              class="rounded-sm text-muted no-underline transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
+              class="inline-flex items-center gap-1.5 rounded-sm text-muted no-underline transition-colors hover:text-ink focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-link"
             >
+              <Icon :name="linkIcon(profile.href)" class="text-[1.15em]" aria-hidden="true" />
               {{ profile.label }}
             </a>
           </li>

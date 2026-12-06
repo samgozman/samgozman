@@ -300,7 +300,11 @@ const topics = [
             :rel="externalLinkRel(linkedIn)"
             class="contact-alt"
             v-bind="profileClickEvent(linkedIn, 'contact')"
-            >LinkedIn</a
+            ><Icon
+              :name="linkIcon(linkedIn)"
+              class="mr-1 align-[-0.15em]"
+              aria-hidden="true"
+            />LinkedIn</a
           >
           ·
           <a
@@ -309,7 +313,11 @@ const topics = [
             :rel="externalLinkRel(telegram)"
             class="contact-alt"
             v-bind="profileClickEvent(telegram, 'contact')"
-            >Telegram</a
+            ><Icon
+              :name="linkIcon(telegram)"
+              class="mr-1 align-[-0.15em]"
+              aria-hidden="true"
+            />Telegram</a
           >
         </p>
       </div>

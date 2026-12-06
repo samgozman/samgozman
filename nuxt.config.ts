@@ -199,6 +199,24 @@ export default defineNuxtConfig({
         weights: ['300', '400', '500', '600', '700', '800', '900'],
         display: 'swap',
         styles: ['normal']
+      },
+      // The main site's type: Geist for text and headings, Geist Mono for labels and dates.
+      // Poppins stays for the `gozman.` wordmark, the OG images and the Recurred pages.
+      {
+        name: 'Geist',
+        provider: 'google',
+        global: true,
+        weights: ['400', '500', '600', '700'],
+        display: 'swap',
+        styles: ['normal']
+      },
+      {
+        name: 'Geist Mono',
+        provider: 'google',
+        global: true,
+        weights: ['400', '500'],
+        display: 'swap',
+        styles: ['normal']
       }
     ]
   },
@@ -213,17 +231,17 @@ export default defineNuxtConfig({
         },
         // Keyed (like apple-touch-icon below) so layouts/recurred.vue can
         // swap in its own values instead of relying on unhead's name dedupe.
-        { key: 'theme-color', name: 'theme-color', content: '#f97316' },
+        { key: 'theme-color', name: 'theme-color', content: '#fbfaf8' },
         {
           key: 'theme-color-light',
           name: 'theme-color',
-          content: '#f97316',
+          content: '#fbfaf8',
           media: '(prefers-color-scheme: light)'
         },
         {
           key: 'theme-color-dark',
           name: 'theme-color',
-          content: '#f97316',
+          content: '#fbfaf8',
           media: '(prefers-color-scheme: dark)'
         },
         { property: 'og:locale', content: 'en_US' },
@@ -260,7 +278,7 @@ export default defineNuxtConfig({
             ]
           : [],
       bodyAttrs: {
-        class: 'bg-orange-500'
+        class: 'bg-canvas'
       },
       htmlAttrs: {
         lang: 'en'

@@ -25,6 +25,6 @@ defineProps<{ id?: string }>()
 
 .anchor:hover {
   opacity: 1;
-  color: oklch(var(--p));
+  color: var(--color-link);
 }
 </style>

@@ -7,18 +7,23 @@ const props = defineProps<{
   createdAt: Date
 }>()
 
-const parsedMarkdown = await parseMarkdown(props.value, {
-  rehype: {
-    plugins: {
-      'rehype-external-links': {
-        options: {
-          rel: (element: { properties?: Record<string, unknown> }) =>
-            isEndorsedUrl(String(element.properties?.href ?? '')) ? [] : ['nofollow']
+// Parse once on the server and ship the result in the payload. Parsing again in the browser
+// re-ran the highlighter through an API route and swapped the server's highlighted code for
+// plain text on hydration.
+const { data: parsedMarkdown } = await useAsyncData(`md-${props.id}`, () =>
+  parseMarkdown(props.value, {
+    rehype: {
+      plugins: {
+        'rehype-external-links': {
+          options: {
+            rel: (element: { properties?: Record<string, unknown> }) =>
+              isEndorsedUrl(String(element.properties?.href ?? '')) ? [] : ['nofollow']
+          }
         }
       }
     }
-  }
-})
+  })
+)
 
 const publishedLabel = computed(() => {
   const d = props.createdAt
@@ -42,7 +47,7 @@ const publishedLabel = computed(() => {
 
 <template>
   <ElementsArticleProse>
-    <ContentRenderer :value="parsedMarkdown" />
+    <ContentRenderer v-if="parsedMarkdown" :value="parsedMarkdown" />
     <p
       class="not-prose mt-10 border-t border-hairline pt-4 font-geist-mono text-sm text-muted tabular-nums"
     >

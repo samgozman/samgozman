@@ -7,6 +7,16 @@ import { recurredSitemapEntries } from './utils/recurred/sitemap'
 const buildTime = new Date().toISOString()
 
 export default defineNuxtConfig({
+  hooks: {
+    // Fail the build, not the live site, when a post's frontmatter is broken.
+    'build:before': async () => {
+      const { readdirSync, readFileSync } = await import('node:fs')
+      const { parsePost } = await import('./server/utils/posts')
+      for (const file of readdirSync('posts').filter((f) => f.endsWith('.md'))) {
+        parsePost(file.slice(0, -3), readFileSync(`posts/${file}`, 'utf8'))
+      }
+    }
+  },
   compatibilityDate: '2026-04-03',
   site: {
     url: 'https://gozman.space',

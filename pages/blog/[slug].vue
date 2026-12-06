@@ -1,12 +1,13 @@
 <script setup lang="ts">
-// Rebuild the page when moving between posts, so its data and head follow the slug.
-definePageMeta({ key: (route) => route.fullPath })
-
 const articleEl = ref<HTMLElement | null>(null)
 
 const route = useRoute()
 const { baseUrl } = useRuntimeConfig().public
 const slug = route.params.slug as string
+// Only real slugs reach the data layer; anything else (encoded slashes, dots, query marks) 404s.
+if (!/^[a-z0-9-]+$/.test(slug)) {
+  throw createError({ statusCode: 404, statusMessage: 'Page Not Found', fatal: true })
+}
 const pageURL = `${baseUrl}/blog/${slug}`
 
 const { data: post, error } = await useFetch(`/api/posts/${slug}`, { key: `post-${slug}` })

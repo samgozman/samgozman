@@ -51,12 +51,25 @@ export function readingTimeSeconds(words: number): number {
 export function parsePost(slug: string, raw: string): Post {
   const match = raw.match(FRONTMATTER)
   if (!match) throw new Error(`posts/${slug}.md has no frontmatter`)
-  const fm = parseYAML<Record<string, unknown>>(match[1]!)
+  let fm: Record<string, unknown>
+  try {
+    fm = parseYAML<Record<string, unknown>>(match[1]!)
+  } catch (e) {
+    throw new Error(`posts/${slug}.md: invalid frontmatter: ${(e as Error).message}`)
+  }
   const content = raw.slice(match[0].length)
   const str = (key: string) => {
     const v = fm[key]
     if (typeof v !== 'string' || !v) throw new Error(`posts/${slug}.md: "${key}" must be a string`)
     return v
+  }
+  const date = (key: string) => {
+    const value = str(key)
+    if (Number.isNaN(Date.parse(value))) throw new Error(`posts/${slug}.md: "${key}" is not a date`)
+    return new Date(value).toISOString()
+  }
+  if (fm.keywords !== undefined && !Array.isArray(fm.keywords)) {
+    throw new Error(`posts/${slug}.md: "keywords" must be a list`)
   }
   const words = countWords(content)
   return {
@@ -64,8 +77,8 @@ export function parsePost(slug: string, raw: string): Post {
     title: str('title'),
     description: str('description'),
     keywords: Array.isArray(fm.keywords) ? fm.keywords.map(String) : [],
-    createdAt: new Date(str('createdAt')).toISOString(),
-    updatedAt: new Date(str('updatedAt')).toISOString(),
+    createdAt: date('createdAt'),
+    updatedAt: date('updatedAt'),
     readingTime: readingTimeSeconds(words),
     wordCount: words,
     content
@@ -86,7 +99,11 @@ export function getPosts(): Promise<Post[]> {
       })
     )
     return posts.sort((a, b) => b.createdAt.localeCompare(a.createdAt))
-  })()
+  })().catch((e) => {
+    // Don't cache a failure; the next request tries again.
+    cache = undefined
+    throw e
+  })
   return cache
 }
 

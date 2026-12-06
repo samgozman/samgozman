@@ -26,14 +26,17 @@ useSchemaOrg([
   defineBreadcrumb({
     itemListElement: [
       { name: 'Home', item: '/' },
-      { name: 'Blog', item: '/blog' }
+      { name: 'Writing', item: '/blog' }
     ]
   })
 ])
 
 defineOgImage('Default', { title: 'Blog' })
 
-const { data: allPosts } = await useFetch('/api/posts', { key: 'posts' })
+const { data: allPosts, error } = await useFetch('/api/posts', { key: 'posts' })
+if (error.value) {
+  throw createError({ statusCode: 500, statusMessage: 'Failed to load posts', fatal: true })
+}
 
 const total = computed(() => allPosts.value?.length ?? 0)
 const totalPages = computed(() => Math.max(1, Math.ceil(total.value / PER_PAGE)))

@@ -18,5 +18,7 @@ export default defineEventHandler(async (event) => {
   )
 
   setHeader(event, 'content-type', 'text/markdown; charset=UTF-8')
+  // For AI tools, not search results: it duplicates every post on one URL.
+  setHeader(event, 'x-robots-tag', 'noindex')
   return `${profileMarkdown(baseUrl)}\n${sections.join('\n')}`
 })

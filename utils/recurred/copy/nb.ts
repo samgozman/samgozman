@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Abonnementsoversikt for iPhone, iPad og Mac',
     title: 'Se alle fornyelser *før pengene trekkes.*',
     text: 'Recurred viser hva som fornyes snart, varsler før prøveperioder går ut og peker ut det du kan si opp.',
-    chips: ['Uten konto', 'Uten bankpålogging', '24 språk'],
+    chips: ['Uten konto', 'Uten bankpålogging', 'På norsk'],
     note: 'Gratis å laste ned. Ingen reklame.',
     alt: 'Recurred på iPhone: det som fornyes snart, og alle abonnementene med pris og fornyelsesdato'
   },

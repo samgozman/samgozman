@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Abo-Manager für iPhone, iPad & Mac',
     title: 'Kein Abo verlängert sich mehr *unbemerkt.*',
     text: 'Recurred zeigt, was als Nächstes ansteht, warnt vor auslaufenden Testphasen und verrät, was weg kann.',
-    chips: ['Kein Konto', 'Kein Bank-Login', '24 Sprachen'],
+    chips: ['Kein Konto', 'Kein Bank-Login', 'Auf Deutsch'],
     note: 'Kostenlos laden. Keine Werbung.',
     alt: 'Recurred auf dem iPhone: die nächsten Verlängerungen und alle Abos mit Preis und Verlängerungsdatum'
   },

@@ -16,7 +16,7 @@ export default {
     eyebrow: 'Suivi d’abonnements pour iPhone, iPad et Mac',
     title: 'Plus jamais de *prélèvement surprise.*',
     text: 'Vos prochains renouvellements, un rappel avant la fin des essais gratuits et ce qui mérite d’être résilié.',
-    chips: ['Sans compte', 'Sans accès bancaire', '24 langues'],
+    chips: ['Sans compte', 'Sans accès bancaire', 'En français'],
     note: 'Téléchargement gratuit, sans pub.',
     alt: 'Recurred sur iPhone\u00a0: ce qui se renouvelle bientôt, et chaque abonnement avec son prix et sa date de renouvellement'
   },

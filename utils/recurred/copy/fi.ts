@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Tilausten hallinta iPhonelle, iPadille ja Macille',
     title: 'Tiedät etukäteen, *mitä tililtäsi lähtee.*',
     text: 'Näet tulevat veloitukset, saat muistutuksen ennen kokeilun loppua ja huomaat, mistä kannattaa luopua.',
-    chips: ['Ei tiliä', 'Ei pankkitunnuksia', 'Täysin suomeksi'],
+    chips: ['Ei tiliä', 'Ei pankkitunnuksia', 'Suomeksi'],
     note: 'Ilmainen lataus. Ei mainoksia.',
     alt: 'Recurred iPhonessa: seuraavaksi uusiutuvat ja kaikki tilaukset hintoineen ja uusiutumispäivineen'
   },

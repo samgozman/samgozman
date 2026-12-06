@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Abonnementsoversigt til iPhone, iPad og Mac',
     title: 'Styr på alle fornyelser, *før pengene trækkes.*',
     text: 'Se, hvad der snart fornyes, få besked, før gratis prøveperioder udløber, og find det, du kan undvære.',
-    chips: ['Ingen konto', 'Ingen bankadgang', '24 sprog'],
+    chips: ['Ingen konto', 'Ingen bankadgang', 'På dansk'],
     note: 'Gratis at hente. Ingen reklamer.',
     alt: 'Recurred på iPhone: de næste fornyelser og alle abonnementer med pris og fornyelsesdato'
   },

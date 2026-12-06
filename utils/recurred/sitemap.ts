@@ -9,7 +9,7 @@
 import { FEATURE_SLUGS, recurredFeaturePath, recurredFeaturesPath } from './features/meta'
 import { RECURRED_LOCALES, recurredPath, type RecurredLocale } from './locales'
 
-export const RECURRED_CONTENT_UPDATED = '2026-12-05'
+export const RECURRED_CONTENT_UPDATED = '2026-12-06'
 
 type Entry = {
   loc: string

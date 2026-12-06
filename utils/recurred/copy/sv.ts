@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Prenumerationskoll för iPhone, iPad och Mac',
     title: 'Ha koll på varje förnyelse *innan pengarna dras.*',
     text: 'Se vad som förnyas härnäst, bli påmind innan en gratis provperiod går ut och hitta det du kan säga upp.',
-    chips: ['Inget konto', 'Ingen bankkoppling', '24 språk'],
+    chips: ['Inget konto', 'Ingen bankkoppling', 'På svenska'],
     note: 'Gratis att hämta. Ingen reklam.',
     alt: 'Recurred på iPhone: vad som förnyas härnäst och alla prenumerationer med pris och förnyelsedatum'
   },

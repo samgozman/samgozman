@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Správce předplatných pro iPhone, iPad a Mac',
     title: 'O každém obnovení víte *dřív, než zaplatíte.*',
     text: 'Recurred ukáže, co se obnoví nejdřív, připomene konec zkušebního období a pomůže najít, co zrušit.',
-    chips: ['Bez účtu', 'Bez napojení na banku', '24 jazyků'],
+    chips: ['Bez účtu', 'Bez napojení na banku', 'V češtině'],
     note: 'Zdarma ke stažení. Bez reklam.',
     alt: 'Recurred na iPhonu: co se obnoví nejdřív a všechna předplatná s cenou a datem obnovení'
   },

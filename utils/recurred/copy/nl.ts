@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Abonnementen bijhouden op iPhone, iPad & Mac',
     title: 'Elke verlenging in beeld, *voordat je betaalt.*',
     text: 'Je ziet wat binnenkort wordt verlengd en wat weg kan, en krijgt een seintje vóór je proefperiode afloopt.',
-    chips: ['Geen account', 'Geen bankkoppeling', '24 talen'],
+    chips: ['Geen account', 'Geen bankkoppeling', 'In het Nederlands'],
     note: 'Gratis download. Geen advertenties.',
     alt: 'Recurred op iPhone: wat er binnenkort wordt verlengd en elk abonnement met prijs en verlengdatum'
   },

@@ -11,7 +11,7 @@ export default {
     eyebrow: 'iPhone, iPad ve Mac için abonelik takibi',
     title: 'Her yenilemeden *önce haberiniz olsun.*',
     text: 'Yaklaşan ödemeleri görün, ücretsiz deneme bitmeden hatırlatma alın, gereksiz abonelikleri fark edin.',
-    chips: ['Hesap gerekmez', 'Bankaya bağlanmaz', 'Tamamen Türkçe'],
+    chips: ['Hesap gerekmez', 'Bankaya bağlanmaz', 'Türkçe'],
     note: 'Ücretsiz indirin, reklam yok.',
     alt: 'iPhone’da Recurred: yakında yenilenecekler ve her aboneliğin fiyatı ile yenileme tarihi'
   },

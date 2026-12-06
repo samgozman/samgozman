@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Controle de assinaturas para iPhone, iPad e Mac',
     title: 'Saiba o que vai renovar *antes da cobrança.*',
     text: 'Veja as próximas renovações, receba um aviso antes do fim do teste grátis e descubra o que cortar.',
-    chips: ['Sem cadastro', 'Sem acesso ao banco', '24 idiomas'],
+    chips: ['Sem cadastro', 'Sem acesso ao banco', 'Em português'],
     note: 'Download grátis. Sem anúncios.',
     alt: 'Recurred no iPhone: as próximas renovações e todas as assinaturas com preço e data de renovação'
   },

@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Gestione abbonamenti per iPhone, iPad e Mac',
     title: 'Ogni rinnovo lo vedi *prima di pagarlo.*',
     text: 'Scopri cosa si rinnova a breve, ricevi un avviso prima che scada una prova gratuita e capisci cosa disdire.',
-    chips: ['Senza account', 'Senza login bancario', '24 lingue'],
+    chips: ['Senza account', 'Senza login bancario', 'In italiano'],
     note: 'Gratis, senza pubblicità.',
     alt: 'Recurred su iPhone: i prossimi rinnovi e tutti gli abbonamenti, con prezzo e data di rinnovo'
   },

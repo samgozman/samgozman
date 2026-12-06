@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Control de suscripciones para iPhone, iPad y Mac',
     title: 'Cada renovación, *antes de que te cobren.*',
     text: 'Mira qué toca pagar, recibe un aviso antes de que acabe una prueba gratis y descubre qué puedes cancelar.',
-    chips: ['Sin cuenta', 'Sin acceso al banco', '24 idiomas'],
+    chips: ['Sin cuenta', 'Sin acceso al banco', 'En español'],
     note: 'Descarga gratuita. Sin anuncios.',
     alt: 'Recurred en iPhone: lo que se renueva pronto y cada suscripción con su precio y fecha de renovación'
   },

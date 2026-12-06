@@ -11,7 +11,7 @@ export default {
     eyebrow: 'Menedżer subskrypcji na iPhone’a, iPada i Maca',
     title: 'Wiesz o każdym odnowieniu, *zanim zapłacisz.*',
     text: 'Widzisz, co zaraz się odnowi, masz przypomnienie o końcu okresu próbnego i podpowiedź, co anulować.',
-    chips: ['Bez konta', 'Bez dostępu do banku', '24 języki'],
+    chips: ['Bez konta', 'Bez dostępu do banku', 'Po polsku'],
     note: 'Pobierz za darmo. Bez reklam.',
     alt: 'Recurred na iPhonie: najbliższe odnowienia i wszystkie subskrypcje z ceną i datą odnowienia'
   },

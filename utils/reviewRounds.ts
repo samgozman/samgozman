@@ -22,74 +22,80 @@ export const reviewRounds: ReviewRound[] = [
       '    return store.MarkRefunded(ctx, r.ID)',
       '}'
     ],
-    bug: [2, 6],
+    bug: [2, 4, 6],
     hint: 'Think about what the retry does if the last line fails.',
-    why: '<b>Double refund.</b> If <code>MarkRefunded</code> fails after the transfer went through, the retry sends the money again. Give the transfer an idempotency key derived from the refund, so a retry finds the first transfer instead of making a second. When in doubt, under-pay and reconcile: a missing refund is a ticket, a double one is a loss.'
+    why: '<b>Double refund.</b> If the transfer times out after the bank executed it, or <code>MarkRefunded</code> fails afterwards, the retry sends the money again. Give the transfer an idempotency key derived from the refund ID, so a retry finds the first transfer instead of making a second. When the outcome is unknown, look it up before sending again: a late refund is a ticket, a duplicate one is a loss.'
   },
   {
-    brief: 'A 1.5% fee on every card payment.',
-    sub: 'Runs for every payment, all day.',
+    brief: 'A 1.5% fee on every card payment, rounded half up to the cent.',
+    sub: 'A 67.00 payment should pay a 1.01 fee.',
     code: [
-      'func CardFee(amount float64) float64 {',
-      '    const rate = 0.015',
-      '    return amount * rate',
+      'type Payment struct {',
+      '    ID     string',
+      '    Amount float64 // dollars',
+      '}',
+      '',
+      'func CardFee(p Payment) float64 {',
+      '    fee := p.Amount * 0.015',
+      '    return math.Round(fee*100) / 100',
       '}'
     ],
-    bug: [1, 2, 3],
+    bug: [3, 6, 7, 8],
     hint: 'Look at the types before the maths.',
-    why: "<b>Money in floats.</b> <code>float64</code> can't represent most decimal amounts exactly, and the error adds up across millions of payments. Keep money in integer minor units (or a decimal type), and round once, at a point the product has agreed on."
+    why: "<b>Money in floats.</b> Binary floats can't hold most decimal amounts exactly: at runtime 67 × 0.015 is 1.00499999999999989…, just under 1.005, so this returns 1.00 instead of 1.01. Do money arithmetic with a decimal type (<code>shopspring/decimal</code> in Go, <code>NUMERIC</code> in Postgres), and round once, with a rounding rule the product has agreed on."
   },
   {
-    brief: 'A monthly plan renews 30 days after sign-up. On what date?',
+    brief: 'A free trial ends 30 days after sign-up. On what date?',
     sub: 'The customer signed up at 08:30 their time, in Tokyo (UTC+9).',
     code: [
-      'func RenewalDate(s Subscription) time.Time {',
-      '    started := s.CreatedAt // stored in UTC',
+      'func TrialEnd(s Subscription) time.Time {',
+      '    started := s.CreatedAt.UTC()',
       '    y, m, day := started.Date()',
       '    return time.Date(y, m, day+30, 0, 0, 0, 0, time.UTC)',
       '}'
     ],
-    bug: [3, 4],
-    hint: 'What calendar day was it for the customer?',
-    why: "<b>Off by one day.</b> 08:30 in Tokyo is 23:30 the previous day in UTC, so taking the calendar date in UTC starts the period a day early, and the plan renews a day before the customer expects. Take the date in the customer's time zone before doing calendar arithmetic."
+    bug: [2, 3, 4],
+    hint: 'Which calendar day did the trial start on, for the customer?',
+    why: "<b>Off by one day.</b> 08:30 in Tokyo is 23:30 the previous day in UTC, so taking the calendar date in UTC starts the trial a day early, and it ends a day before the customer expects. Do calendar arithmetic in the customer's time zone: take the date from <code>s.CreatedAt.In(loc)</code> and build the end date in <code>loc</code> too."
   },
   {
     brief: 'Email every customer their monthly statement, page by page.',
-    sub: 'New customers sign up while this runs.',
+    sub: 'Customers sign up and close their accounts while this runs.',
     code: [
       'for offset := 0; ; offset += pageSize {',
-      '    rows, err := db.Query(ctx,',
+      '    page, err := queryCustomers(ctx,',
       '        `SELECT id, email FROM customers',
       '         LIMIT $1 OFFSET $2`, pageSize, offset)',
       '    if err != nil { return err }',
-      '    if !sendStatements(rows) { break }',
+      '    if len(page) == 0 { break }',
+      '    sendStatements(ctx, page) // queues emails; failures retried per customer',
       '}'
     ],
-    bug: [3, 4],
+    bug: [1, 3, 4],
     hint: 'In what order does the database return those rows?',
-    why: '<b>Pagination without an order.</b> Without <code>ORDER BY</code> the database may return rows in any order, so pages can overlap and skip customers, silently: someone gets two statements, someone gets none. Paginate on a stable key (keyset: <code>WHERE id &gt; $last ORDER BY id</code>), which also stays correct while new rows arrive.'
+    why: "<b>Pagination without an order.</b> Without <code>ORDER BY</code> the database may return rows in any order, so pages overlap and skip customers, silently: someone gets two statements, someone gets none. Even ordered, <code>OFFSET</code> shifts when rows are deleted mid-run. Paginate on a stable key instead (keyset: <code>WHERE id &gt; $last ORDER BY id LIMIT $n</code>), which deletes and inserts can't shift."
   },
   {
     brief: 'Withdraw 100 if the balance covers it.',
     sub: 'Two withdrawals from the same account can arrive at the same moment.',
     code: [
       'BEGIN;',
-      'SELECT balance FROM accounts WHERE id = 42;  -- 500',
-      '-- the app checks 500 >= 100, then writes 500 - 100',
-      'UPDATE accounts SET balance = 400 WHERE id = 42;',
+      'SELECT balance FROM accounts WHERE id = 42;  -- 500, the app checks >= 100',
+      'UPDATE accounts SET balance = 400 WHERE id = 42;  -- the app wrote 500 - 100',
+      'INSERT INTO ledger (account_id, amount) VALUES (42, -100);',
       'COMMIT;'
     ],
-    bug: [2, 4],
+    bug: [1, 2, 3],
     hint: 'What happens if two of these run at once?',
-    why: '<b>Lost update.</b> Under the default isolation level, both transactions read 500 and both write 400: 200 goes out and only 100 is debited. Make the check and the write one statement, <code>UPDATE accounts SET balance = balance - 100 WHERE id = 42 AND balance &gt;= 100</code>, and look at the rows affected, or lock the row first with <code>SELECT ... FOR UPDATE</code>.'
+    why: "<b>Lost update.</b> Under READ COMMITTED, Postgres's default, both transactions read 500 and both write 400: 200 goes out and only 100 is debited. Make the check and the write one statement, <code>UPDATE accounts SET balance = balance - 100 WHERE id = 42 AND balance &gt;= 100</code>, and look at the rows affected, or lock the row first with <code>SELECT ... FOR UPDATE</code>. Under REPEATABLE READ or SERIALIZABLE, Postgres aborts the second transaction instead, and the app has to retry it."
   },
   {
     brief: 'Split a payment into equal instalments.',
-    sub: '100.00 over three months, amounts in cents.',
+    sub: '100.00 over three months.',
     code: [
-      'func Instalments(total int64, n int64) []int64 {',
-      '    part := total / n',
-      '    out := make([]int64, n)',
+      'func Instalments(total decimal.Decimal, n int) []decimal.Decimal {',
+      '    part := total.Div(decimal.NewFromInt(int64(n))).Round(2)',
+      '    out := make([]decimal.Decimal, n)',
       '    for i := range out {',
       '        out[i] = part',
       '    }',
@@ -98,29 +104,43 @@ export const reviewRounds: ReviewRound[] = [
     ],
     bug: [2, 5],
     hint: 'Add the instalments back up.',
-    why: '<b>The lost cent.</b> 10000 / 3 is 3333, and three of those make 9999: every uneven split loses money. Give the remainder to one instalment, usually the first or the last, and test the invariant that the parts always sum to the total.'
+    why: "<b>Parts that don't add up.</b> A decimal type stops float errors, but 100.00 / 3 still has to round: 33.33 × 3 is 99.99. Over six months each part rounds up to 16.67 instead, and the customer pays 100.02. Round each part down, hand out the leftover cents one at a time, and test that the parts always sum to the total."
   },
   {
-    brief: 'Charge monthly, on the same day as the first charge.',
-    sub: 'The first charge was on 31 January.',
-    code: ['func NextCharge(last time.Time) time.Time {', '    return last.AddDate(0, 1, 0)', '}'],
-    bug: [2],
-    hint: 'What date is 31 February?',
-    why: '<b>Month-end overflow.</b> Go normalizes 31 February to 3 March (2 March in a leap year). February is skipped, and because each charge is computed from the last one, the billing day drifts to the 3rd for good. Clamp to the last day of the target month, and compute every charge from the original anchor date.'
+    brief: 'Plan a year of monthly charges from the first one.',
+    sub: 'The first charge was on 31 January 2027.',
+    code: [
+      'func Schedule(first time.Time, months int) []time.Time {',
+      '    dates := []time.Time{first}',
+      '    for i := 1; i < months; i++ {',
+      '        prev := dates[len(dates)-1]',
+      '        dates = append(dates, prev.AddDate(0, 1, 0))',
+      '    }',
+      '    return dates',
+      '}'
+    ],
+    bug: [4, 5],
+    hint: 'Walk through the first three dates.',
+    why: '<b>Month-end overflow.</b> <code>AddDate</code> normalizes 31 February 2027 to 3 March, so February has no charge and, because each date is built from the previous one, every later charge drifts to the 3rd. Compute each date from the first one and clamp to the last day of the month: 31 Jan, 28 Feb, 31 Mar, 30 Apr.'
   },
   {
     brief: 'Charge a card, retrying on network errors.',
-    sub: 'The payment provider deduplicates requests by idempotency key.',
+    sub: 'The payment provider supports idempotency keys.',
     code: [
+      'var err error',
       'for attempt := 0; attempt < 3; attempt++ {',
       '    key := uuid.NewString()',
-      '    err = psp.Charge(ctx, card, amount, key)',
-      '    if !isNetworkError(err) {',
+      '    err = psp.Charge(ctx, ChargeRequest{',
+      '        Card: card, Amount: amount, IdempotencyKey: key,',
+      '    })',
+      '    if err == nil || !isRetryable(err) {',
       '        break',
       '    }',
-      '}'
+      '    if attempt < 2 { if err := sleepCtx(ctx, backoff(attempt)); err != nil { return err } }',
+      '}',
+      'return err'
     ],
-    bug: [2],
+    bug: [3, 5],
     hint: 'What does the provider see on the second attempt?',
     why: "<b>A new key per attempt.</b> A timeout doesn't mean the charge failed. With a fresh key the provider sees every retry as a new payment and can charge the card three times. Create the key once per payment, before the loop, and store it with the payment so a restarted process reuses it too."
   },
@@ -137,7 +157,7 @@ export const reviewRounds: ReviewRound[] = [
     ],
     bug: [5, 6],
     hint: 'What if the commit fails?',
-    why: "<b>Publish before commit.</b> If the commit fails, the event is already out, and the customer gets a receipt for a payment that doesn't exist. Publishing after the commit has the opposite problem: a crash in between loses the event. Write the event to an outbox table in the same transaction and publish from there."
+    why: "<b>Publish before commit.</b> If the commit fails, the event is already out, and the customer gets a receipt for a payment that doesn't exist. Publishing after the commit has the opposite problem: a crash in between loses the event. Write the event to an outbox table in the same transaction and publish from there. Delivery is then at least once, so the receipt service dedupes on the payment ID."
   },
   {
     brief: 'Ask the payment provider for the status of a transfer.',
@@ -145,40 +165,49 @@ export const reviewRounds: ReviewRound[] = [
     code: [
       'var client = &http.Client{}',
       '',
-      'func TransferStatus(id string) (*http.Response, error) {',
-      '    return client.Get(providerURL + "/transfers/" + id)',
-      '}'
-    ],
-    bug: [1, 4],
-    hint: 'How long does this wait if the provider stops answering?',
-    why: '<b>No timeout.</b> A zero-value <code>http.Client</code> waits forever. When the provider hangs, every checkout hangs with it until the server runs out of connections. Set <code>Timeout</code> on the client, and pass the request context with <code>http.NewRequestWithContext</code> so a cancelled checkout stops waiting too.'
-  },
-  {
-    brief: 'Add up the transfers in a batch, in cents.',
-    sub: 'Business customers send batches with a few large transfers.',
-    code: [
-      'func BatchTotal(amounts []int32) int32 {',
-      '    var total int32',
-      '    for _, a := range amounts {',
-      '        total += a',
+      'func TransferStatus(ctx context.Context, id string) (string, error) {',
+      '    resp, err := client.Get(providerURL + "/transfers/" + id)',
+      '    if err != nil {',
+      '        return "", err',
       '    }',
-      '    return total',
+      '    defer resp.Body.Close()',
+      '    if resp.StatusCode != http.StatusOK {',
+      '        return "", fmt.Errorf("provider: %s", resp.Status)',
+      '    }',
+      '    return decodeStatus(resp.Body)',
       '}'
     ],
-    bug: [1, 2, 4],
-    hint: 'How large can an int32 get?',
-    why: '<b>Silent overflow.</b> An int32 tops out at 2,147,483,647 cents, about 21.4 million. Past that the sum wraps around to a negative number with no error at all. Use int64 for money in minor units, and guard totals that can grow without a bound.'
+    bug: [1, 3, 4],
+    hint: 'How long does this wait if the provider stops answering?',
+    why: '<b>No timeout.</b> <code>http.Client</code> has no overall timeout by default, and <code>ctx</code> is never passed on. If the provider accepts the connection and stops answering, the call waits as long as the connection stays open, and every checkout hangs with it. Set <code>Timeout</code> on the client and build the request with <code>http.NewRequestWithContext(ctx, ...)</code>, so a cancelled checkout stops waiting too.'
   },
   {
-    brief: 'Show a customer the total of all their accounts.',
-    sub: 'A customer can hold accounts in several currencies.',
+    brief: 'Find the payments that still need to be settled.',
+    sub: 'A new payment has no settlement status until the settlement job first picks it up.',
     code: [
-      'SELECT SUM(balance) AS total  -- minor units',
-      'FROM accounts',
-      'WHERE customer_id = $1;'
+      'SELECT id, amount, currency',
+      'FROM payments',
+      "WHERE status = 'captured'",
+      "  AND settlement_status <> 'settled'",
+      'ORDER BY id;'
     ],
-    bug: [1],
+    bug: [4],
+    hint: "What does this return for a payment the job hasn't touched yet?",
+    why: "<b>NULL drops out.</b> <code>NULL &lt;&gt; 'settled'</code> is NULL, not true, so payments the job hasn't touched yet, the ones that most need settling, never show up. Make the column <code>NOT NULL DEFAULT 'pending'</code> and select the states you mean (<code>settlement_status IN ('pending', 'failed')</code>), or at least write <code>IS DISTINCT FROM 'settled'</code>."
+  },
+  {
+    brief: "Show a customer's total balance on their home screen.",
+    sub: 'They keep a current and a savings account at home, and a travel account in another currency.',
+    code: [
+      'SELECT c.name,',
+      '       COALESCE(SUM(a.balance), 0) AS total',
+      'FROM customers c',
+      "LEFT JOIN accounts a ON a.customer_id = c.id AND a.status = 'open'",
+      'WHERE c.id = $1',
+      'GROUP BY c.id, c.name;'
+    ],
+    bug: [2, 6],
     hint: 'What unit is each balance in?',
-    why: '<b>Mixed currencies.</b> 100 dollars plus 100 yen is not 200 of anything, and minor units differ too: a dollar has 100 cents, a yen has none. Keep the currency next to every amount, total per currency (<code>GROUP BY currency</code>), and convert at a stated rate when you need a single number.'
+    why: '<b>Mixed currencies.</b> Customers can hold accounts in several currencies, and 100 dollars plus 100 yen is not 200 of anything. Keep the currency next to every amount, total per currency (<code>SELECT a.currency, SUM(a.balance) ... GROUP BY a.currency</code>), and convert at a stated rate when you need a single number.'
   }
 ]

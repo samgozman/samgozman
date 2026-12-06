@@ -3,29 +3,52 @@ import { reviewRounds } from '~/utils/reviewRounds'
 
 type RoundResult = 'done' | 'miss' | null
 
+// One playthrough is four rounds. The first deck is always the first four, so the server and
+// the browser render the same thing; Play again deals four the visitor hasn't seen yet.
+const PER_GAME = 4
+const deck = ref<number[]>([0, 1, 2, 3])
+const seen = new Set<number>(deck.value)
+
+function dealNewDeck(): number[] {
+  let pool = reviewRounds.map((_, i) => i).filter((i) => !seen.has(i))
+  if (pool.length < PER_GAME) {
+    // Everything has been seen: start over, but avoid repeating the deck just played.
+    seen.clear()
+    pool = reviewRounds.map((_, i) => i).filter((i) => !deck.value.includes(i))
+  }
+  const picked: number[] = []
+  while (picked.length < PER_GAME && pool.length) {
+    picked.push(pool.splice(Math.floor(Math.random() * pool.length), 1)[0]!)
+  }
+  picked.forEach((i) => seen.add(i))
+  return picked
+}
+
 const index = ref(0)
 const score = ref(0)
 // Wrong picks in the current round. Two of them reveal the answer.
 const tries = ref(0)
 const revealed = ref(false)
 const lead = ref('')
-const results = ref<RoundResult[]>(reviewRounds.map(() => null))
+const results = ref<RoundResult[]>(Array(PER_GAME).fill(null))
 const wrongLines = ref<number[]>([])
 const rightLines = ref<number[]>([])
 const briefEl = ref<HTMLElement | null>(null)
 
-const round = computed(() => reviewRounds[index.value]!)
-const isLast = computed(() => index.value === reviewRounds.length - 1)
+const round = computed(() => reviewRounds[deck.value[index.value]!]!)
+const isLast = computed(() => index.value === PER_GAME - 1)
 const hint = computed(() => (tries.value === 1 && !revealed.value ? round.value.hint : ''))
 
 // Light keyword colouring, built as plain text segments so nothing goes through v-html.
-const KEYWORDS = /\b(func|return|if|for|nil|err)\b/
+const KEYWORDS =
+  /\b(func|return|if|for|nil|err|var|const|BEGIN|COMMIT|SELECT|FROM|WHERE|UPDATE|SET|AND|AS|SUM)\b/
 interface Segment {
   text: string
   kind: 'kw' | 'comment' | 'plain'
 }
 function segments(line: string): Segment[] {
-  const at = line.indexOf('//')
+  // Go and SQL comments; ignores '//' inside a string like "https://".
+  const at = line.search(/(^|\s)(\/\/|--)\s/)
   const code = at >= 0 ? line.slice(0, at) : line
   const out: Segment[] = code
     .split(KEYWORDS)
@@ -77,7 +100,8 @@ function next() {
 
 function playAgain() {
   score.value = 0
-  results.value = reviewRounds.map(() => null)
+  results.value = Array(PER_GAME).fill(null)
+  deck.value = dealNewDeck()
   startRound(0)
 }
 
@@ -96,7 +120,7 @@ const dotClass = (r: RoundResult) =>
     <div
       class="flex items-center justify-between border-b border-hairline px-[18px] py-3.5 font-geist-mono text-[13px] text-muted"
     >
-      <span>bug {{ index + 1 }} of {{ reviewRounds.length }}</span>
+      <span>bug {{ index + 1 }} of {{ PER_GAME }}</span>
       <span class="flex gap-1.5" aria-hidden="true">
         <i
           v-for="(r, i) in results"
@@ -122,7 +146,7 @@ const dotClass = (r: RoundResult) =>
       <div class="w-max min-w-full">
         <button
           v-for="(segs, i) in lines"
-          :key="`${index}-${i}`"
+          :key="`${deck[index]}-${i}`"
           type="button"
           class="code-line"
           :class="lineClass(i + 1)"
@@ -162,18 +186,17 @@ const dotClass = (r: RoundResult) =>
           {{ lead }}
           <span v-html="round.why"></span>
           <span v-if="isLast" class="sr-only">
-            You got {{ score }} of {{ reviewRounds.length }} on the first try.
+            You got {{ score }} of {{ PER_GAME }} on the first try.
           </span>
         </template>
       </div>
       <div v-if="revealed" class="mt-3 flex flex-wrap items-center gap-4">
         <template v-if="isLast">
           <span>
-            <b class="font-semibold text-ink">{{ score }} of {{ reviewRounds.length }}</b> on the
-            first try.
+            <b class="font-semibold text-ink">{{ score }} of {{ PER_GAME }}</b> on the first try.
           </span>
           <NuxtLink to="/subscription" class="game-link"> Get the next one by email → </NuxtLink>
-          <button type="button" class="game-link" @click="playAgain">Play again</button>
+          <button type="button" class="game-link" @click="playAgain">Four new bugs →</button>
         </template>
         <button v-else type="button" class="game-pill" @click="next">
           Next bug <span aria-hidden="true" class="arrow">→</span>

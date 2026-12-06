@@ -20,4 +20,7 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
       <NavbarComponent />
     </div>
   </header>
+  <div class="container mx-auto max-w-6xl px-5 sm:hidden">
+    <NavTabs />
+  </div>
 </template>

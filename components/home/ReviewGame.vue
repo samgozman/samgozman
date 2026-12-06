@@ -175,7 +175,7 @@ const dotClass = (r: RoundResult) =>
     <div
       class="overflow-x-auto pt-2.5 pb-3.5 font-geist-mono text-xs leading-[1.75] md:text-[13.5px]"
     >
-      <div class="w-max min-w-full">
+      <div class="w-full sm:w-max sm:min-w-full">
         <button
           v-for="(segs, i) in lines"
           :key="`${deck[index]}-${i}`"
@@ -187,7 +187,7 @@ const dotClass = (r: RoundResult) =>
         >
           <span class="line-number" aria-hidden="true" v-text="i + 1"></span>
           <span class="sr-only" v-text="`Line ${i + 1}: `"></span>
-          <span class="whitespace-pre"
+          <span class="code-text"
             ><span
               v-for="(s, j) in segs"
               :key="j"
@@ -254,7 +254,15 @@ const dotClass = (r: RoundResult) =>
 @reference '../../assets/css/tailwind.css';
 
 .code-line {
-  @apply block min-h-6 w-full cursor-pointer border-l-[3px] border-transparent pr-[18px] text-left text-[#292524] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-link motion-reduce:transition-none;
+  @apply flex min-h-6 w-full cursor-pointer border-l-[3px] border-transparent pr-[18px] text-left text-[#292524] transition-colors focus-visible:outline-2 focus-visible:-outline-offset-2 focus-visible:outline-link motion-reduce:transition-none;
+}
+.line-number {
+  @apply flex-none;
+}
+/* Phones wrap long lines inside their row (continuations indent 2ch) instead of hiding the
+   end of the line off-screen; from sm up the block scrolls sideways like an editor. */
+.code-text {
+  @apply min-w-0 flex-1 whitespace-pre-wrap [overflow-wrap:anywhere] pl-[2ch] -indent-[2ch] sm:whitespace-pre sm:pl-0 sm:indent-0;
 }
 .code-line:not([aria-disabled='true']):hover {
   @apply border-hairline bg-[#fafaf9];

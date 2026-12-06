@@ -28,7 +28,7 @@ html {
 html {
   background-color: #fbfaf8;
   /* Anchors and focused elements land below the sticky header: two rows on phones, one from sm. */
-  scroll-padding-top: 7.75rem;
+  scroll-padding-top: 4.75rem;
 }
 @media (min-width: 640px) {
   html {

@@ -45,24 +45,6 @@ const links = [
       Get in touch <span aria-hidden="true" class="arrow">→</span>
     </NuxtLink>
   </div>
-
-  <!-- Phones: the sections as a row of tabs under the wordmark. No hamburger, four links fit. -->
-  <nav
-    class="-mx-1 flex border-t border-hairline text-[0.9375rem] font-medium sm:hidden"
-    aria-label="Main"
-  >
-    <NuxtLink
-      v-for="link in links"
-      :key="link.name"
-      :to="{ name: link.name }"
-      class="tab flex-auto px-1 py-3 text-center"
-      :class="{ 'tab-active': isActive(link.prefix) }"
-      :aria-current="isActive(link.prefix) ? 'page' : undefined"
-    >
-      {{ link.label }}
-    </NuxtLink>
-    <RecurredNavMark class="tab flex-auto px-1 py-3 text-center" />
-  </nav>
 </template>
 
 <style scoped>
@@ -87,16 +69,5 @@ const links = [
 }
 .contact-pill:hover .arrow {
   @apply translate-x-0.5;
-}
-
-.tab {
-  @apply relative text-muted transition-colors hover:text-ink;
-}
-.tab-active {
-  @apply text-ink;
-}
-.tab-active::after {
-  content: '';
-  @apply absolute bottom-0 left-1/2 h-[2px] w-6 -translate-x-1/2 rounded-full bg-brand;
 }
 </style>

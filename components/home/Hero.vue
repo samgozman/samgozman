@@ -24,7 +24,10 @@ const profiles = [
           <span class="block font-geist text-[15px] leading-[1.3] font-semibold text-ink">
             Sam Gozman
           </span>
-          Engineering manager · tech lead · backend engineer
+          <!-- Each role stays whole, with its separator, so a wrap never starts a line with "·". -->
+          <span class="whitespace-nowrap">Engineering manager ·</span>{{ ' '
+          }}<span class="whitespace-nowrap">tech lead ·</span>{{ ' '
+          }}<span class="whitespace-nowrap">backend engineer</span>
         </p>
       </div>
 
@@ -43,7 +46,7 @@ const profiles = [
       <div class="flex flex-wrap items-center gap-[18px] text-[15px] md:gap-[26px]">
         <a
           href="#contact"
-          class="home-pill"
+          class="home-pill hero-cta"
           v-bind="clickEvent('contact-jump', { placement: 'hero' })"
         >
           Get in touch <span aria-hidden="true" class="arrow">→</span>
@@ -88,5 +91,11 @@ const profiles = [
 }
 .home-pill:hover .arrow {
   @apply translate-x-0.5;
+}
+/* Phones already have Get in touch in the pinned header; a second one right below it is noise. */
+@media (max-width: 639px) {
+  .hero-cta {
+    display: none;
+  }
 }
 </style>

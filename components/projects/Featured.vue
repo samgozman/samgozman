@@ -11,8 +11,9 @@ const appStoreLink =
   >
     <div>
       <p class="font-geist-mono text-[0.8125rem] leading-normal text-muted">
-        My own product · iOS &amp; macOS ·
-        <span class="whitespace-nowrap">2025 – now</span>
+        <span class="whitespace-nowrap">My own product ·</span>{{ ' '
+        }}<span class="whitespace-nowrap">iOS &amp; macOS ·</span>{{ ' '
+        }}<span class="whitespace-nowrap">2025 – now</span>
       </p>
       <h2 id="recurred-title" class="mt-1 mb-2 text-2xl font-semibold tracking-[-0.02em] text-ink">
         Recurred

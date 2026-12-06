@@ -11,7 +11,7 @@ const isExternal = (to: string) => /^https?:\/\//.test(to)
     <li
       v-for="item in items"
       :key="item.to"
-      class="grid grid-cols-[minmax(0,1fr)_auto] items-baseline gap-6 border-b border-hairline py-[18px] first:pt-1"
+      class="flex flex-col border-b border-hairline py-[18px] first:pt-1 sm:grid sm:grid-cols-[minmax(0,1fr)_auto] sm:items-baseline sm:gap-6"
     >
       <div>
         <a
@@ -26,7 +26,10 @@ const isExternal = (to: string) => /^https?:\/\//.test(to)
         <NuxtLink v-else :to="item.to" class="item-title">{{ item.title }}</NuxtLink>
         <p class="mt-1 mb-0 text-[15.5px]">{{ item.blurb }}</p>
       </div>
-      <span class="font-geist-mono text-xs leading-none whitespace-nowrap text-muted">
+      <!-- Phones: the label sits above the title, so the text gets the full width. -->
+      <span
+        class="order-first mb-2 font-geist-mono text-xs leading-none whitespace-nowrap text-muted sm:order-none sm:mb-0"
+      >
         {{ item.kind }}
       </span>
     </li>

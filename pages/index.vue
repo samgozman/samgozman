@@ -74,6 +74,13 @@ const tooling = [
 
 const writing = [
   {
+    title: 'A code review checklist for code that moves money',
+    to: '/blog/a-code-review-checklist-for-code-that-moves-money',
+    blurb:
+      'Twelve questions for pull requests on money paths, and the Go and Postgres bugs that pass review without them.',
+    kind: 'Dec 2026'
+  },
+  {
     title: 'Temporal workflows in Golang: the 3 things that bite in production',
     to: '/blog/temporal-workflows-in-golang-the-three-things-that-bite-in-production',
     blurb:

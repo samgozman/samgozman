@@ -74,9 +74,9 @@ netRef := uuid.NewSHA1(payoutNS, []byte(p.ID+":net")).String()
 
 The same payout and leg give the same key on any machine and after any restart, until the bank says a definite no. If the seller then fixes their IBAN, that's a new attempt and needs a new key, so add an attempt number that only goes up after a confirmed rejection. And once FAILED means "the bank said no", the retry job from the opening should stop retrying it.
 
-Then ask the follow-up question that rarely comes up in review: what does the other side do when a key comes back with a different amount? Stripe, for example, compares the parameters of a repeated request with the original and returns an error if they differ. If you run the receiving end yourself, do the same. Replaying the old response to a different body hides the caller's bug, while an error makes it visible on the first try.
+Then ask the follow-up question that rarely comes up in review: what does the other side do when a key comes back with a different amount? [Stripe](https://docs.stripe.com/api/idempotent_requests), for example, compares the parameters of a repeated request with the original and returns an error if they differ. If you run the receiving end yourself, do the same. Replaying the old response to a different body hides the caller's bug, while an error makes it visible on the first try.
 
-Keys also expire. Stripe may prune a key once it's 24 hours old, and a request that reuses it after that is treated as new. A retry that can arrive later than the other side's window needs a lookup first, not a resend.
+Keys also expire. Stripe's v1 API may prune a key once it's 24 hours old, and a request that reuses it after that is treated as new. A retry that can arrive later than the other side's window needs a lookup first, not a resend.
 
 **What to look for:** `uuid.New`, random strings or `time.Now()` inside a function that can run twice for the same payment.
 

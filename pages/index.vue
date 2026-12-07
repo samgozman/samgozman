@@ -177,7 +177,7 @@ const topics = [
       </div>
     </HomeSectionRow>
 
-    <HomeSectionRow label="try it">
+    <HomeSectionRow id="review-game" label="try it">
       <h2 class="home-h2">Would you catch it in review?</h2>
       <p class="mb-3.5">
         Four bugs I look for on the paths where money moves. Click the line you'd flag.

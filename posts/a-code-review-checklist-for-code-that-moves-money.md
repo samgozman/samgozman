@@ -6,7 +6,7 @@ createdAt: "2026-12-07T08:11:46.000000Z"
 updatedAt: "2026-12-07T08:11:46.000000Z"
 ---
 
-# Twelve questions for pull requests that move money.
+# A code review checklist for code that moves money.
 
 Here's a function that pays a marketplace seller. It runs when the seller taps "Pay out now", inside the HTTP handler, and a background job retries every payout marked as failed.
 

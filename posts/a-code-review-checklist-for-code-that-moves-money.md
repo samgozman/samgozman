@@ -31,7 +31,7 @@ I'll come back to the answer at the end. First, why I bother with a list at all.
 
 Bugs in money code have a particular shape. They don't crash and they don't throw, so nothing pages you. They pass review because every line is reasonable on its own, and the defect sits somewhere between two calls, two requests or two copies of the same formula. You find them a week later in a reconciliation report, or in a support ticket from someone who got paid twice and, unusually, wants to tell you.
 
-So I stopped trusting myself to spot them by reading and started asking the same questions every time. There are twelve: eight that need a story, and four that fit in a paragraph. The code and the scenarios below are invented, in Go and Postgres, and money is always a `decimal.Decimal` from [shopspring/decimal](https://github.com/shopspring/decimal), never a float.
+I work in fintech, on savings products, and a good part of my week goes to reviewing pull requests like this one. At some point I stopped trusting myself to spot these bugs by reading, and started asking the same questions every time. There are twelve: eight that need a story, and four that fit in a paragraph. The code and the scenarios below are invented, in Go and Postgres, and money is always a `decimal.Decimal` from [shopspring/decimal](https://github.com/shopspring/decimal), never a float.
 
 ## 1. When the call times out, what does the code believe happened?
 
@@ -82,7 +82,7 @@ Keys also expire. Stripe's v1 API may prune a key once it's 24 hours old, and a 
 
 ## 3. Where does this timeout number come from?
 
-Timeouts go wrong in three directions.
+Ask a team where a timeout number came from, and the honest answer is usually "it was in the example" or "everything else uses 30 seconds". Either way, timeouts go wrong in three directions.
 
 **None at all.** `http.Client` has no overall timeout by default. If the provider accepts the connection and then goes quiet, the call waits as long as the connection stays open, and so does everything behind it.
 
@@ -130,7 +130,7 @@ WHERE  code = $1 AND redeemed_at IS NULL
 RETURNING amount;
 ```
 
-Only the caller that gets a row back credits the wallet. Under Postgres's default isolation level, the second `UPDATE` waits until the first transaction commits, re-checks the `WHERE` clause against the updated row, and matches nothing. If the first one rolls back instead, the second one wins, which is exactly what you want. Do the credit in the same transaction if the wallet lives in the same database. If it doesn't, write the credit to an outbox in the same transaction and let a worker apply it with an idempotency key derived from the redemption: the coupon code, plus the customer if codes are per customer. That's questions 2 and 5 together. Calling the wallet directly after the commit leaves a gap where a crash marks the coupon used and credits nobody.
+Only the caller that gets a row back credits the wallet. Under Postgres's default isolation level, the second `UPDATE` waits until the first transaction commits, re-checks the `WHERE` clause against the updated row, and matches nothing. If the first one rolls back instead, the second one wins, which is what you want. Do the credit in the same transaction if the wallet lives in the same database. If it doesn't, write the credit to an outbox in the same transaction and let a worker apply it with an idempotency key derived from the redemption: the coupon code, plus the customer if codes are per customer. That's questions 2 and 5 together. Calling the wallet directly after the commit leaves a gap where a crash marks the coupon used and credits nobody.
 
 And when a constraint can express the rule, prefer it. A redemptions table with a unique index on `coupon_id` for a single-use code, or on `(coupon_id, user_id)` for once per customer, keeps working in code you haven't written yet.
 
@@ -150,7 +150,7 @@ func (s *Service) RequestPayout(ctx context.Context, p Payout) error {
 
 The moment `PayoutSent` goes out, other systems act on it. Notifications email the seller that the money is on its way. Accounting books it. Analytics counts it. Tomorrow the bank rejects the payout because the IBAN is wrong, and now three systems believe something that didn't happen, and none of them is going to un-believe it on its own.
 
-**An event is a promise that other systems will act on.** Publish it only once you can keep it. Name events after what actually happened: `PayoutRequested` now, `PayoutSettled` when the bank confirms. Publish from the code that records the settlement, and do it through a transactional outbox: write the event to a table in the same transaction as the state change, and let a relay deliver it. An outbox delivers at least once, so consumers deduplicate by event ID.
+**An event is a promise that other systems will act on.** Publish it only once you can keep it. Name events after what happened: `PayoutRequested` now, `PayoutSettled` when the bank confirms. Publish from the code that records the settlement, and do it through a transactional outbox: write the event to a table in the same transaction as the state change, and let a relay deliver it. An outbox delivers at least once, so consumers deduplicate by event ID.
 
 Limits have the same problem. Say sellers can withdraw up to 5,000 a day, and the code adds each request to today's total. The bank rejects a 4,000 payout an hour later, nothing subtracts it, and the seller can't withdraw the money they actually have until tomorrow. Decide on purpose when a limit is used up and when it's given back, and give it back on the rejection.
 
@@ -172,9 +172,9 @@ func statementFee(amount, rate decimal.Decimal) decimal.Decimal {
 }
 ```
 
-Both round to the cent, and both look right. For a cash-out of 11.10, the fee is exactly 1.665. shopspring's `Round` takes halves away from zero and charges 1.67. `RoundBank` takes halves to the nearest even digit, so the statement says 1.66. The seller was charged one number and shown another. It's a cent, which is exactly the size of difference nobody notices until a reconciliation job adds up a few hundred thousand of them.
+Both round to the cent, and both look right. For a cash-out of 11.10, the fee is exactly 1.665. shopspring's `Round` takes halves away from zero and charges 1.67. `RoundBank` takes halves to the nearest even digit, so the statement says 1.66. The seller was charged one number and shown another. It's a cent, the size of difference nobody notices until a reconciliation job adds up a few hundred thousand of them.
 
-Neither rounding mode is wrong. What's wrong is that the same fee is calculated in two places, and the two copies had a whole year to drift apart. Put a float in one of them and it gets worse: 11.10 × 0.15 × 100 in binary floating point is 166.49999999999997, so even "round half up" quietly lands on 1.66.
+Either rounding mode would be fine on its own. The trouble is that the same fee is calculated in two places, and the two copies had a whole year to drift apart. Put a float in one of them and it gets worse: 11.10 × 0.15 × 100 in binary floating point is 166.49999999999997, so even "round half up" quietly lands on 1.66.
 
 So: one function, decimal maths, a rounding mode chosen on purpose and written down, and every screen, statement and charge calling that function. A test that runs the charge and the statement on the same inputs and expects the same output keeps it that way.
 
@@ -213,36 +213,42 @@ Whose zone it is, is a product decision, and it differs by date: an invoice is d
 
 **What to look for:** `Truncate(24 * time.Hour)`, `.UTC()` right before a date is taken, and due dates compared as timestamps.
 
-## 8. Who writes this column, and when?
+## 8. Can this column still be empty when the query runs?
 
-The seller's dashboard shows what they earned this week:
+A savings app shows "Saved this month" on the home screen:
 
 ```sql
 SELECT COALESCE(SUM(amount), 0)
-FROM   orders
-WHERE  seller_id = $1
-AND    settled_at >= $2;  -- start of the week, in the seller's zone (question 7)
+FROM   top_ups
+WHERE  account_id = $1
+AND    settled_at >= $2;  -- the 1st of the month, in the customer's zone (question 7)
 ```
 
-`settled_at` is set when the payment provider confirms the money, a day or two after the sale. Until then it's `NULL`, and `NULL >= anything` isn't true, so Monday's sales are missing from Monday's total. The seller sees a quiet week that wasn't quiet, and writes to support.
+A customer tops up 200 from their card on the 1st. The card network confirms the payment a day or two later, and only then does `settled_at` get a value. Until that moment it's `NULL`.
 
-The question that catches this has nothing to do with SQL: who writes this column, and when? If the answer is "someone else, later", every read before then sees `NULL`. Filter on a value written together with the sale, like `created_at`, and show money that's still pending as its own line instead of leaving it out.
+SQL doesn't read `NULL` as "empty" or as zero. It reads it as "unknown". Is an unknown date later than the 1st? Unknown. `WHERE` keeps only the rows where the answer is a clear yes, so the top-up quietly drops out of the sum. The money has already left the customer's card, and the app tells them they saved nothing this month. The support ticket that follows reads like this: "Where's the money, Lebowski?"
 
-`NULL` has one more trick for money queries:
+You won't catch this by staring at the SQL, because the SQL is fine. Look at the column in the `WHERE` and ask who fills it in, and when. Here the answer is "the card network, a day or two later", so every read before then sees `NULL`. Filter on something written together with the top-up, like `created_at`, leave out the ones that failed, and show the unsettled part as its own line, "200 on its way", rather than hiding it or counting it as settled.
+
+Cashback shows the other `NULL` trap. Card purchases earn cashback, and when a purchase is refunded, its cashback is cancelled. Here's the cashback a customer gets to keep:
 
 ```sql
-SELECT id FROM invoices
-WHERE  id NOT IN (SELECT invoice_id FROM refunds);
+SELECT COALESCE(SUM(c.amount), 0)
+FROM   cashback c
+WHERE  c.customer_id = $1
+AND    c.purchase_id NOT IN (SELECT purchase_id FROM refunds);
 ```
 
-If a single refund row has a `NULL` `invoice_id`, say a goodwill refund not tied to any invoice, this returns no rows at all. `x NOT IN (..., NULL)` is never true, only false or `NULL`. Use `NOT EXISTS`, which doesn't have the problem:
+It works fine until support issues the first refund that isn't tied to a purchase, a goodwill refund with `purchase_id` left `NULL`. From that afternoon on, the query returns 0 for every customer. `x NOT IN (a, b, NULL)` asks "is x different from a, from b, and from something unknown?", and the last part never gets a yes. `NOT EXISTS` checks for a matching row instead, so a `NULL` in `refunds` doesn't hide anything:
 
 ```sql
-SELECT i.id FROM invoices i
-WHERE  NOT EXISTS (SELECT 1 FROM refunds r WHERE r.invoice_id = i.id);
+SELECT COALESCE(SUM(c.amount), 0)
+FROM   cashback c
+WHERE  c.customer_id = $1
+AND    NOT EXISTS (SELECT 1 FROM refunds r WHERE r.purchase_id = c.purchase_id);
 ```
 
-**What to look for:** filters and `NOT IN` on nullable columns, and any column the diff reads that this code path doesn't write.
+**What to look for:** a filter on a column that another process fills in later, and `NOT IN` with a subquery.
 
 ## Four more, briefly.
 
@@ -283,7 +289,7 @@ Two habits help the list more than adding questions to it.
 
 **Write the review comment as the fix you want.** A vague comment invites a broad change, and broad changes in money code are where new bugs come from. "Handle errors more carefully here" can mean anything. "On timeout, mark the payout UNKNOWN instead of FAILED" can only mean one thing.
 
-**When a question catches the same bug twice, stop asking it.** Turn it into something a machine checks: a unique index, a test that compares the statement with the charge, a linter. A rule on a wiki page works only while someone remembers it, and a check keeps working until someone deletes it. I wrote about doing exactly that for Temporal in [the three things that bite in production](https://gozman.space/blog/temporal-workflows-in-golang-the-three-things-that-bite-in-production).
+**When a question catches the same bug twice, stop asking it.** If you've read my other posts, you know where this is going: turn it into something a machine checks: a unique index, a test that compares the statement with the charge, a linter. A rule on a wiki page works only while someone remembers it, and a check keeps working until someone deletes it. I wrote about doing that for Temporal in [the three things that bite in production](https://gozman.space/blog/temporal-workflows-in-golang-the-three-things-that-bite-in-production).
 
 If you want something to paste into your pull request template:
 
@@ -294,7 +300,7 @@ If you want something to paste into your pull request template:
 5. Is anything published, sent or counted before the money is final?
 6. Is each amount computed in exactly one place, with decimals and an explicit rounding mode?
 7. Is every calendar date computed in a deliberate zone, kept as a date, or read from the system that owns it?
-8. Who writes each column this code filters or sorts on, and when? Can it be `NULL`?
+8. Can a column this code filters on still be `NULL` when it runs? Who fills it in, and when?
 9. Does the currency's minor unit come from ISO 4217, not from a hardcoded 100?
 10. Is every refund checked against what's left of the charge, atomically?
 11. Is every page read ordered on a unique key?

@@ -187,7 +187,14 @@ const topics = [
     <HomeSectionRow id="review-game" label="try it">
       <h2 class="home-h2">Would you catch it in review?</h2>
       <p class="mb-3.5">
-        Four bugs I look for on the paths where money moves. Click the line you'd flag.
+        Four bugs I look for on the paths where money moves. Click the line you'd flag. The rest of
+        my list is in
+        <NuxtLink
+          to="/blog/a-code-review-checklist-for-code-that-moves-money"
+          class="inline-link"
+          v-bind="clickEvent('checklist-click', { placement: 'game' })"
+          >the full checklist</NuxtLink
+        >.
       </p>
       <HomeReviewGame />
     </HomeSectionRow>

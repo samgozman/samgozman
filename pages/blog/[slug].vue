@@ -61,7 +61,17 @@ useSchemaOrg([
   })
 ])
 
-defineOgImage('BlogPost', { title: p.title })
+defineOgImage('BlogPost', {
+  title: p.title,
+  // Same date format as the blog list (en-GB, UTC): "3 Jul 2026".
+  date: new Intl.DateTimeFormat('en-GB', {
+    day: 'numeric',
+    month: 'short',
+    year: 'numeric',
+    timeZone: 'UTC'
+  }).format(new Date(p.createdAt)),
+  minutes: Math.max(1, Math.round(p.readingTime / 60))
+})
 </script>
 
 <template>

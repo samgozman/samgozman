@@ -112,16 +112,26 @@ const tools = [
   { name: 'github-statcrab', text: 'GitHub profile stats as SVG, written in Rust.' }
 ].map((tool) => ({ ...tool, href: `https://github.com/samgozman/${tool.name}` }))
 
-const career = [
+interface CareerStep {
+  years: string
+  role: string
+}
+interface CareerRow {
+  years: string
+  role?: string
+  detail: string
+  // Roles held at the same company, newest first; drawn as one ladder.
+  steps?: CareerStep[]
+}
+
+const career: CareerRow[] = [
   {
-    years: '2025 – now',
-    role: 'Engineering manager & tech lead',
-    detail: 'Digital bank · savings products'
-  },
-  {
-    years: '2024 – 2025',
-    role: 'Senior backend engineer',
-    detail: 'Digital bank · Go, Temporal, AWS'
+    years: '2024 – now',
+    detail: 'Digital bank · savings products · Go, Temporal, AWS',
+    steps: [
+      { years: '2025 – now', role: 'Engineering manager & tech lead' },
+      { years: '2024 – 2025', role: 'Senior backend engineer' }
+    ]
   },
   {
     years: '2021 – 2024',
@@ -267,7 +277,23 @@ const topics = [
           <span class="font-geist-mono text-sm leading-[1.7] text-muted tabular-nums">
             {{ row.years }}
           </span>
-          <div>
+          <div v-if="row.steps">
+            <ol class="ladder">
+              <li v-for="(step, i) in row.steps" :key="step.role" class="ladder-step">
+                <b class="font-semibold" :class="i === 0 ? 'text-ink' : 'text-body'">{{
+                  step.role
+                }}</b
+                >{{ ' ' }}
+                <span
+                  class="block font-geist-mono text-[13px] leading-6 whitespace-nowrap text-muted tabular-nums sm:inline"
+                >
+                  {{ step.years }}
+                </span>
+              </li>
+            </ol>
+            <span class="mt-1 block text-[15.5px]">{{ row.detail }}</span>
+          </div>
+          <div v-else>
             <b class="font-semibold text-ink">{{ row.role }}</b>
             <span class="block text-[15.5px]">{{ row.detail }}</span>
           </div>
@@ -367,6 +393,29 @@ const topics = [
 }
 .more-link {
   @apply mt-[18px] inline-block text-[15px];
+}
+
+/* Roles at one company as a ladder: the current one has a filled orange dot, earlier ones
+   a hollow dot, joined by a line so the rows read as one path rather than separate jobs. */
+.ladder {
+  @apply m-0 list-none p-0;
+}
+.ladder-step {
+  @apply relative pl-6;
+}
+.ladder-step + .ladder-step {
+  @apply mt-1.5;
+}
+.ladder-step::before {
+  content: '';
+  @apply absolute top-[10px] left-0 size-[9px] rounded-full border-2 border-[#d6d3d1] bg-canvas;
+}
+.ladder-step:first-child::before {
+  @apply border-brand bg-brand;
+}
+.ladder-step:not(:last-child)::after {
+  content: '';
+  @apply absolute top-[19px] -bottom-[16px] left-[4px] w-px bg-[#d6d3d1];
 }
 
 .mail-pill {

@@ -12,6 +12,8 @@ const props = defineProps<{
   size?: 'lg' | 'md'
 }>()
 
+const campaign = useRecurredCampaign()
+
 // Width / height of each language's artwork (its SVG viewBox), so the space is held before it loads.
 const ASPECT: Record<string, number> = {
   fi: 3.571,
@@ -31,11 +33,12 @@ const width = computed(() => Math.round(56 * (ASPECT[file.value] ?? 2.992)))
 
 <template>
   <a
-    :href="recurredAppStoreUrl(locale)"
+    :href="recurredAppStoreUrl(locale, campaign)"
     class="inline-block rounded-[0.7rem] transition-transform duration-200 hover:scale-[1.03] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rc-accent"
     data-umami-event="appstore-click"
     :data-umami-event-position="position"
     :data-umami-event-locale="locale.slug"
+    :data-umami-event-campaign="campaign"
   >
     <img
       :src="src"

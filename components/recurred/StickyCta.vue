@@ -10,6 +10,8 @@ const props = defineProps<{
   get: string
 }>()
 
+const campaign = useRecurredCampaign()
+
 const visible = ref(false)
 const onScreen = new Set<Element>()
 let observer: IntersectionObserver | undefined
@@ -43,12 +45,13 @@ onBeforeUnmount(() => observer?.disconnect())
     :aria-hidden="!visible"
   >
     <a
-      :href="recurredAppStoreUrl(locale)"
+      :href="recurredAppStoreUrl(locale, campaign)"
       :tabindex="visible ? 0 : -1"
       class="flex items-center gap-3 rounded-[1.4rem] border border-white/10 bg-[#16132d]/85 p-2.5 pe-3 shadow-[0_20px_40px_-12px_rgb(0_0_0/0.6)] backdrop-blur-xl"
       data-umami-event="appstore-click"
       data-umami-event-position="sticky"
       :data-umami-event-locale="locale.slug"
+      :data-umami-event-campaign="campaign"
     >
       <RecurredAppIcon class="h-11 w-11" />
       <span class="min-w-0 flex-1 leading-tight">

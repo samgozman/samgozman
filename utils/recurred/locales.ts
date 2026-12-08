@@ -249,8 +249,9 @@ export function recurredPath(locale: RecurredLocale) {
 
 // App Store Connect campaign per page, so installs from each language's page (and the ads that
 // land there) show up separately. Lowercase and never renamed: the token is the campaign's key.
-export function recurredAppStoreUrl(locale: RecurredLocale) {
-  const campaign = locale.slug === 'en' ? 'website' : `website-${locale.slug}`
+// An ad's own token (`?c=`, useRecurredCampaign) replaces the page's.
+export function recurredAppStoreUrl(locale: RecurredLocale, adCampaign?: string) {
+  const campaign = adCampaign ?? (locale.slug === 'en' ? 'website' : `website-${locale.slug}`)
   return `https://apps.apple.com/app/apple-store/id6783705092?pt=129042193&ct=${campaign}&mt=8`
 }
 

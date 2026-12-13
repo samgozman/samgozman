@@ -23,7 +23,7 @@ done
 
 # Site slug -> the recurred-ios capture locale (see utils/recurred/locales.ts).
 locales=(
-  en:en-US ar:ar-SA cs:cs da:da de:de-DE es:es-ES fi:fi fr:fr-FR he:he hi:hi it:it ja:ja ko:ko
+  en:en-US ar:ar-SA cs:cs da:da de:de-DE es:es-ES es-mx:es-MX fi:fi fr:fr-FR he:he hi:hi it:it ja:ja ko:ko
   nb:no nl:nl-NL pl:pl pt-br:pt-BR ro:ro ru:ru sv:sv tr:tr uk:uk zh-hans:zh-Hans zh-hant:zh-Hant
 )
 # 3D phones the page shows (render-videos' website/stills). Add one here when the page adds one.

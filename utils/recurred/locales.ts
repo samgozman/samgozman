@@ -16,6 +16,8 @@ export type RecurredLocale = {
   assets: string
   /** Apple's localized "Download on the App Store" badge, if Apple publishes one (else the English one). */
   badge: boolean
+  /** Another language's badge artwork to reuse (public/img/recurred/badges/<file>.svg); defaults to the slug. */
+  badgeFile?: string
 }
 
 export const RECURRED_LOCALES: RecurredLocale[] = [
@@ -72,6 +74,18 @@ export const RECURRED_LOCALES: RecurredLocale[] = [
     name: 'Español',
     assets: 'es',
     badge: true
+  },
+  // Mexico's own page: Spanish copy with peso prices and Mexican brands in the captures (the app's
+  // es-MX sample market), so Mexican visitors and the Mexico ads don't land on euros and Movistar.
+  {
+    slug: 'es-mx',
+    lang: 'es-MX',
+    dir: 'ltr',
+    ogLocale: 'es_MX',
+    name: 'Español (México)',
+    assets: 'es-mx',
+    badge: true,
+    badgeFile: 'es'
   },
   {
     slug: 'fi',

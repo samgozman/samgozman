@@ -26,7 +26,7 @@ const ASPECT: Record<string, number> = {
   'zh-hant': 2.721
 }
 
-const file = computed(() => (props.locale.badge ? props.locale.slug : 'en'))
+const file = computed(() => (props.locale.badge ? (props.locale.badgeFile ?? props.locale.slug) : 'en'))
 const src = computed(() => `/img/recurred/badges/${file.value}.svg`)
 const width = computed(() => Math.round(56 * (ASPECT[file.value] ?? 2.992)))
 </script>

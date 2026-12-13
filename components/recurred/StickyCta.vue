@@ -11,6 +11,7 @@ const props = defineProps<{
 }>()
 
 const campaign = useRecurredCampaign()
+const arm = useRecurredAdArm()
 
 const visible = ref(false)
 const onScreen = new Set<Element>()
@@ -52,6 +53,7 @@ onBeforeUnmount(() => observer?.disconnect())
       data-umami-event-position="sticky"
       :data-umami-event-locale="locale.slug"
       :data-umami-event-campaign="campaign"
+      :data-umami-event-arm="arm"
     >
       <RecurredAppIcon class="h-11 w-11" />
       <span class="min-w-0 flex-1 leading-tight">

@@ -13,6 +13,7 @@ const props = defineProps<{
 }>()
 
 const campaign = useRecurredCampaign()
+const arm = useRecurredAdArm()
 
 // Width / height of each language's artwork (its SVG viewBox), so the space is held before it loads.
 const ASPECT: Record<string, number> = {
@@ -39,6 +40,7 @@ const width = computed(() => Math.round(56 * (ASPECT[file.value] ?? 2.992)))
     :data-umami-event-position="position"
     :data-umami-event-locale="locale.slug"
     :data-umami-event-campaign="campaign"
+    :data-umami-event-arm="arm"
   >
     <img
       :src="src"

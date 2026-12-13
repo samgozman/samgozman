@@ -95,6 +95,9 @@ export default defineNuxtConfig({
     // Recurred app pages (App Store Connect links to /support and /privacy)
     '/apps/recurred': { isr: true },
     '/apps/recurred/**': { isr: true },
+    // The ad-landing test's /start pages: only reachable from the ads, kept out of search.
+    '/apps/recurred/*/start': { isr: true, robots: false },
+    '/apps/recurred/*/start/**': { isr: true, robots: false },
     // English is the bare /apps/recurred; the language list never links /en.
     '/apps/recurred/en': { redirect: { to: '/apps/recurred', statusCode: 301 } },
     // The email newsletter and the admin editor are gone; old links land somewhere useful.

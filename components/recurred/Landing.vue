@@ -13,7 +13,18 @@ import {
 // section below answers one reason not to tap it yet. Device images are Apple's 3D models with
 // this language's own captures (recurred-ios: src/videos/website), so a /uk/ visitor sees the app
 // in Ukrainian.
-const props = defineProps<{ locale: RecurredLocale; copy: LandingCopy }>()
+const props = defineProps<{
+  locale: RecurredLocale
+  copy: LandingCopy
+  /** The ad-visitor first screen (pages/apps/recurred/[lang]/start): the app before the pitch. */
+  adHero?: {
+    screen: 'iphone-home' | 'iphone-analytics-calendar' | 'widget-upnext'
+    /** Part of the phone's height to scroll past, so the window opens on what the ad showed. */
+    shift?: number
+    /** A flat image (a widget) shown whole instead of a phone seen through a window. */
+    whole?: boolean
+  }
+}>()
 
 // Each section links to the feature page that covers it in depth (utils/recurred/features).
 const home = computed(() => recurredPath(props.locale))
@@ -67,9 +78,66 @@ useRecurredReveal(root)
 
 <template>
   <div ref="root" class="overflow-x-clip">
+    <!-- Ad-visitor hero: the same app screen the ad showed, large, with the button right under it,
+         so the first screen continues the ad instead of starting a new pitch. -->
+    <section v-if="adHero" class="relative">
+      <div
+        class="pointer-events-none absolute inset-x-0 -top-24 h-[40rem] bg-[radial-gradient(60%_55%_at_50%_45%,rgb(100_85_224/0.4),transparent_70%)]"
+        aria-hidden="true"
+      ></div>
+      <div class="relative mx-auto max-w-xl px-5 pt-1 pb-14 text-center md:pt-6">
+        <h1
+          class="rc-display text-balance text-[1.7rem] leading-[1.08] font-bold min-[360px]:text-[1.95rem] sm:text-5xl"
+        >
+          <RecurredAccentText :text="copy.hero.title" />
+        </h1>
+        <!-- A window onto the phone at the part the ad showed, fading out above the button. -->
+        <div
+          v-if="!adHero.whole"
+          class="relative mx-auto mt-4 h-[min(21rem,42svh)] w-[86%] max-w-[22rem] overflow-hidden"
+          :class="
+            adHero.shift
+              ? '[mask-image:linear-gradient(to_bottom,transparent,black_10%,black_70%,transparent)]'
+              : '[mask-image:linear-gradient(to_bottom,black_70%,transparent)]'
+          "
+        >
+          <div :style="adHero.shift ? { transform: `translateY(-${adHero.shift * 100}%)` } : undefined">
+            <img
+              v-bind="asset(adHero.screen)"
+              :alt="copy.hero.alt"
+              fetchpriority="high"
+              class="rc-rise relative w-full"
+            />
+          </div>
+        </div>
+        <img
+          v-else
+          v-bind="asset(adHero.screen)"
+          :alt="copy.hero.alt"
+          fetchpriority="high"
+          class="rc-rise relative mx-auto mt-6 mb-7 w-full max-w-[24rem]"
+        />
+        <div class="relative -mt-3 flex flex-col items-center gap-2">
+          <div data-rc-cta="hero">
+            <RecurredBadge :locale="locale" :alt="copy.badgeAlt" position="top" />
+          </div>
+          <p class="text-sm leading-snug text-rc-muted">{{ copy.hero.note }}</p>
+        </div>
+        <ul class="mt-4 flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-rc-muted">
+          <li
+            v-for="(chip, index) in copy.hero.chips"
+            :key="chip"
+            class="inline-flex items-center gap-1.5"
+          >
+            <Icon :name="chipIcons[index]!" class="text-base text-rc-accent" aria-hidden="true" />
+            {{ chip }}
+          </li>
+        </ul>
+      </div>
+    </section>
     <!-- Hero: the promise, the App Store button and three reasons it is safe to tap, all on the
          first screen of a phone; the phone itself rises in below. -->
-    <section class="relative">
+    <section v-else class="relative">
       <div
         class="pointer-events-none absolute inset-x-0 -top-24 h-[44rem] bg-[radial-gradient(60%_55%_at_70%_35%,rgb(100_85_224/0.38),transparent_70%)] md:bg-[radial-gradient(45%_60%_at_75%_45%,rgb(100_85_224/0.42),transparent_70%)]"
         aria-hidden="true"

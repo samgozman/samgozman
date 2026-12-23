@@ -55,11 +55,20 @@ const gh = (repo: string) => `https://github.com/${repo}`
         </ProjectsRow>
         <ProjectsRow
           when="2026"
+          title="moneycheck-lint"
+          :links="[{ label: 'GitHub', href: gh('samgozman/moneycheck-lint') }]"
+        >
+          A golangci-lint plugin that catches money handled as binary floats: decimals built from
+          float arithmetic, floats taken out of a decimal and used in maths, and amounts multiplied
+          by 100 and cut to an integer. Each of these compiles and can be a cent off.
+        </ProjectsRow>
+        <ProjectsRow
+          when="2026"
           title="temporalcheck-lint"
           :links="[{ label: 'GitHub', href: gh('samgozman/temporalcheck-lint') }]"
         >
           A golangci-lint plugin that catches Temporal Go SDK misuse at lint time: type mismatches
-          and calls that would panic at runtime. It bundles 13 analyzers in one plugin, so these
+          and calls that would panic at runtime. It bundles 17 analyzers in one plugin, so these
           checks run before the code reaches a worker.
         </ProjectsRow>
         <ProjectsRow

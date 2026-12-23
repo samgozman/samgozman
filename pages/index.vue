@@ -46,22 +46,23 @@ const principles = [
 
 const tooling = [
   {
+    title: 'Mine your sessions for linters',
+    to: '/blog/mine-your-sessions-for-linters',
+    blurb:
+      'How I find the corrections I keep repeating to agents and turn them into checks that run in CI.',
+    kind: 'essay · 10 min'
+  },
+  {
     title: 'temporalcheck-lint',
     to: 'https://github.com/samgozman/temporalcheck-lint',
     blurb:
-      'A golangci-lint plugin with 13 analyzers that catch Temporal Go SDK misuse at lint time, not as panics in production.',
+      'A golangci-lint plugin with 17 analyzers that catch Temporal Go SDK misuse at lint time, not as panics in production.',
     kind: 'open source'
   },
   {
     title: 'refetch',
     to: 'https://github.com/samgozman/refetch',
     blurb: "A Claude Code plugin I wrote so agents can read the pages WebFetch can't.",
-    kind: 'open source'
-  },
-  {
-    title: 'maxcomments-lint',
-    to: 'https://github.com/samgozman/maxcomments-lint',
-    blurb: 'A linter against the comment bloat that AI-written code brings with it.',
     kind: 'open source'
   },
   {

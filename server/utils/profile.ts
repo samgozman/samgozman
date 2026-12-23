@@ -19,7 +19,8 @@ Sam Gozman leads engineering for the savings side of a digital bank with million
 
 Own products and open-source tools:
 - [Recurred](${baseUrl}/apps/recurred): a native iOS and macOS subscription tracker in 24 languages, built and shipped solo in Swift.
-- [temporalcheck-lint](https://github.com/samgozman/temporalcheck-lint): a golangci-lint plugin with 13 analyzers that catch Temporal Go SDK misuse at lint time.
+- [temporalcheck-lint](https://github.com/samgozman/temporalcheck-lint): a golangci-lint plugin with 17 analyzers that catch Temporal Go SDK misuse at lint time.
+- [moneycheck-lint](https://github.com/samgozman/moneycheck-lint): a golangci-lint plugin that catches money handled as binary floats in Go.
 - [maxcomments-lint](https://github.com/samgozman/maxcomments-lint): a golangci-lint plugin that limits comment density, useful against the comment bloat of AI-written code.
 - [refetch](https://github.com/samgozman/refetch): a Claude Code plugin that reads the web pages WebFetch can't.
 
